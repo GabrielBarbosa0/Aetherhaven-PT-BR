@@ -1,0 +1,21 @@
+$C = "../Common.ui";
+$L = "LockpickTheme.ui";
+// One height of one bore. The pin answers with a mark: slate pointing up (it sits higher), maroon pointing down (it
+// sits lower), a brass pin when it sets, an iron plug where it cannot be.
+Group { Anchor: (Width: 84, Height: 42);
+  Button #Tile { Anchor: (Width: 76, Height: 42); TextTooltipStyle: $C.@DefaultTextTooltipStyle; Style: $L.@CellStyle;
+    Group #TileLow { Anchor: (Left: 6, Right: 6, Top: 1, Bottom: 1); Background: #2e3d55(0.62); Visible: false; HitTestVisible: false; LayoutMode: Center;
+      Group { Anchor: (Width: 16, Height: 16, Right: 3); Background: "LockpickMarkUp.png"; }
+      Label { Text: "Muito baixo"; Style: (FontSize: 11, RenderBold: true, TextColor: #b9c9de, VerticalAlignment: Center); }
+    }
+    Group #TileHigh { Anchor: (Left: 6, Right: 6, Top: 1, Bottom: 1); Background: #561d27(0.62); Visible: false; HitTestVisible: false; LayoutMode: Center;
+      Group { Anchor: (Width: 16, Height: 16, Right: 3); Background: "LockpickMarkDown.png"; }
+      Label { Text: "Muito ALTO"; Style: (FontSize: 11, RenderBold: true, TextColor: #efb3a6, VerticalAlignment: Center); }
+    }
+    Group #TileOff { Anchor: (Full: 0); Background: "LockpickCellOff.png"; Visible: false; HitTestVisible: false; }
+    Group #TileSet { Anchor: (Full: 0); Background: "LockpickPinSet.png"; Visible: false; HitTestVisible: false;
+      Label { Text: "SET"; Anchor: (Top: 18, Height: 22); Style: (FontSize: 12, RenderBold: true, TextColor: #4a3414, HorizontalAlignment: Center, VerticalAlignment: Center); }
+    }
+    Label #TileHeight { Anchor: (Full: 0); Style: (FontName: "Secondary", FontSize: 18, TextColor: #b8ad98, HorizontalAlignment: Center, VerticalAlignment: Center); HitTestVisible: false; }
+  }
+}

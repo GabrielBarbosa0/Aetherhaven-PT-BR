@@ -1,0 +1,35 @@
+$C = "../Common.ui";
+$T = "TownUiTheme.ui";
+$C.@PageOverlay { LayoutMode: Middle;
+ $C.@DecoratedContainer { Anchor: (Width: 1000, Height: 750);
+  #Title { Label #TitleText { Style: (...$C.@TitleStyle); } }
+  #Content { LayoutMode: Top; Padding: (Full: 24);
+   Group { LayoutMode: Left; Anchor: (Height: 34, Bottom: 8);
+    Label #Count { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 20, RenderBold: true, TextColor: #dec68d); }
+    Label #Contribution { Anchor: (Width: 350); Style: (...$C.@DefaultLabelStyle, FontSize: 15, HorizontalAlignment: End, TextColor: #b7c9bb); }
+   }
+   Label { Text: "Prédios em fila cuja construção já começou. Seu Aprendiz viaja para o edifício e coloca peças ao alcance."; Anchor: (Height: 42, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
+   Group { LayoutMode: Left; FlexWeight: 1; Anchor: (Bottom: 14);
+    Group { FlexWeight: 3; LayoutMode: Top; Background: $T.@Panel; Padding: (Full: 14); Anchor: (Right: 14);
+     Label { Text: "PRIORIDADE DO JARDIM"; Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #dec68d); }
+     Label #QueueEmpty { Text: "Escolha um projeto do conselho municipal."; Anchor: (Height: 52); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
+     Group #Queue { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; }
+    }
+    Group { FlexWeight: 2; LayoutMode: Top; Background: $T.@Inset; Padding: (Full: 14);
+     Label { Text: "CONSTRUÇÃO DA CIDADE"; Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #b7c9bb); }
+     Label #AvailableEmpty { Text: "Nenhuma outra construção está pronta. Iniciar um edifício e fornecer seus materiais primeiro."; Anchor: (Height: 80); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
+     Group #Available { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; }
+    }
+   }
+   Label #YardStatus { Anchor: (Height: 40, Bottom: 10); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true, TextColor: #dec68d); }
+   Group { LayoutMode: Left; Anchor: (Height: 38, Bottom: 12);
+    $C.@TextButton #Pause { Text: "Pausa"; FlexWeight: 1; Anchor: (Right: 12); }
+    $C.@SecondaryTextButton #Refresh { Text: "Actualizar os projectos"; Anchor: (Width: 200, Right: 12); }
+    $C.@SecondaryTextButton #Bench { Text: "Craft neste banco"; Anchor: (Width: 210, Right: 12); Visible: false; }
+    $C.@SecondaryTextButton #Station { Text: "Detalhes da estação"; Anchor: (Width: 190); }
+   }
+   Label { Text: "Cada quintal precisa de uma bancada de trabalho. Um Aprendiz trabalha para cada quintal. Construir habilidades e equipamentos melhorar o seu ritmo. A construção comum e a ajuda do construtor do núcleo continuam como de costume."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #b7c9bb); }
+  }
+ }
+}
+$C.@BackButton {}

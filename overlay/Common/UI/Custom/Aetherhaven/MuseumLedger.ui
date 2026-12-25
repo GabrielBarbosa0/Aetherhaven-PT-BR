@@ -1,0 +1,77 @@
+$C = "../Common.ui";
+$M = "MuseumTheme.ui";
+// S3 The Collector's Ledger as an open book (m2-screens). Left page: the Count, the wings, the Wanted line, new
+// arrivals. Right page: the chosen wing. Nothing is placed from it.
+$C.@PageOverlay { LayoutMode: Middle;
+ Group #LedgerBook { Anchor: (Width: 1200, Height: 770); Background: $M.@Frame; Padding: (Full: 20);
+  Group { LayoutMode: Left;
+   Group #LedgerLeft { Anchor: (Width: 450); Background: $M.@Page; Padding: (Full: 18, Top: 14); LayoutMode: Top;
+    Group #LedgerRibbon { Anchor: (Height: 44, Left: 6, Right: 6); Background: $M.@Ribbon;
+     Label #LedgerTitle { Anchor: (Left: 24, Right: 24); Text: "O Livro do Coletor"; Style: $M.@HeadLabel; }
+    }
+    Label #LedgerSummary { Anchor: (Height: 30, Top: 8); Text: "57 DE 285 ON Show"; Style: (FontName: "Secondary", FontSize: 20, TextColor: #3a2418, HorizontalAlignment: Center, VerticalAlignment: Center); }
+    Group { Anchor: (Height: 18, Left: 24, Right: 24, Top: 2); Background: $M.@Track; OutlineSize: 1; OutlineColor: #4f2f20; Padding: (Full: 2);
+     ProgressBar #LedgerCount { Bar: $M.@Fill; Value: 0.0; }
+    }
+    Label #LedgerHowTo { Anchor: (Height: 34, Top: 6, Left: 8, Right: 8); Style: (...$M.@InkLabel, FontSize: 12, Wrap: true, HorizontalAlignment: Center, TextColor: #6b5444); }
+    Group #LedgerPatrons { Anchor: (Height: 22, Top: 2, Left: 24, Right: 24); LayoutMode: Left; Visible: false;
+     ItemIcon #PatronsCoin { Anchor: (Width: 20, Height: 20); }
+     Label #PatronsText { FlexWeight: 1; Anchor: (Left: 6); Style: (...$M.@InkLabel, FontSize: 12, VerticalAlignment: Center, TextColor: #6b5444); }
+    }
+    $M.@Rule {}
+    Label #WingsHead { Anchor: (Height: 18); Text: "OS VINHOS"; Style: $M.@SmallHead; }
+    Group #WingScroll { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle;
+     Group #Wings { LayoutMode: Top; }
+    }
+    $M.@Rule {}
+    Group #LedgerWanted { Anchor: (Height: 66); Background: $M.@Card; Visible: false;
+     Group { Anchor: (Left: 6, Top: 5, Width: 56, Height: 56); Background: $M.@Slot;
+      ItemIcon #WantedIcon { Anchor: (Left: 10, Top: 10, Width: 36, Height: 36); }
+      Group #WantedShade { Anchor: (Left: 6, Top: 6, Width: 44, Height: 44); Background: #2a2228(0.86); }
+     }
+     Label #WantedHead { Anchor: (Left: 72, Top: 6, Right: 8, Height: 16); Text: "QUERIA ESTA SEMANA"; Style: $M.@SmallHead; }
+     Label #WantedText { Anchor: (Left: 72, Top: 24, Right: 8, Height: 38); Style: (...$M.@InkLabel, FontSize: 12, Wrap: true); }
+    }
+    Group #LedgerArrivals { Anchor: (Height: 50, Top: 6); LayoutMode: Left; Visible: false;
+     Label #ArrivalsHead { Anchor: (Width: 96); Text: "NOVIDADES"; Style: (...$M.@SmallHead, VerticalAlignment: Center, Wrap: true); }
+     Group #Arrivals { FlexWeight: 1; LayoutMode: Left; }
+    }
+    Label #LedgerStorage { Anchor: (Height: 18, Top: 2); Visible: false; Style: (...$M.@InkLabel, FontSize: 12, TextColor: #94806c); }
+   }
+   Group #LedgerSpine { Anchor: (Width: 16); LayoutMode: Left;
+    Group { Anchor: (Width: 4); Background: #a6968e; }
+    Group { Anchor: (Width: 8); Background: #2f1712; }
+    Group { Anchor: (Width: 4); Background: #a6968e; }
+   }
+   Group #LedgerRight { FlexWeight: 1; Background: $M.@Page; Padding: (Full: 18, Top: 14); LayoutMode: Top;
+    Group { Anchor: (Height: 68); LayoutMode: Left;
+     Group { Anchor: (Width: 64, Height: 64); Background: $M.@Slot;
+      ItemIcon #WingBigIcon { Anchor: (Left: 12, Top: 12, Width: 40, Height: 40); }
+     }
+     Group { FlexWeight: 1; LayoutMode: Top; Padding: (Left: 14);
+      Label #WingTitle { Anchor: (Height: 30); Style: (FontName: "Secondary", FontSize: 22, TextColor: #7a2430); }
+      Label #WingBlurb { Anchor: (Height: 34); Style: (...$M.@InkLabel, FontSize: 12, Wrap: true, TextColor: #6b5444); }
+     }
+     Label #WingProgressText { Anchor: (Width: 96); Style: (FontName: "Secondary", FontSize: 20, TextColor: #3a2418, HorizontalAlignment: End, VerticalAlignment: Center); }
+    }
+    Group { Anchor: (Height: 16, Top: 6); Background: $M.@Track; OutlineSize: 1; OutlineColor: #4f2f20; Padding: (Full: 2);
+     ProgressBar #WingProgress { Bar: $M.@Fill; Value: 0.0; }
+    }
+    $M.@Rule {}
+    Group #ExhibitScroll { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle;
+     Group #Exhibits { LayoutMode: Top; }
+    }
+    $M.@Rule {}
+    Label #RewardsTitle { Anchor: (Height: 18); Text: "Agradecimentos do Curador"; Style: $M.@SmallHead; }
+    Group #Rewards { Anchor: (Height: 84, Top: 4); LayoutMode: Left; }
+    Group { Anchor: (Height: 36, Top: 6); LayoutMode: Left;
+     Label #LedgerNote { FlexWeight: 1; Style: (...$M.@InkLabel, FontSize: 13, VerticalAlignment: Center, TextColor: #7a2430); }
+     Button #LedgerGo { Anchor: (Width: 150, Height: 36); Style: $M.@ButtonStyle; Visible: false;
+      Label #LedgerGoText { Text: "Vai para o quarto."; Style: $M.@ButtonLabel; HitTestVisible: false; }
+     }
+    }
+   }
+  }
+ }
+}
+$C.@BackButton {}

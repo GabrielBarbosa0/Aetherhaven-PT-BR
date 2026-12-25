@@ -1,0 +1,6 @@
+discovered = Landmark descoberto
+marker.abandoned = {name}, abandonado
+marker.cleared = {name}, limpo
+marker.otherOutpost = Posto avançado de {town}
+marker.unknown = Marca de terreno inexplorado
+marker.vacant = {name}, vago

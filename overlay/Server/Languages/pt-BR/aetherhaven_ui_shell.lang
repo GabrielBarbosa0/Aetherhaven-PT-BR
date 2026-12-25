@@ -1,0 +1,90 @@
+# Split from server.lang — keys unchanged (same lookups as before; Java uses server.<key>).
+# Bundle: treasury debug lines, quest journal log, dialogue shell, plot construction shelf, Gaia statue small
+
+# === UI: town treasury (messages & debug tax) ===
+# UI — treasury
+aetherhaven.ui.treasury.coinsLine=Moedas de ouro armazenadas: {count}
+aetherhaven.ui.treasury.depositNoCoins=Você não tem moedas de ouro para depositar.
+aetherhaven.ui.treasury.depositRemoveFailed=Não foi possível remover moedas do inventário.
+aetherhaven.ui.treasury.deposited=Depositadas {count} moedas de ouro.
+aetherhaven.ui.treasury.makeRoom=Libere espaço no seu estoque.
+aetherhaven.ui.treasury.couldNotAddCoins=Não foi possível adicionar moedas.
+aetherhaven.ui.treasury.withdrew=Retiraram {count} moedas de ouro.
+aetherhaven.ui.treasury.tax.comfortPercent={pct}%
+aetherhaven.ui.treasury.notificationTaxCollected={town}: {amount} em impostos arrecadados
+aetherhaven.ui.treasury.debug.taxBreakdownIntro=Detalhamento de impostos (os aldeões carregados usam as necessidades em tempo real; as linhas da lista que não estão em blocos carregados usam as últimas necessidades salvas, quando disponíveis):
+aetherhaven.ui.treasury.debug.titheNoHall=Dízimo: não há prefeitura completa nesta cidade.
+aetherhaven.ui.treasury.debug.titheZero=Dízimo: 0 ouro (sem residentes elegíveis ou 0 devido a cálculos de política). Detalhamento: /aetherhaven detalhamento de impostos
+aetherhaven.ui.treasury.debug.titheApplied=Dízimo aplicado: +{amount} de ouro para o tesouro (mesmas regras da coleta matinal).
+aetherhaven.ui.treasury.debug.state2=townHallComplete={a} morningWindow={b} dawnEpochDay={c} treasuryLastTaxDay={d} wouldCollectNextMorningTick={e}
+aetherhaven.ui.treasury.debug.state3=política={a} maxPorResidente={b} linhasDeResidentes={c} simuladoAgora={d}
+aetherhaven.ui.treasury.debug.villagerLine={name} ({kind}) conforto={comfort} ouro={gold}
+aetherhaven.ui.treasury.debug.state4=somaResidentes={a} fundadorAtivo={b} fundadorPermille={c} apósFundador={d}
+aetherhaven.ui.treasury.debug.state5=stewardsFeastTax={a} feastPermille={b} finalTotal={c}
+
+# === UI: town journal (quest list messages) ===
+aetherhaven.ui.questJournal.needTown=Você precisa de uma cidade neste mundo para usar esta aba.
+aetherhaven.ui.questJournal.noPermission=Você não pode gerenciar missões da cidade.
+aetherhaven.ui.questJournal.noActive=Não há missões ativas no momento.
+aetherhaven.ui.questJournal.hint=Selecione uma missão à esquerda para lê-la aqui.
+aetherhaven.ui.questJournal.questForName={title} para {name}
+aetherhaven.ui.questJournal.questDescriptionForName={body} Atribua {name} na placa da casa quando estiver pronta.
+
+# === UI: NPC dialogue page (shell / errors) ===
+# UI — dialogue
+aetherhaven.ui.dialogue.title=Diálogo
+aetherhaven.ui.dialogue.unknown=Diálogo desconhecido: {id}
+aetherhaven.ui.dialogue.missingNode=Nó ausente: {id}
+
+# === UI: plot construction (resident shelf, materials) ===
+# UI — plot construction
+aetherhaven.ui.plotConstruction.buildingTitle=Prédio
+aetherhaven.ui.plotConstruction.plotSignTitle=Sinalização do terreno
+aetherhaven.ui.plotConstruction.noConstruction=Nenhuma construção está configurada para este terreno.
+aetherhaven.ui.plotConstruction.assemblingHint=Este terreno já está em construção. Verifique o local com a equipe de construção.
+aetherhaven.ui.plotConstruction.alreadyAssembling=Este enredo já está em construção.
+aetherhaven.ui.plotConstruction.buildFailedTitle=Não foi possível iniciar a construção.
+aetherhaven.ui.plotConstruction.buildFailedPaste=Algo impediu o início da compilação. Tente novamente em instantes.
+aetherhaven.ui.plotConstruction.buildFailedPayment=Não foi possível pagar por esta construção. Verifique seu ouro e materiais.
+aetherhaven.ui.plotConstruction.buildFailedUnavailable=Não foi possível iniciar a compilação agora. Tente novamente em instantes.
+aetherhaven.ui.plotConstruction.assignResidentHint=Escolha quem vai morar nesta casa.
+aetherhaven.ui.plotConstruction.houseResidentUnassigned=Não atribuído
+aetherhaven.ui.plotConstruction.couldNotLoadPlayerData=Não foi possível carregar os dados do jogador.
+aetherhaven.ui.plotConstruction.townDataMissing=Não foram encontrados dados municipais para este quarteirão.
+aetherhaven.ui.plotConstruction.clearedHome=Tarefa para casa concluída.
+aetherhaven.ui.plotConstruction.updatedHome=Tarefa de casa atualizada.
+aetherhaven.ui.plotConstruction.plotRemoved=O terreno foi removido e o token do terreno foi retornado.
+aetherhaven.ui.plotConstruction.materialLine={item} x{need} (tem {have})
+aetherhaven.ui.plotConstruction.materialsProgress={ready} de materiais {total} prontos
+aetherhaven.ui.plotConstruction.depositOneHint=Clique para depositar só isto
+aetherhaven.ui.plotConstruction.treasuryGold=Moedas de ouro: {available} / {required}
+aetherhaven.ui.plotConstruction.couldNotLoadMembers=Não foi possível carregar os dados do jogador.
+
+# === UI: Gaia statue (small messages) ===
+# UI — Gaia statue
+aetherhaven.ui.gaiaStatue.notEnoughEssence=Essência vital insuficiente (necessário {need}).
+aetherhaven.ui.gaiaStatue.essenceRemoveFailed=Não foi possível remover a essência vital do inventário.
+
+# === UI: Statue of Gaia (revival panel) ===
+aetherhaven.ui.gaiaStatue.title=Estátua de Gaia
+aetherhaven.ui.gaiaStatue.hint=Cada renascimento consome {cost} essência vital.
+aetherhaven.ui.gaiaStatue.row={name} ({profession}): {status}
+aetherhaven.ui.gaiaStatue.status.present=Na cidade
+aetherhaven.ui.gaiaStatue.status.missing=Ausente
+aetherhaven.ui.gaiaStatue.reviveSuccess=Um fio de vida retorna à praça.
+aetherhaven.ui.gaiaStatue.reviveFailed=A bênção não surtiu efeito. A essência foi devolvida.
+aetherhaven.ui.gaiaStatue.footer=Somente o dono da cidade pode usar essa bênção. Moradores desaparecidos podem ser chamados de volta perto da estátua.
+aetherhaven.ui.gaiaStatue.revive=Reviver
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.ui.dialogue.continue = Continuar
+aetherhaven.ui.gaiaStatue.appearanceFailed = A estátua não pôde ser alterada. Verifique suas permissões e se a estátua ainda está lá.
+aetherhaven.ui.gaiaStatue.appearanceFooter = Esta escolha é salva com a estátua e incluída ao exportar sua construção.
+aetherhaven.ui.gaiaStatue.appearanceHint = Escolha uma aparência de estátua. Os poderes e a pegada de posicionamento de Gaia permanecem os mesmos.
+aetherhaven.ui.gaiaStatue.appearancePermission = Você precisa de permissão para gerenciar construções ou de uma sessão ativa do editor contendo esta estátua.
+aetherhaven.ui.gaiaStatue.appearanceTab = Aparência
+aetherhaven.ui.gaiaStatue.reviveTab = Reviva os aldeões
+aetherhaven.ui.gaiaStatue.select = Selecione
+aetherhaven.ui.gaiaStatue.selected = Selecionado
+aetherhaven.ui.plotConstruction.homeNeedsQuest = Aceite a missão da casa deste residente antes de dar-lhe uma casa.
+aetherhaven.ui.plotConstruction.homeUnavailable = Esta casa não pode receber residentes neste momento.

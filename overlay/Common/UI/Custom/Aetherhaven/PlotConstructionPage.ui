@@ -1,0 +1,922 @@
+$C = "../Common.ui";
+$T = "TownUiTheme.ui";
+$Sounds = "../Sounds.ui";
+
+@TabIconLbl = (
+  FontSize: 6,
+  TextColor: #ffffff(0.01),
+  HorizontalAlignment: Center,
+  VerticalAlignment: Center
+);
+
+@MgmtTabIconStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../house_icon_256.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../house_icon_256.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../house_icon_256.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../house_icon_256.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+@MgmtTabFoodStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../food_icon_256.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../food_icon_256.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../food_icon_256.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../food_icon_256.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+@MgmtTabGroupStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../group_icon_256.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../group_icon_256.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../group_icon_256.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../group_icon_256.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+@MgmtTabMoveStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../move_icon_256.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../move_icon_256.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../move_icon_256.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../move_icon_256.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+@MgmtTabDialogueStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../dialogue.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../dialogue.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../dialogue.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../dialogue.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+@MgmtTabPaintStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../paintbrush.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../paintbrush.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../paintbrush.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../paintbrush.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+@RescueTeleportButtonStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../teleport.png", Border: 0, Color: #ffffff), LabelStyle: (...@TabIconLbl)),
+  Hovered: (Background: PatchStyle(TexturePath: "../teleport.png", Border: 0, Color: #c5d0dc), LabelStyle: (...@TabIconLbl)),
+  Pressed: (Background: PatchStyle(TexturePath: "../teleport.png", Border: 0, Color: #8fa0b0), LabelStyle: (...@TabIconLbl)),
+  Disabled: (Background: PatchStyle(TexturePath: "../teleport.png", Border: 0, Color: #5c6a78(0.85)), LabelStyle: (...@TabIconLbl)),
+  Sounds: $Sounds.@ButtonsLight
+);
+
+// Default $C.@TextButton uses Primary.png with HorizontalBorder 80 (~172px min). Compact row buttons need Border 12.
+@PlotActionBtnBorder = 12;
+@PlotBuildButtonStyle = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "../Common/Buttons/Primary.png", Border: @PlotActionBtnBorder), LabelStyle: $C.@DefaultButtonLabelStyle),
+  Hovered: (Background: PatchStyle(TexturePath: "../Common/Buttons/Primary_Hovered.png", Border: @PlotActionBtnBorder), LabelStyle: $C.@DefaultButtonLabelStyle),
+  Pressed: (Background: PatchStyle(TexturePath: "../Common/Buttons/Primary_Pressed.png", Border: @PlotActionBtnBorder), LabelStyle: $C.@DefaultButtonLabelStyle),
+  Disabled: (Background: PatchStyle(TexturePath: "../Common/Buttons/Disabled.png", Border: @PlotActionBtnBorder), LabelStyle: $C.@DefaultButtonDisabledLabelStyle),
+  Sounds: $Sounds.@ButtonsLight
+);
+
+$C.@PageOverlay {
+  LayoutMode: Top;
+
+  Group {
+    FlexWeight: 1;
+    Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+
+    Group {
+      LayoutMode: Middle;
+      Anchor: (Full: 0);
+
+    $C.@DecoratedContainer #RecordsWindow {
+      Anchor: (Width: 620);
+
+      #Title {
+        Label #ShellTitleText {
+          Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+          Padding: (Horizontal: 19);
+          Text: "";
+        }
+      }
+
+      #Content {
+        LayoutMode: Top;
+        Padding: (Full: 24);
+
+        Group #ManagementTabStrip {
+          LayoutMode: Left;
+          Visible: false;
+          Anchor: (Bottom: 14, Left: 0, Right: 0);
+          Padding: (Horizontal: 6, Vertical: 8);
+          Background: $T.@Panel;
+
+          Group { FlexWeight: 1; }
+
+          TextButton #TabPlotButton {
+            Style: @MgmtTabIconStyle;
+            TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+            Anchor: (Height: 40, Width: 44);
+            Padding: (Full: 0);
+            Text: ".";
+            TooltipText: "";
+          }
+
+          Group { FlexWeight: 1; }
+
+          TextButton #TabNeedsButton {
+            Style: @MgmtTabFoodStyle;
+            TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+            Anchor: (Height: 40, Width: 44);
+            Padding: (Full: 0);
+            Text: ".";
+            TooltipText: "";
+          }
+
+          Group { FlexWeight: 1; }
+
+          TextButton #TabPlayersButton {
+            Style: @MgmtTabGroupStyle;
+            TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+            Anchor: (Height: 40, Width: 44);
+            Padding: (Full: 0);
+            Text: ".";
+            TooltipText: "";
+          }
+
+          Group { FlexWeight: 1; }
+
+          TextButton #TabLogButton {
+            Style: @MgmtTabDialogueStyle;
+            TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+            Anchor: (Height: 40, Width: 44);
+            Padding: (Full: 0);
+            Text: ".";
+            TooltipText: "";
+          }
+
+          Group { FlexWeight: 1; }
+
+          TextButton #TabPaintButton {
+            Style: @MgmtTabPaintStyle;
+            TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+            Anchor: (Height: 40, Width: 44);
+            Padding: (Full: 0);
+            Text: ".";
+            TooltipText: "";
+          }
+
+          Group { FlexWeight: 1; }
+
+          TextButton #TabMoveButton {
+            Style: @MgmtTabMoveStyle;
+            TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+            Anchor: (Height: 40, Width: 44);
+            Padding: (Full: 0);
+            Text: ".";
+            TooltipText: "";
+          }
+
+          Group { FlexWeight: 1; }
+        }
+
+        Group #PlotTabContent {
+          LayoutMode: TopScrolling;
+          ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          Anchor: (Height: 540);
+
+          Group #PlotTabScrollBody {
+            LayoutMode: Top;
+
+          Label #BuildingTitle {
+            Anchor: (Bottom: 8);
+            Style: (...$C.@DefaultLabelStyle, FontSize: 22, TextColor: #e0c891, RenderBold: true);
+          }
+
+          Label #Description {
+            Anchor: (Left: 0, Right: 0, Bottom: 12);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+          }
+
+          Group #PlayerShopNpcBuyRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+            Padding: (Horizontal: 8, Vertical: 8);
+            Background: (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+            $C.@SecondaryTextButton #ShopStaff { Text: "Gerenciar o pessoal da loja"; Anchor: (Height: 38, Bottom: 10); }
+
+            Group #PlayerShopNpcBuyAllowRow {
+              LayoutMode: Left;
+
+              $C.@CheckBox #PlayerShopNpcBuyToggle {}
+
+              Label #PlayerShopNpcBuyLabel {
+                Text: "";
+                Style: (...$C.@DefaultLabelStyle, VerticalAlignment: Center, TextColor: #e8dcc8, Wrap: true);
+                Anchor: (Left: 11);
+                FlexWeight: 1;
+              }
+            }
+          }
+
+          Group #TouristManifestRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Label #TouristManifestHeader {
+              Style: (...$C.@DefaultLabelStyle, RenderBold: true);
+              Anchor: (Bottom: 6);
+            }
+
+            Label #TouristManifestEmpty {
+              Style: (...$C.@DefaultLabelStyle, TextColor: #a89878, Wrap: true);
+              Anchor: (Bottom: 8);
+              Visible: false;
+            }
+
+            Group #TouristManifestScroll {
+              LayoutMode: TopScrolling;
+              ScrollbarStyle: $C.@DefaultScrollbarStyle;
+              Anchor: (Height: 220, Bottom: 8);
+
+              Group #TouristManifestRows {
+                LayoutMode: Top;
+              }
+            }
+
+            $C.@SecondaryTextButton #ClearVisitingTouristsButton {
+              Text: "";
+              Anchor: (Width: 200, Height: 36);
+            }
+
+            Group #VisitorPortalTravelRow {
+              LayoutMode: Top;
+              Anchor: (Top: 10);
+              Padding: (Horizontal: 8, Vertical: 8);
+              Background: (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+              Group #VisitorPortalTravelAllowRow {
+                LayoutMode: Left;
+                Anchor: (Bottom: 8);
+
+                $C.@CheckBox #VisitorPortalTravelToggle {}
+
+                Label #VisitorPortalTravelLabel {
+                  Text: "";
+                  Style: (...$C.@DefaultLabelStyle, VerticalAlignment: Center, TextColor: #e8dcc8, Wrap: true);
+                  Anchor: (Left: 11);
+                  FlexWeight: 1;
+                }
+              }
+
+              Group #VisitorPortalMembersOnlyRow {
+                LayoutMode: Left;
+                Anchor: (Bottom: 8);
+
+                $C.@CheckBox #VisitorPortalMembersOnlyToggle {}
+
+                Label #VisitorPortalMembersOnlyLabel {
+                  Text: "";
+                  Style: (...$C.@DefaultLabelStyle, VerticalAlignment: Center, TextColor: #e8dcc8, Wrap: true);
+                  Anchor: (Left: 11);
+                  FlexWeight: 1;
+                }
+              }
+
+              Group #VisitorPortalColorRow {
+                LayoutMode: Left;
+
+                TextButton #VisitorPortalColorPreviewIcon {
+                  Anchor: (Width: 32, Height: 32, Right: 10);
+                  Style: @RescueTeleportButtonStyle;
+                  Text: "";
+                  Disabled: true;
+                  HitTestVisible: false;
+                }
+
+                Label #VisitorPortalColorLabel {
+                  Text: "";
+                  Style: (...$C.@DefaultLabelStyle, VerticalAlignment: Center, TextColor: #e8dcc8, Wrap: true);
+                  Anchor: (Right: 10);
+                  FlexWeight: 1;
+                }
+
+                $C.@SecondaryTextButton #ChooseVisitorPortalColorButton {
+                  Text: "";
+                  Anchor: (Width: 200, Height: 36);
+                }
+              }
+            }
+          }
+
+          Group #GuardManifestRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Label #GuardManifestHeader {
+              Style: (...$C.@DefaultLabelStyle, RenderBold: true);
+              Anchor: (Bottom: 6);
+            }
+
+            Label #GuardManifestEmpty {
+              Style: (...$C.@DefaultLabelStyle, TextColor: #a89878, Wrap: true);
+              Anchor: (Bottom: 8);
+              Visible: false;
+            }
+
+            Group #GuardManifestScroll {
+              LayoutMode: TopScrolling;
+              ScrollbarStyle: $C.@DefaultScrollbarStyle;
+              Anchor: (Height: 220, Bottom: 8);
+
+              Group #GuardManifestRows {
+                LayoutMode: Top;
+              }
+            }
+          }
+
+          Group #VillagerRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Label #VillagerLabel {
+              Style: $C.@DefaultLabelStyle;
+            }
+          }
+
+          Group #TreasuryRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Label #TreasuryLabel {
+              Style: $C.@DefaultLabelStyle;
+            }
+          }
+
+          Label #MaterialsHeader {
+            Text: "";
+            Anchor: (Bottom: 6);
+            Style: (...$C.@DefaultLabelStyle, RenderBold: true);
+          }
+
+          Label #MaterialsProgress {
+            Text: "";
+            Anchor: (Bottom: 6);
+            Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0);
+            Visible: false;
+          }
+
+          Group #MaterialsScroll {
+            LayoutMode: TopScrolling;
+            Anchor: (Height: 200, Bottom: 8);
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+            Group #MaterialsGrid {
+              LayoutMode: Top;
+            }
+          }
+
+          Group {
+            Anchor: (Vertical: 12, Height: 1);
+            Background: #5e512c(0.0);
+          }
+
+          Group #ManagementPlotActions {
+            LayoutMode: Middle;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Group {
+              LayoutMode: Left;
+
+              $C.@SecondaryTextButton #ReconstructBuildingButton {
+                FlexWeight: 1;
+                Anchor: (Height: 36);
+                Padding: (Horizontal: 12);
+                Text: "";
+              }
+
+              $C.@SecondaryTextButton #GetMoveTokenButton {
+                FlexWeight: 1;
+                Anchor: (Height: 36, Left: 8);
+                Padding: (Horizontal: 12);
+                Text: "";
+              }
+
+              $C.@SecondaryTextButton #ExpandTerritoryButton {
+                FlexWeight: 1;
+                Anchor: (Height: 36, Left: 8);
+                Padding: (Horizontal: 12);
+                Text: "";
+                Visible: false;
+              }
+            }
+          }
+
+          Group #WorkplaceAssignSection {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Label #WorkplaceAssignHint {
+              Style: (...$C.@DefaultLabelStyle, Wrap: true);
+              Anchor: (Bottom: 8);
+            }
+
+            Group #WorkplaceAssignRoleScroll {
+              LayoutMode: TopScrolling;
+              ScrollbarStyle: $C.@DefaultScrollbarStyle;
+              Anchor: (Height: 280, Bottom: 4);
+
+              Group #WorkplaceAssignRoleRows {
+                LayoutMode: Top;
+              }
+            }
+          }
+
+          Group #PerkTreeTabStrip {
+            LayoutMode: Left;
+            Visible: false;
+            Anchor: (Bottom: 8);
+
+            $C.@SecondaryTextButton #PerkTabProductionButton {
+              Text: "";
+              Anchor: (Right: 8, Height: 36, Width: 140);
+            }
+
+            $C.@SecondaryTextButton #PerkTabRestaurantButton {
+              Text: "";
+              Anchor: (Height: 36, Width: 140);
+            }
+          }
+
+          Group #ProductionUpgradeTreeSlot {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+          }
+
+          Group #HouseResidentRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+
+            Label #HouseResidentHint {
+              Style: (...$C.@DefaultLabelStyle, Wrap: true);
+              Anchor: (Bottom: 8);
+            }
+
+            Group #HouseResidentHideElsewhereCheckbox {
+              LayoutMode: Left;
+              Anchor: (Bottom: 8);
+
+              $C.@CheckBox #CheckBox {
+              }
+
+              Label #HouseResidentHideElsewhereLabel {
+                Text: "";
+                TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+                Anchor: (Right: 30, Left: 11);
+                Style: (...$C.@DefaultLabelStyle, VerticalAlignment: Center);
+              }
+            }
+
+            Group #HouseResidentSlotScroll {
+              LayoutMode: TopScrolling;
+              ScrollbarStyle: $C.@DefaultScrollbarStyle;
+              Anchor: (Height: 220, Bottom: 4);
+
+              Group #HouseResidentSlotRows {
+                LayoutMode: Top;
+              }
+            }
+          }
+
+          Group #DecorationBuildRow {
+            LayoutMode: Top;
+            Visible: false;
+            Anchor: (Bottom: 12);
+            Padding: (Horizontal: 8, Vertical: 8);
+            Background: (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+            Group #DecorationBuildAllowRow {
+              LayoutMode: Left;
+
+              $C.@CheckBox #DecorationBuildToggle {}
+
+              Label #DecorationBuildLabel {
+                Text: "";
+                TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+                Style: (...$C.@DefaultLabelStyle, VerticalAlignment: Center, TextColor: #e8dcc8, Wrap: true);
+                Anchor: (Left: 11);
+                FlexWeight: 1;
+              }
+            }
+
+            Label #DecorationBuildHint {
+              Text: "";
+              Visible: false;
+              Style: (...$C.@DefaultLabelStyle, TextColor: #a89878, Wrap: true);
+              Anchor: (Top: 8);
+            }
+          }
+
+          Group #PlotActionRow {
+            LayoutMode: Left;
+            Visible: false;
+            Anchor: (Bottom: 8, Left: 0, Right: 0);
+
+            Group {
+              FlexWeight: 1;
+            }
+
+            Group #PlotActionButtons {
+              LayoutMode: Left;
+
+              $C.@SecondaryTextButton #PickUpPlotButton {
+                Anchor: (Width: 108, Height: 36, Right: 14);
+                Padding: (Horizontal: 10);
+                Text: "";
+              }
+
+              $C.@SecondaryTextButton #DepositMaterialsButton {
+                Anchor: (Width: 108, Height: 36, Right: 14);
+                Padding: (Horizontal: 10);
+                Text: "";
+              }
+
+              TextButton #BuildButton {
+                Style: @PlotBuildButtonStyle;
+                Anchor: (Width: 108, Height: 36);
+                Padding: (Horizontal: 10);
+                Text: "";
+              }
+            }
+
+            Group {
+              FlexWeight: 1;
+            }
+          }
+          }
+        }
+
+        Group #PlayersTabContent {
+          Anchor: (Height: 540);
+          LayoutMode: TopScrolling;
+          ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          Visible: false;
+
+          Label #PlayersHint {
+            Anchor: (Bottom: 8);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group #MemberRows {
+            LayoutMode: Top;
+          }
+
+          Label #InviteLabel {
+            Text: "";
+            Anchor: (Top: 12, Bottom: 6);
+            Style: (...$C.@DefaultLabelStyle, RenderBold: true);
+          }
+
+          $C.@TextField #InvitePlayerInput {
+            Anchor: (Top: 4, Height: 44, Left: 0, Right: 0);
+            PlaceholderText: "";
+          }
+
+          $C.@TextButton #InviteSendButton {
+            Text: "";
+            Anchor: (Top: 14);
+          }
+        }
+      }
+    }
+    }
+
+    Group #MoveBuildingModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 420);
+
+        #Title {
+          Label #MoveBuildingModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #MoveBuildingModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #MoveBuildingConfirmButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #MoveBuildingCancelButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #ReconstructBuildingModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 420);
+
+        #Title {
+          Label #ReconstructBuildingModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #ReconstructBuildingModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #ReconstructBuildingConfirmButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #ReconstructBuildingCancelButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #GetMoveTokenModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 420);
+
+        #Title {
+          Label #GetMoveTokenModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #GetMoveTokenModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #GetMoveTokenConfirmButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #GetMoveTokenCancelButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #PickUpPlotModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 420);
+
+        #Title {
+          Label #PickUpPlotModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #PickUpPlotModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@CancelTextButton #PickUpPlotCancelButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@TextButton #PickUpPlotConfirmButton {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #VisitorPortalColorPickerModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 400);
+
+        #Title {
+          Label #VisitorPortalColorPickerTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 16);
+
+          Label #VisitorPortalColorPickerHint {
+            Style: (...$C.@DefaultLabelStyle, TextColor: #a89878, Wrap: true);
+            Anchor: (Bottom: 12);
+            Text: "";
+          }
+
+          Group #VisitorPortalColorPresetGrid {
+            LayoutMode: Top;
+            Anchor: (Bottom: 14);
+          }
+
+          $C.@CancelTextButton #VisitorPortalColorPickerCancelButton {
+            Text: "";
+            Anchor: (Width: 160, Height: 36);
+          }
+        }
+      }
+    }
+
+    Group #WorkplaceWorkerPickerModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 480);
+
+        #Title {
+          Label #WorkplaceWorkerPickerTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 16);
+
+          $C.@TextField #WorkplaceWorkerSearch {
+            Anchor: (Height: 36, Bottom: 12);
+            PlaceholderText: "Search by name";
+          }
+
+          Label #WorkplaceWorkerSearchEmpty {
+            Visible: false;
+            Anchor: (Height: 24, Bottom: 6);
+            Style: $C.@DefaultLabelStyle;
+            Text: "Sem residentes correspondentes";
+          }
+
+          Group #WorkplaceWorkerListScroll {
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+            Anchor: (Height: 320, Bottom: 12);
+
+            Group #WorkplaceWorkerRows {
+              LayoutMode: Top;
+            }
+          }
+
+          $C.@CancelTextButton #WorkplaceWorkerPickerCancelButton {
+            Text: "";
+          }
+        }
+      }
+    }
+
+    Group #HouseResidentPickerModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 480);
+
+        #Title {
+          Label #HouseResidentPickerTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 16);
+
+          $C.@TextField #HouseResidentSearch {
+            Anchor: (Height: 36, Bottom: 12);
+            PlaceholderText: "Search by name";
+          }
+
+          Label #HouseResidentSearchEmpty {
+            Visible: false;
+            Anchor: (Height: 24, Bottom: 6);
+            Style: $C.@DefaultLabelStyle;
+            Text: "Sem residentes correspondentes";
+          }
+
+          Group #HouseResidentListScroll {
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+            Anchor: (Height: 320, Bottom: 12);
+
+            Group #HouseResidentRows {
+              LayoutMode: Top;
+            }
+          }
+
+          $C.@CancelTextButton #HouseResidentPickerCancelButton {
+            Text: "";
+          }
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

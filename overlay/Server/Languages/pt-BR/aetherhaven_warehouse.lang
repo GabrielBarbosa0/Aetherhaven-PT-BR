@@ -1,0 +1,13 @@
+aetherhaven.warehouse.matchingNoRoom = Não há mais espaço para esses itens.
+aetherhaven.warehouse.matchingNone = Nada do que você carrega corresponde ao que está armazenado aqui. Sua hotbar foi deixada sozinha.
+aetherhaven.warehouse.stacksPerSlot = Cada slot contém pilhas {count} de um item.
+aetherhaven.warehouse.storeMatching = Armazene itens correspondentes
+aetherhaven.warehouse.storedMatching = Itens correspondentes {count} armazenados.
+dialogue.couriers = Vamos rever as prioridades de trabalho da cidade.
+dialogue.storage = Deixa-me ver as lojas da cidade.
+items.ledger.description = Consulte os suprimentos da cidade, guarde seus pertences e recolha produtos finalizados. Todas as mesas de registro da mesma cidade compartilham o mesmo armazenamento.
+items.ledger.hint = Pressione [{key}] para abrir o armazém da cidade
+items.ledger.name = Mesa de Registros do Armazém
+items.supplyLink.description = Coloque perto de uma bancada de trabalho dentro de sua cidade para trabalhar com mercadorias de armazenamento geral, produtos artesanais e saídas de construção. Usa o mesmo alcance que os baús próximos. Sua cidade precisa de um gerente de armazém e você precisa de acesso ao armazenamento. Colete leite no celeiro em baldes primeiro.
+items.supplyLink.hint = Pressione [{key}] para abrir armazém
+items.supplyLink.name = Conexão de Suprimentos do Armazém

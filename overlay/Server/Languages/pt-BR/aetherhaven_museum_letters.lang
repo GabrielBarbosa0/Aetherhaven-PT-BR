@@ -1,0 +1,6 @@
+placard.tookOwed = A tua mochila estava cheia. A peça espera por ti na Porta do Museu.
+whatIsThis.ask = O que estou a segurar?
+whatIsThis.empty = Professor Quillfeather: Suas mãos estão vazias, meu amigo. Segura no que pensas e pergunta outra vez.
+whatIsThis.none = Professor Quillfeather: {item}? Uma coisa boa, tenho a certeza, mas não uma que o museu recolhe.
+whatIsThis.room = Oh, {item}! Que esplêndido. Seu lugar está esperando por ele em {room}.
+whatIsThis.shown = Professor Quillfeather: Ah, {item}. Nós já temos um no programa em {room}, então mantenha esse.

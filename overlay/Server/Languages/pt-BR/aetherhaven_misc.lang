@@ -1,0 +1,47 @@
+# Split from server.lang — keys unchanged (same lookups as before; Java uses server.<key>).
+# Bundle: blacksmith repair, dialogue command, banners, building staff items
+
+# === Blacksmith repair: UI results (Java open_blacksmith_repair, not JSON dialogue) ===
+aetherhaven.blacksmith.repair.insufficientGold=Sua bolsa é muito leve para esse conserto.
+aetherhaven.blacksmith.repair.success={itemName} está inteiro novamente. Como novo.
+commands.aetherhaven.dialogue.desc=Depuração: abrir uma árvore de diálogo por ID
+commands.aetherhaven.dialogue.treeId.desc=ID da árvore de diálogo (exemplo: aetherhaven_merchant)
+commands.aetherhaven.dialogue.entry.desc=Nó inicial opcional (raiz padrão)
+aetherhaven.interaction.dialogue=Pressione [{key}] para falar
+aetherhaven.banner.quest.completed.primary=Missão concluída
+aetherhaven.banner.quest.completed.secondary={name}
+aetherhaven.banner.assembly.complete.primary=Prédio concluído
+aetherhaven.banner.assembly.complete.secondary={name}
+aetherhaven.assembly.complete.chat={name} está pronto.
+aetherhaven.assembly.buildStarted.title=A construção começou.
+aetherhaven.assembly.buildStarted.body=O lote {name} está em construção. A placa de identificação do terreno foi removida durante a obra.
+aetherhaven.assembly.tracer.none_in_range=Não há pré-visualização de montagem ao alcance (aproxime-se ou verifique a permissão de construção da cidade).
+aetherhaven.assembly.staff.no_mana=Você não tem mana suficiente para colocar os blocos de construção. Segure o cajado para recuperar mana mais rapidamente e tente novamente.
+aetherhaven.banner.quest.started.primary=Missão iniciada
+aetherhaven.banner.quest.started.secondary={name}
+aetherhaven.banner.reputation.unlock.primary=Desbloqueado
+aetherhaven.banner.reputation.unlock.recipe={item}
+aetherhaven.banner.reputation.unlock.item={item} x{count}
+
+items.Aetherhaven_Building_Staff.name=Cajado de Construção de Cobre
+items.Aetherhaven_Building_Staff.description=Construa mais rápido nas placas de terreno. Segure a ação secundária nos marcadores verdes para colocar de uma vez uma área de até <color is="#4ade80">3×3×3</color>. A ação primária lança um raio até o marcador mais próximo. Concede <color is="#60a5fa">+50 de mana máxima</color>. Cada bloco custa <color is="#60a5fa">1 de mana</color>.
+items.Aetherhaven_Building_Staff_Iron.name=Cajado de Construção de Ferro
+items.Aetherhaven_Building_Staff_Iron.description=Igual à equipe de construção de cobre. O secundário preenche até <color is="#4ade80">5×5×5</color> nós de construção destacados de uma só vez. Enquanto estiver equipado, concede <color is="#60a5fa">+250 de mana máxima</color> e recuperação de mana mais rápida; cada bloco colocado custa <color is="#60a5fa">1 de mana</color>.
+items.Aetherhaven_Building_Staff_Thorium.name=Cajado de Construção de Tório
+items.Aetherhaven_Building_Staff_Thorium.description=Igual ao cajado de construção de cobre. A ação secundária preenche de uma vez até <color is="#4ade80">7×7×7</color> nós de construção destacados. Enquanto estiver em uso, concede <color is="#60a5fa">+300 de mana máxima</color> e recuperação de mana mais rápida; cada bloco colocado custa <color is="#60a5fa">1 de mana</color>.
+items.Aetherhaven_Building_Staff_Cobalt.name=Cajado de Construção de Cobalto
+items.Aetherhaven_Building_Staff_Cobalt.description=Igual ao cajado de construção de cobre. A ação secundária preenche de uma vez até <color is="#4ade80">9×9×9</color> nós de construção destacados. Enquanto estiver em uso, concede <color is="#60a5fa">+500 de mana máxima</color> e recuperação de mana mais rápida; cada bloco colocado custa <color is="#60a5fa">1 de mana</color>.
+items.Aetherhaven_Building_Staff_Adamantite.name=Cajado de Construção de Adamantita
+items.Aetherhaven_Building_Staff_Adamantite.description=Igual ao cajado de construção de cobre. A ação secundária preenche de uma vez até <color is="#4ade80">11×11×11</color> nós de construção destacados. Enquanto estiver em uso, concede <color is="#60a5fa">+800 de mana máxima</color> e recuperação de mana mais rápida; cada bloco colocado custa <color is="#60a5fa">1 de mana</color>.
+aetherhaven.interaction.cutLoose=Pressione [{key}] para cortar as cordas
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.blacksmith.repair.fixAll = Corrigir tudo
+aetherhaven.blacksmith.repair.fixAll.count = Itens {count}
+aetherhaven.blacksmith.repair.fixAll.success = Itens {count} corrigidos para ouro {cost}. Bom como novo.
+aetherhaven.blacksmith.repair.page.cost = Custo
+aetherhaven.blacksmith.repair.page.durability = Durabilidade
+aetherhaven.blacksmith.repair.page.hint = O preço depende do desgaste. Até moedas de ouro {maxCost} por item. Clique em uma linha para repará-la ou use Corrigir tudo na parte superior.
+aetherhaven.blacksmith.repair.page.item = Artigo
+aetherhaven.blacksmith.repair.page.title = Equipamento de reparo
+aetherhaven.blacksmith.repair.rowCost = {cost} ouro

@@ -1,0 +1,13 @@
+hunts = Vamos planear uma corrida de sobrevivência.
+item.Beacon.description = Coloque no chão da arena com um espaço limpo 9 por 9 em torno dele.
+item.Beacon.name = Caçar o Beacon
+item.Practice_Standard.description = Coloque no alojamento de caça para mais 5% de danos durante as corridas. Duplicados não empilham.
+item.Practice_Standard.name = Norma de Prática
+item.Recovery_Brazier.description = Coloque no alojamento de caça para recuperar 4 saúde extra entre as ondas. Duplicados não empilham.
+item.Recovery_Brazier.name = Recuperação Brazier
+item.Warding_Sigil.description = Lugar na cabana de caça para fazer Second Wind restaurar 45% de saúde em vez de 30%. Treinar o Segundo Vento primeiro.
+item.Warding_Sigil.name = Sigilo de Proteção
+npcRoles.Aetherhaven_Monster_Hunter.name = Kael Thorne
+portal = Portal de caça
+reward.50.lockpick = Mais uma coisa. Strongboxes aparecem em cada caçada, então aqui está como eu faço um Fine Lockpick: um eixo de cobalto com um envoltório de couro.
+reward.50.lockpick.page2 = Quando estala, o que resta ainda funciona como uma simples picareta.

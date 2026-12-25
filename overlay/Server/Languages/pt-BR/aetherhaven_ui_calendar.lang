@@ -1,0 +1,6 @@
+aetherhaven.ui.calendar.birthdayTooltip = Aniversário de {villager}
+aetherhaven.ui.calendar.close = Fechar
+aetherhaven.ui.calendar.festivalTooltip = {festival}
+aetherhaven.ui.calendar.noTime = O calendário não consegue ler a data neste momento.
+aetherhaven.ui.calendar.playerBirthdayTooltip = Aniversário de {player}
+aetherhaven.ui.calendar.title = Calendário

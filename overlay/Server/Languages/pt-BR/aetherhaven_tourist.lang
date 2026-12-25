@@ -1,0 +1,32 @@
+items.Aetherhaven_Tourist_Portal.name=Portal turístico
+items.Aetherhaven_Tourist_Portal.description=Uma plataforma mágica que traz visitantes à sua cidade todas as manhãs.
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.tourist.portalTravel.allowInbound = Permitir que os jogadores se teletransportem para cá
+aetherhaven.tourist.portalTravel.allowInboundTooltip = Quando desativado, outros jogadores não poderão viajar para sua cidade através dos portais de visitantes.
+aetherhaven.tourist.portalTravel.chooseColor = Escolha a cor
+aetherhaven.tourist.portalTravel.colorPickerClose = Fechar
+aetherhaven.tourist.portalTravel.colorPickerHint = Toque em uma cor para sua cidade na lista do portal de visitantes.
+aetherhaven.tourist.portalTravel.colorPickerTitle = Escolha uma cor de cidade
+aetherhaven.tourist.portalTravel.destinationClosed = Essa cidade não está aceitando visitantes no momento.
+aetherhaven.tourist.portalTravel.destinationUnavailable = Esse portal não está mais disponível.
+aetherhaven.tourist.portalTravel.destinationsEmpty = Nenhum outro portal de visitantes está pronto ainda.
+aetherhaven.tourist.portalTravel.destinationsHeader = Cidades com portais de visitantes
+aetherhaven.tourist.portalTravel.hint = Cidades {count} prontas para visitar
+aetherhaven.tourist.portalTravel.inboundDisabled = Sua cidade não aceita mais viagens no portal de visitantes.
+aetherhaven.tourist.portalTravel.inboundEnabled = Sua cidade agora aceita viagens no portal de visitantes.
+aetherhaven.tourist.portalTravel.intro = Escolha outra cidade para visitar. Entre em qualquer portal de visitantes para abrir esta lista novamente.
+aetherhaven.tourist.portalTravel.membersOnly = Somente membros da cidade podem ver esta cidade na lista do portal
+aetherhaven.tourist.portalTravel.membersOnlyDisabled = Sua cidade agora está visível para todos na lista do portal.
+aetherhaven.tourist.portalTravel.membersOnlyEnabled = Sua cidade agora está oculta da lista do portal, exceto para membros.
+aetherhaven.tourist.portalTravel.membersOnlyTooltip = Quando ativado, apenas membros da sua cidade podem ver e viajar para ela através dos portais de visitantes.
+aetherhaven.tourist.portalTravel.noPermission = Você não tem permissão para alterar esta configuração.
+aetherhaven.tourist.portalTravel.ownerLine = Propriedade de {owner}
+aetherhaven.tourist.portalTravel.statusClosed = Não aceitando visitantes
+aetherhaven.tourist.portalTravel.statusHere = Você está aqui
+aetherhaven.tourist.portalTravel.statusOpen = Aberto a visitantes
+aetherhaven.tourist.portalTravel.title = Rede de portais de visitantes
+aetherhaven.tourist.portalTravel.townColor = Cor do portal da cidade
+aetherhaven.tourist.portalTravel.townColorTooltip = Matiza sua cidade nesta lista. Escolha uma cor predefinida que os membros reconhecerão no ícone de viagem.
+aetherhaven.tourist.portalTravel.travelButton = Viajar
+aetherhaven.tourist.portalTravel.traveled = Bem-vindo ao {town}.

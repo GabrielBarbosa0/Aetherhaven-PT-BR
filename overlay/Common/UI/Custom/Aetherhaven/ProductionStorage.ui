@@ -1,0 +1,90 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  LayoutMode: Middle;
+
+  Group #ProductionShell {
+    $C.@DecoratedContainer {
+    #Title {
+      Label #ProductionTitleText {
+        Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+        Padding: (Horizontal: 19);
+        Text: "";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Full: 16);
+
+      Label #ErrMsg {
+        Visible: false;
+        Anchor: (Bottom: 10);
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #e8a0a0);
+        Text: "";
+      }
+
+      Label #MasteryInfo {
+        Anchor: (Height: 30);
+        Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #d2bc85, Wrap: true);
+        Text: "";
+      }
+      Group #SlotsRow {
+        LayoutMode: Left;
+        Anchor: (Top: 8);
+
+        Group #Slot0Host {}
+        Group #Slot1Host {}
+        Group #Slot2Host {}
+        Group #Slot3Host {}
+        Group #Slot4Host {}
+      }
+
+      Group #BottomUnlockRow {
+        LayoutMode: Center;
+        Anchor: (Top: 20);
+
+        $C.@TextButton #CollectAll {
+          TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+          TooltipText: "";
+          Anchor: (Width: 200, Height: 38, Right: 16);
+          Text: "";
+        }
+
+        $C.@TextButton #OpenUnlocks {
+          TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+          TooltipText: "";
+          Anchor: (Width: 200, Height: 38);
+          Text: "";
+        }
+      }
+      Group #HerdRow {
+        Visible: false;
+        LayoutMode: Center;
+        Anchor: (Top: 10, Height: 38);
+        $C.@SecondaryTextButton #OpenHerd { Anchor: (Width: 240, Height: 38); Text: "Reveja o rebanho"; }
+      }
+      Group #FieldRow {
+        Visible: false;
+        LayoutMode: Center;
+        Anchor: (Top: 10, Height: 38);
+        $C.@SecondaryTextButton #OpenField {
+          Anchor: (Width: 240, Height: 38);
+          Text: "Rever camas de colheita";
+        }
+      }
+      Group #GroveRow {
+        Visible: false;
+        LayoutMode: Center;
+        Anchor: (Top: 10, Height: 38);
+        $C.@SecondaryTextButton #OpenGrove {
+          Anchor: (Width: 240, Height: 38);
+          Text: "Cuidar do bosque";
+        }
+      }
+    }
+    }
+  }
+}
+
+$C.@BackButton {}

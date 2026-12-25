@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+*.lang text eol=lf
+*.ui text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.class binary

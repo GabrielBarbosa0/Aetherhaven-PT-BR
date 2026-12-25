@@ -1,0 +1,145 @@
+# Split from server.lang — keys unchanged (same lookups as before; Java uses server.<key>).
+# Bundle: town command, member permissions, roles
+
+# === Town command: resolution & membership (/aetherhaven town) ===
+# Town command resolution
+aetherhaven.town.resolve.notOwnerInWorld=Você não possui uma cidade neste mundo.
+aetherhaven.town.resolve.noTownNamed=Não existe nenhuma cidade chamada "{name}" neste mundo.
+aetherhaven.town.resolve.ownerOrOpOnly=Somente o proprietário da cidade pode fazer isso (ou um operador com permissão).
+aetherhaven.town.resolve.notInTown=Você não está em uma cidade deste mundo.
+aetherhaven.town.resolve.nameOnlyForOwner=Somente o proprietário da cidade (ou um operador) pode usar o nome da cidade aqui.
+aetherhaven.town.resolve.specifyTownName=Especifique o nome de uma cidade ou use o nome da cidade que você possui.
+aetherhaven.town.resolve.specifyTown=Especifique o nome da cidade.
+aetherhaven.town.resolve.adminOtherTown=Somente os operadores podem selecionar a cidade de outro jogador pelo nome.
+aetherhaven.town.resolve.bothTownAndPlayer=Especifique apenas um dos seguintes: --town ou --player, não ambos.
+aetherhaven.town.resolve.playerNotFound=Nenhum jogador online com o nome "{name}" (use um UUID para jogadores offline).
+aetherhaven.town.resolve.playerNoTown=O jogador "{name}" não possui cidade neste mundo.
+aetherhaven.town.resolve.debugAdminOnly=Para atacar outra cidade, é necessário usar o modo criativo ou ter permissão do administrador da cidade.
+aetherhaven.town.invite.err.emptyName=Digite o nome do jogador.
+aetherhaven.town.invite.err.targetOffline=O jogador "{name}" não está online neste mundo.
+aetherhaven.town.invite.err.cannotInviteSelf=Você não pode se convidar.
+aetherhaven.town.invite.err.alreadyInTown=Esse jogador já está em uma cidade neste mundo.
+aetherhaven.town.invite.toTarget={inviter} convidou você para se juntar à cidade "{townDisplay}". Digite /aetherhaven cidade aceitar {townDisplay} ou /aetherhaven cidade recusar {townDisplay} (use o nome completo da cidade, incluindo espaços).
+aetherhaven.town.invite.sent=Convite enviado para {name}.
+aetherhaven.town.kick.err.mustBeOnline=O jogador precisa estar online para poder chutar pelo nome.
+aetherhaven.town.kick.err.cannotRemoveOwner=Não é possível remover o proprietário da cidade.
+aetherhaven.town.kick.err.notMember=Esse jogador não é morador desta cidade.
+aetherhaven.town.kick.removed={name} foi removido da cidade.
+aetherhaven.town.kick.removedYou=Você foi removido da cidade "{town}".
+aetherhaven.town.kick.removedGeneric=Membro removido da cidade.
+aetherhaven.town.role.err.ownerAlwaysFull=O proprietário sempre tem todas as permissões.
+aetherhaven.town.role.set=Defina a função de {name} para {role}.
+aetherhaven.town.accept.err.noSuchTown=Não existe nenhuma cidade com esse nome.
+aetherhaven.town.accept.err.noInvite=Você não tem nenhum convite pendente para essa cidade.
+aetherhaven.town.accept.err.noInvites=Você não tem convites pendentes da cidade.
+aetherhaven.town.accept.err.alreadyInTown=Você já está em uma cidade.
+aetherhaven.town.accept.joined=Você entrou em "{town}".
+aetherhaven.town.decline.noPending=Não há convites pendentes para essa cidade.
+aetherhaven.town.decline.noInvites=Você não tem convites pendentes da cidade.
+aetherhaven.town.decline.done=Convite recusado.
+aetherhaven.town.permissions.updated=Permissões de membro salvas.
+
+aetherhaven.ui.memberPermissions.title=Permissões de membro
+aetherhaven.ui.memberPermissions.backTooltip=Voltar à lista de jogadores
+aetherhaven.ui.memberPermissions.placePlots=Planos de localização
+aetherhaven.ui.memberPermissions.manageConstructions=Construir e gerir obras (assembleia, produção, festas, alterações de estatutos, mudança de edifícios)
+aetherhaven.ui.memberPermissions.removePlots=Remover edifícios do diário da cidade
+aetherhaven.ui.memberPermissions.spendTreasuryGold=Gastar o ouro do tesouro municipal em custos de construção.
+aetherhaven.ui.memberPermissions.openTreasuryPanel=Tesouraria aberta (depósito/saque)
+aetherhaven.ui.memberPermissions.acceptQuests=Aceitar/iniciar missões da cidade
+aetherhaven.ui.memberPermissions.completeQuests=Complete as missões da cidade e receba recompensas de reputação.
+aetherhaven.ui.memberPermissions.abandonQuests=Abandonar missões ativas da cidade
+aetherhaven.ui.memberPermissions.reviveVillagers=Reviver os aldeões junto à estátua de Gaia
+aetherhaven.ui.memberPermissions.useShopSpots=Anuncie e venda em espaços da loja do jogador
+aetherhaven.ui.memberPermissions.err.notOwner=Somente o proprietário da cidade pode editar as permissões.
+aetherhaven.ui.memberPermissions.err.notInTown=Esse jogador não está nesta cidade.
+aetherhaven.town.rolecmd.playerMustBeOnline=O jogador precisa estar online.
+
+# === /aetherhaven replace-charter ===
+aetherhaven.town.charterReplace.notOwner=Somente o proprietário da cidade pode reparar a carta (a menos que você tenha permissão da administração municipal).
+aetherhaven.town.charterReplace.wrongWorld=Essa cidade não existe neste mundo.
+aetherhaven.town.charterReplace.chunkNotLoaded=O bloco de código da carta não foi carregado — aproxime-se das coordenadas da carta da sua cidade e tente novamente.
+aetherhaven.town.charterReplace.clearFirst=A posição da carta salva ainda contém um bloco sólido — quebre-o até que a célula esteja vazia e, em seguida, execute este comando novamente.
+aetherhaven.town.charterReplace.placeFailed=Não foi possível inserir o bloco de fretamento (local bloqueado?).
+aetherhaven.town.charterReplace.linkFailed=O bloco de fretamento não conseguiu ser vinculado (consulte o registro do servidor).
+aetherhaven.town.charterReplace.alreadyOk=Este bloco de terrenos já está vinculado à sua cidade.
+aetherhaven.town.charterReplace.done=Bloco de carta restaurado para "{town}".
+aetherhaven.town.rolecmd.roleInvalid=A função deve ser CONSTRUIR, MISSÃO ou AMBAS.
+aetherhaven.town.leave.notInTown=Você não está em uma cidade.
+aetherhaven.town.leave.ownerCannotLeave=Os proprietários não podem sair; a transferência de propriedade ainda não foi implementada.
+aetherhaven.town.leave.notMember=Você não é membro desta cidade.
+aetherhaven.town.leave.left=Você saiu de "{town}".
+
+# Town member role labels (dropdowns)
+aetherhaven.town.memberRole.BUILD=CONSTRUIR
+aetherhaven.town.memberRole.QUEST=BUSCA
+aetherhaven.town.memberRole.BOTH=AMBOS
+
+# === Villager profession labels (core UI) ===
+aetherhaven.profession.kind.elder=Ancião
+aetherhaven.profession.kind.innkeeper=Estalajadeiro
+aetherhaven.profession.kind.merchant=Comerciante
+aetherhaven.profession.kind.farmer=Agricultor
+aetherhaven.profession.kind.blacksmith=Ferreiro
+aetherhaven.profession.kind.priestess=Sacerdotisa
+aetherhaven.profession.kind.miner=Mineiro
+aetherhaven.profession.kind.logger=Registrador
+aetherhaven.profession.kind.rancher=Rancheiro
+aetherhaven.profession.kind.guild_master=Mestre da Guilda
+aetherhaven.profession.kind.crystal_keeper=Guardião de Cristal
+aetherhaven.profession.kind.pyrotechnic=Pirotécnica
+aetherhaven.profession.kind.florist=Florista
+aetherhaven.profession.kind.builder=Construtor
+aetherhaven.profession.kind.bard=Bardo
+aetherhaven.profession.kind.townsfolk=moradores da cidade
+aetherhaven.profession.kind.unknown=Residente
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.profession.kind.alchemist = Alquimista
+aetherhaven.profession.kind.chef = Cozinheiro
+aetherhaven.profession.kind.clown = Palhaço
+aetherhaven.profession.kind.crafter = Artesão
+aetherhaven.profession.kind.curator = Curador
+aetherhaven.profession.kind.doctor = Doutor
+aetherhaven.profession.kind.druid = Druida
+aetherhaven.profession.kind.furniture_merchant = Comerciante de móveis
+aetherhaven.profession.kind.leatherworker = Couro
+aetherhaven.profession.kind.monster_hunter = Caçador de Monstros
+aetherhaven.profession.kind.stablemaster = Mestre do Estábulo
+aetherhaven.profession.kind.warehouse_manager = Gerente de Armazém
+aetherhaven.town.charterReplace.movedBeside = Um edifício cobre o antigo local de afretamento, então o alvará de "{town}" foi colocado de volta nas proximidades em {x}, {y}, {z}.
+aetherhaven.town.charterReplace.noFreeSpot = Um prédio cobre o antigo local de fretamento e não há vaga livre perto dele. Limpe um terreno plano ao lado e tente novamente.
+aetherhaven.town.claim.alreadyHaveTown = Você já tem uma cidade neste mundo.
+aetherhaven.town.claim.alreadyOwned = Esta cidade já tem dono.
+aetherhaven.town.claim.claimed = {town} é seu agora.
+aetherhaven.town.leave.specifyTownName = Você pertence a mais de uma cidade como convidado. Use /aetherhaven town leave com o nome da cidade.
+aetherhaven.town.relinquish.handedOver = Você entregou {town} para {name}.
+aetherhaven.town.relinquish.notInTown = Você não está em uma cidade.
+aetherhaven.town.relinquish.specifyTownName = Você pertence a mais de uma cidade. Use /aetherhaven town relinquish com o nome da cidade.
+aetherhaven.town.relinquish.townKeepsGoing = Você saiu de {town}. A cidade continua funcionando e qualquer um pode reivindicá-la no foral.
+aetherhaven.town.relinquish.youAreInCharge = Agora você está no comando de {town}.
+aetherhaven.ui.expansion.back = Voltar
+aetherhaven.ui.expansion.claimButton = Reivindicar terras
+aetherhaven.ui.expansion.claimCost = Próximo custo do terreno: ouro {cost}
+aetherhaven.ui.expansion.claimSuccess = Essa terra agora faz parte da sua cidade.
+aetherhaven.ui.expansion.err.claimLimit = Sua cidade não pode reivindicar mais terras.
+aetherhaven.ui.expansion.err.noPermission = Você não pode reivindicar terras para esta cidade.
+aetherhaven.ui.expansion.err.notClaimable = Você só pode reivindicar terras próximas à sua cidade que não sejam de propriedade de mais ninguém.
+aetherhaven.ui.expansion.err.notEnoughGold = Você não tem ouro suficiente para esta reivindicação.
+aetherhaven.ui.expansion.err.sellCharter = Você não pode vender o terreno sob o foral da sua cidade.
+aetherhaven.ui.expansion.err.sellHasBuildings = Você não pode vender terrenos que contenham edifícios.
+aetherhaven.ui.expansion.err.sellNoPermission = Você não pode vender terras para esta cidade.
+aetherhaven.ui.expansion.err.sellNotOwned = Você só pode vender terrenos que sua cidade já possui.
+aetherhaven.ui.expansion.err.sellWouldSplit = Você não pode vender terras que dividiriam sua cidade.
+aetherhaven.ui.expansion.sellButton = Vender terreno
+aetherhaven.ui.expansion.sellRefund = Venda por: ouro {refund}
+aetherhaven.ui.expansion.sellSuccess = Essa terra não faz mais parte da sua cidade.
+aetherhaven.ui.expansion.summary = Cada quadrado tem quatro pedaços de mapa. Escolha um terreno vazio próximo à sua cidade para reivindicá-lo ou escolha um terreno de sua propriedade para vendê-lo. O ouro para reivindicações vem de seu estoque e do tesouro, se você puder gastar o ouro do tesouro. Vender coloca ouro no tesouro.
+aetherhaven.ui.expansion.title = Fronteiras da cidade
+aetherhaven.ui.memberPermissions.breakBlocks = Quebre blocos dentro das fronteiras da cidade
+aetherhaven.ui.memberPermissions.harvestBlocks = Colha colheitas e reúna-se dentro dos limites da cidade
+aetherhaven.ui.memberPermissions.openContainers = Abra baús e contêineres dentro das fronteiras da cidade
+aetherhaven.ui.memberPermissions.placeBlocks = Coloque blocos dentro dos limites da cidade
+aetherhaven.ui.memberPermissions.useDoors = Use portas e portões dentro dos limites da cidade
+aetherhaven.ui.plotconstruction.expandTerritory = Expandir fronteiras
+aetherhaven.ui.plotconstruction.expandTooltip = Expandir as fronteiras da cidade

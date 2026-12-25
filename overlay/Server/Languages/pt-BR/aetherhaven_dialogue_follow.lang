@@ -1,0 +1,7 @@
+aetherhaven.dialogue.escort.defensive = Defensivo: proteja-me quando eu for atacado
+aetherhaven.dialogue.escort.offensive = Ofensiva: enfrente hostis próximos
+aetherhaven.dialogue.escort.resume = Siga-me novamente
+aetherhaven.dialogue.escort.wait = Espere aqui
+aetherhaven.dialogue.follow.limitReached = Você só pode ter seguidores {limit} na classificação de sua cidade.
+aetherhaven.dialogue.follow.start = Siga-me
+aetherhaven.dialogue.follow.stop = Pare de seguir

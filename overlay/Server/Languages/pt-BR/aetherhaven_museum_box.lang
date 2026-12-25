@@ -1,0 +1,15 @@
+busy = Alguém está esvaziando a caixa agora.
+collected = Você coleta moedas de ouro {coins} da Caixa dos Patronos. Os clientes saem de {daily} por dia.
+empty = A caixa está vazia. Padroeiros vêm novamente ao amanhecer e deixar moedas {daily}.
+emptyNoPatrons = A caixa está vazia. Põe alguma coisa no programa e os clientes virão.
+hint.brimming = Pressione [{key}] para coletar as moedas dos clientes. A caixa está cheia
+hint.empty = Pressione [{key}] para ver quando os clientes vêm
+hint.few = Pressione [{key}] para coletar as moedas dos clientes
+hint.half = Pressione [{key}] para coletar as moedas dos clientes
+items.Aetherhaven_Museum_Patrons_Box.description = Os visitantes deixam moedas de ouro aqui uma vez por dia. Quanto maior a coleção, mais eles dão.
+items.Aetherhaven_Museum_Patrons_Box.name = Caixa dos Padroeiros
+ledger = Padroeiros deixam moedas {daily} por dia. {coins} espera na caixa.
+ledgerNone = Coloque peças no show e os clientes deixarão moedas na caixa.
+membersOnly = Só os membros desta cidade podem tirar da Caixa dos Padroeiros.
+noTown = A Caixa dos Patrons não pode ser aberta agora.
+owed = As moedas {coins} não se encaixaram no seu pacote. Eles esperam por ti na Porta do Museu.

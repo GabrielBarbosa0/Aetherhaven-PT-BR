@@ -1,0 +1,32 @@
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house=Você gostaria de morar aqui?
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house_finish=Sua casa está pronta.
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house_remind=Sobre minha casa...
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house_waiting=Sobre a mudança...
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.leave=Adeus
+
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_offer.body=Eu gosto da sua cidade. Eu ficaria aqui se você me trouxesse {items} primeiro. Depois podemos conversar sobre uma casa.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_offer.accept=Vou trazer {items}
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_offer.decline=Talvez mais tarde
+
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_accepted.body=Obrigado. Traga-me {items} quando os tiver. Depois disso, darei a você uma ficha de terreno residencial.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_accepted.ok=Vai fazer
+
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_remind.body=Você já encontrou uma casa para mim? Termine a construção e me escolha na placa da casa.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_remind.ok=Certo
+
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_waiting.body=Outro visitante está esperando a conclusão de uma casa. Termine aquela casa e depois venha falar comigo.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_waiting.ok=Entendido
+
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_finish.body=Me sinto em casa aqui. Obrigada. Pagarei minha parte todas as manhãs.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_finish.ok=Bem-vindo
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.dialogue.aetherhaven_tourist.greeting_fallback = Olá.
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house_give = Dê {items}
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house_give_missing = (precisa de itens em seu inventário)
+aetherhaven.dialogue.aetherhaven_tourist.main_hub.c_house_remind_gift = Sobre o que eu pedi...
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_accepted.body.page2 = Implantar o terreno, terminar a construção, colocar meu nome na placa da casa e voltar quando eu estiver morando lá.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_gift_received.body = Perfeito. Aqui está o token do terreno da sua casa. Estaquear o terreno, terminar a construção e depois colocar meu nome na placa da casa.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_gift_received.ok = Vai fazer
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_remind_gift.body = Ainda estou esperando {items}. Traga-os quando puder.
+aetherhaven.dialogue.aetherhaven_tourist.tourist_house_remind_gift.ok = Certo

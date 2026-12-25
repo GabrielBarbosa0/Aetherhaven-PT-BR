@@ -1,0 +1,5 @@
+commands.escort = Inspecione ou controle o guarda carregado mais próximo em sua cidade.
+commands.escort.action = status, visita, segue, para, espera, retoma, defensiva, ofensiva
+commands.residents = Verifique a população e abra o perfil Townsfolk mais próximo.
+commands.residents.action = Usar status ou perfil.
+commands.root = Ferramentas de teste de jogo para editores mundiais.

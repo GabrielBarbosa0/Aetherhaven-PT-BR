@@ -1,0 +1,4 @@
+seatKept = {item} não pode ir aqui. Este lugar é guardado para outras peças, por isso fica na tua mão.
+setCompleted = {set} está completo.
+spare = Ainda nada está planeado para esta montagem.
+wrongMount = {item}Não pertence a este monte. Fica na tua mão.

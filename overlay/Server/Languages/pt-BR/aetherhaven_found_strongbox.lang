@@ -1,0 +1,14 @@
+hint.open = Pressione [{key}] para olhar para dentro
+hint.pick = Pressione [{key}] para abrir a fechadura
+items.Aetherhaven_Found_Strongbox_Gilded.description = Uma caixa rica deixada no mundo. Abra o cadeado onde está, ou solte-o e leve-o para casa.
+items.Aetherhaven_Found_Strongbox_Gilded.name = Caixa forte dourada
+items.Aetherhaven_Found_Strongbox_Iron.description = Uma caixa fechada e resistente, deixada no mundo. Abra o cadeado onde está, ou solte-o e leve-o para casa.
+items.Aetherhaven_Found_Strongbox_Iron.name = Cofre de Ferro
+items.Aetherhaven_Found_Strongbox_Wooden.description = Uma caixa trancada deixada no mundo. Abra o cadeado onde está, ou solte-o e leve-o para casa.
+items.Aetherhaven_Found_Strongbox_Wooden.name = Cofre de Madeira
+pick.busy = Alguém está a trabalhar nesta fechadura.
+pick.notMember = Esta caixa forte está noutra cidade. Só os seus membros podem abri-lo.
+pick.opened = A caixa está vazia. Vai desmoronar ao amanhecer.
+pick.reserved = Este baú de guerra é guardado para os jogadores que lutaram contra o ataque. Tente de novo em alguns minutos.
+raid.chest = O líder deixou um baú de guerra onde caíram. Abre a fechadura antes dos outros.
+rescue.chest = O prisioneiro liberto aponta onde os captores esconderam seu cofre de pagamento, ao lado do acampamento.

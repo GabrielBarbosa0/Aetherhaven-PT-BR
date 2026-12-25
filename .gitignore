@@ -1,0 +1,18 @@
+# Artefatos locais e pacotes gerados
+/build/
+/backup-old-versions/
+/original/
+/extracted/
+*.jar
+
+# Cache das ferramentas de tradução
+/translation-cache-en-pt.json
+__pycache__/
+*.py[cod]
+
+# Arquivos de editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,7 @@
+atCapacity = Sua cidade está com capacidade alimentar. Adicione a produção de alimentos para receber mais moradores.
+currentShortage = Escassez de alimentos: {points} mais pontos de alimentos necessários para os residentes atuais. Novos convites não estão disponíveis.
+foodFirst = Recrute o fazendeiro e o fazendeiro para chegar ao nível 2 da cidade primeiro.
+maximum = O nível mais alto da cidade atingiu. Cada residente precisa de 2 pontos alimentares.
+next = Próximo nível em residentes {next}. Cada residente precisa de 2 pontos alimentares.
+notAvailable = Este aldeão precisa do Nível da Cidade {level} e seus pré-requisitos de construção.
+shortFood = Sua cidade precisa de mais pontos de comida {points} para receber outro residente.

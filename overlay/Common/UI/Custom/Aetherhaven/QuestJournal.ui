@@ -1,0 +1,1691 @@
+$C = "../Common.ui";
+
+// The Outposts tab.
+@OjHead = (...$C.@DefaultLabelStyle, FontSize: 15, RenderBold: true, RenderUppercase: true, TextColor: #f0e6d2);
+@OjSoft = (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #c8c2b0);
+@OjPanel = (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+@JournalTabAnchor = Anchor(Width: 82, Height: 74, Right: 5, Bottom: -14);
+
+@JournalTopTabStyle = TabStyleState(
+  Background: "ContainerPatchTop.png",
+  Overlay: "../Common/TabOverlay.png",
+  IconAnchor: (Width: 44, Height: 44),
+  TooltipStyle: $C.@DefaultTextTooltipStyle,
+  Anchor: (...@JournalTabAnchor)
+);
+
+@JournalTabsStyle = TabNavigationStyle(
+  TabStyle: (
+    Default: (...@JournalTopTabStyle, Anchor: (...@JournalTabAnchor, Bottom: -14)),
+    Hovered: (...@JournalTopTabStyle, Anchor: (...@JournalTabAnchor, Bottom: -10)),
+    Pressed: (...@JournalTopTabStyle, Anchor: (...@JournalTabAnchor, Bottom: -12))
+  ),
+  SelectedTabStyle: (
+    Default: (
+      ...@JournalTopTabStyle,
+      Anchor: (...@JournalTabAnchor, Bottom: -6),
+      IconAnchor: (Width: 44, Height: 44),
+      Overlay: "../Common/TabSelectedOverlay.png"
+    )
+  )
+);
+
+@MainWidth = 1180;
+@NavTabGap = 12;
+@NavTabHeight = 50;
+@NavStripPad = (Horizontal: 12, Vertical: 10);
+@ContentHeight = 630;
+@TabBodyHeight = 540;
+@RewardSlotSize = 48;
+@ActiveTownPanelOverlap = 0;
+@ActiveTownDropdownWidth = 420;
+@ActiveTownPanelWidth = 448;
+
+$C.@PageOverlay {
+  LayoutMode: Top;
+
+  Group {
+    FlexWeight: 1;
+    Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+
+    Group {
+      LayoutMode: Middle;
+      Anchor: (Full: 0);
+
+      Group {
+        LayoutMode: Top;
+        Anchor: (Horizontal: 0);
+
+        Group #TopNavBar {
+          LayoutMode: Middle;
+          Anchor: (Height: 78);
+          Group {
+            Anchor: (Width: @MainWidth);
+            TabNavigation #JournalTabs {
+              Anchor: (Height: 78);
+              Style: @JournalTabsStyle;
+              SelectedTab: "TOWN";
+              TabButton { Id: "TOWN"; Icon: "../house_icon_256.png"; TooltipText: "Cidade"; }
+              TabButton { Id: "GUIDE"; Icon: "../open-book.png"; TooltipText: "Guia"; }
+              TabButton { Id: "QUESTS"; Icon: "../quest.png"; TooltipText: "Missões"; }
+              TabButton { Id: "WORK"; Icon: "../hammer.png"; TooltipText: "Prioridades de trabalho"; }
+              TabButton { Id: "BILLS"; Icon: "../Bill.png"; TooltipText: "Contas"; }
+              TabButton { Id: "OUTPOSTS"; Icon: "../outposts.png"; TooltipText: "Postos avançados"; }
+              TabButton { Id: "SETTINGS"; Icon: "../cog.png"; TooltipText: "Configurações"; }
+            }
+            // The Diamond journal's tab words, hidden here, so the colour the page sets them is safe in either journal.
+            Group { Visible: false; Anchor: (Width: 1, Height: 1);
+              Label #TabWordTown { Style: (TextColor: #8a7f64); Text: ""; }
+              Label #TabWordGuide { Style: (TextColor: #8a7f64); Text: ""; }
+              Label #TabWordQuests { Style: (TextColor: #8a7f64); Text: ""; }
+              Label #TabWordWork { Style: (TextColor: #8a7f64); Text: ""; }
+              Label #TabWordBills { Style: (TextColor: #8a7f64); Text: ""; }
+              Label #TabWordOutposts { Style: (TextColor: #8a7f64); Text: ""; }
+              Label #TabWordSettings { Style: (TextColor: #8a7f64); Text: ""; }
+            }
+          }
+        }
+
+        $C.@DecoratedContainer {
+          Anchor: (Width: @MainWidth);
+
+          #Title {
+            Label #JournalShellTitle {
+              Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+              Padding: (Horizontal: 19);
+              Text: "";
+            }
+          }
+
+          #Content {
+            LayoutMode: Top;
+            Padding: (Full: 16);
+
+            Group #JournalBody {
+              LayoutMode: Top;
+              Anchor: (Height: @ContentHeight);
+
+            Label #PageTitle {
+              Anchor: (Bottom: 12);
+              Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 18);
+              Text: "";
+            }
+
+            Group #TabPagesHost {
+              LayoutMode: Top;
+              Anchor: (Height: @TabBodyHeight);
+
+              Group #WorkPage { LayoutMode: Top; FlexWeight: 1; Visible: false; }
+              Group #BillsPage { LayoutMode: Top; FlexWeight: 1; Visible: false; }
+              // The Outposts tab (OutpostsJournalUi fills it). Each journal carries its own style of it.
+              Group #OutpostsPage { LayoutMode: Top; FlexWeight: 1; Visible: false;
+                Group {
+                  LayoutMode: Left; FlexWeight: 1;
+
+                  Group #OutpostListPane {
+                    LayoutMode: Top; Anchor: (Width: 360, Right: 14);
+
+                    Label #OutpostListHeading { Anchor: (Height: 24, Bottom: 4); Style: @OjHead; Text: ""; }
+                    Label #OutpostListIntro { Anchor: (Height: 38, Bottom: 6); Style: @OjSoft; Text: ""; }
+                    Label #OutpostListEmpty { Visible: false; Anchor: (Height: 90); Style: @OjSoft; Text: ""; }
+                    Group { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle;
+                      Group #OutpostRows { LayoutMode: Top; }
+                    }
+                  }
+
+                  Group #OutpostDetail {
+                    LayoutMode: Top; FlexWeight: 1;
+                    Padding: (Full: 12);
+                    Background: @OjPanel;
+
+                    Group { LayoutMode: Left; Anchor: (Height: 52, Bottom: 8);
+                      Group { LayoutMode: Top; FlexWeight: 1;
+                        Label #DetailName { Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, FontSize: 20, RenderBold: true, TextColor: #f0e6d2); Text: ""; }
+                        Label #DetailState { Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #edc486); Text: ""; }
+                      }
+                      Group { LayoutMode: Left; Anchor: (Width: 150, Top: 8);
+                        AssetImage { Anchor: (Width: 30, Height: 30, Right: 8); AssetPath: "UI/Custom/blocks.png"; }
+                        Label #DetailBeds { Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 15, RenderBold: true, VerticalAlignment: Center, TextColor: #d8ccb8); Text: ""; }
+                      }
+                    }
+
+                    Label #DetailNotice { Anchor: (Height: 20, Bottom: 6); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #a8c8a8); Text: ""; }
+
+                    Group #DetailSpecialty { LayoutMode: Top; Anchor: (Height: 96, Bottom: 8);
+                      Label #DetailSpecialtyHeading { Anchor: (Height: 22, Bottom: 4); Style: @OjHead; Text: ""; }
+                      Group #DetailSpecialtyRows { LayoutMode: Left; Anchor: (Height: 66); }
+                    }
+
+                    Label #DetailPeopleHeading { Anchor: (Height: 22, Bottom: 4); Style: @OjHead; Text: ""; }
+                    Group { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle;
+                      Group #DetailPeopleRows { LayoutMode: Top; }
+                    }
+                    Label #DetailLocked { Visible: false; Anchor: (Height: 60); Style: @OjSoft; Text: ""; }
+
+                    Group { LayoutMode: Left; Anchor: (Height: 46, Top: 8); Padding: (Horizontal: 8, Vertical: 4); Background: #0f1620(0.7);
+                      Group { LayoutMode: Top; FlexWeight: 1;
+                        Label #DetailStock { Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 14, RenderBold: true, TextColor: #d8ccb8); Text: ""; }
+                        Label #DetailStockNote { Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #94a7bb); Text: ""; }
+                      }
+                      $C.@ProgressBar #DetailStockBar { Anchor: (Width: 180, Height: 10, Top: 14); Value: 0.0; }
+                    }
+                  }
+                }
+              }
+
+              Group #QuestsPage {
+                LayoutMode: Top;
+                FlexWeight: 1;
+                Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                Visible: true;
+
+              Label #QuestsBlocked {
+                Visible: false;
+                Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #c8d0dc);
+                Text: "";
+              }
+
+              Group #QuestsSplit {
+                LayoutMode: Left;
+                FlexWeight: 1;
+                Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+
+                Group #QuestListPane {
+                  LayoutMode: Top;
+                  Anchor: (Width: 320, Right: 14);
+                  Padding: (Right: 10);
+
+                  Label #QuestListHeading {
+                    Anchor: (Bottom: 8);
+                    Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #94a7bb, FontSize: 13);
+                    Text: "";
+                  }
+
+                  Group #QuestRowList {
+                    LayoutMode: TopScrolling;
+                    FlexWeight: 1;
+                    ScrollbarStyle: $C.@DefaultScrollbarStyle;
+                  }
+                }
+
+                Group #QuestDetailPane {
+                  LayoutMode: Top;
+                  FlexWeight: 1;
+                  Padding: (Left: 8);
+                  Background: (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+                  Label #QuestDetailTitle {
+                    Anchor: (Bottom: 8);
+                    Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 17);
+                    Text: "";
+                  }
+
+                  Label #QuestDetailDescription {
+                    Anchor: (Bottom: 10);
+                    Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #d8ccb8);
+                    Text: "";
+                  }
+
+                  Label #QuestStepsHeading {
+                    Anchor: (Bottom: 6);
+                    Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 14);
+                    Text: "";
+                  }
+
+                  Group #QuestStepsList {
+                    LayoutMode: Top;
+                    Anchor: (Bottom: 14);
+                  }
+
+                  Group #RewardBlock {
+                    LayoutMode: Top;
+                    Anchor: (Bottom: 14);
+
+                    Label #RewardSectionHeading {
+                      Anchor: (Bottom: 8);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 14);
+                      Text: "";
+                    }
+
+                    Group #RewardRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 8);
+                      Visible: false;
+
+                      Group {
+                        LayoutMode: Middle;
+                        Anchor: (Width: @RewardSlotSize, Height: @RewardSlotSize, Right: 12);
+
+                        ItemGrid #RewardSlot {
+                          Anchor: (Width: @RewardSlotSize, Height: @RewardSlotSize);
+                          SlotsPerRow: 1;
+                          Style: (
+                            SlotSize: @RewardSlotSize,
+                            SlotIconSize: @RewardSlotSize,
+                            SlotSpacing: 0,
+                            SlotBackground: "../Common/BlockSelectorSlotBackground.png"
+                          );
+                        }
+                      }
+
+                      Group #RewardTextCluster {
+                        LayoutMode: Middle;
+                        FlexWeight: 1;
+
+                        Group {
+                          LayoutMode: Left;
+
+                          Label #RewardQuantity {
+                            Anchor: (Right: 10);
+                            Style: (...$C.@DefaultLabelStyle, TextColor: #e8dcc8, FontSize: 15, RenderBold: true, VerticalAlignment: Center);
+                            Text: "";
+                          }
+
+                          Label #RewardTitle {
+                            FlexWeight: 1;
+                            Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #f0e6d2, VerticalAlignment: Center);
+                            Text: "";
+                          }
+                        }
+                      }
+                    }
+
+                    Label #RewardReputationLine {
+                      Anchor: (Bottom: 8);
+                      Visible: false;
+                      Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #c8e0a8);
+                      Text: "";
+                    }
+
+                    Label #RewardFallback {
+                      Visible: false;
+                      Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #a8a090);
+                      Text: "";
+                    }
+                  }
+
+                  Group #QuestActionRow {
+                    LayoutMode: Left;
+                    Anchor: (Bottom: 8);
+
+                    $C.@TextButton #PinQuestButton {
+                      Text: "";
+                      Anchor: (Right: 8);
+                    }
+
+                    $C.@CancelTextButton #AbandonQuestButton {
+                      Text: "";
+                      Anchor: (Right: 8);
+                    }
+                  }
+                }
+              }
+              }
+
+                Group #TownPage {
+                LayoutMode: Top;
+                FlexWeight: 1;
+                Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                Visible: false;
+
+                Label #TownBlocked {
+                  Visible: false;
+                  Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #c8d0dc);
+                  Text: "";
+                }
+
+                Group #PopulationSummary {
+                  LayoutMode: Top;
+                  Anchor: (Height: 90, Bottom: 12);
+                  Visible: false;
+                  Label #PopulationLine {
+                    Anchor: (Height: 26);
+                    Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #e8dcc8);
+                  }
+                  Group #TownLevelProgress {
+                    LayoutMode: Full;
+                    Anchor: (Height: 24, Top: 2, Bottom: 8);
+                    Group {
+                      LayoutMode: Left;
+                      Anchor: (Left: 5, Right: 5, Top: 4, Bottom: 4);
+                      Background: #121820(0.95);
+                      Group #TownLevelFill {
+                        FlexWeight: 1;
+                        Background: (TexturePath: "../XpBar.png", Border: 0, Color: #8ad3bb);
+                      }
+                      Group #TownLevelRemainder { FlexWeight: 999; }
+                    }
+                    Group {
+                      Anchor: (Full: 0);
+                      Background: (TexturePath: "../XpBarBorder.png", Border: 8, Color: #ffffff);
+                    }
+                  }
+                  Label #NextTownLevel {
+                    Anchor: (Height: 28);
+                    Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #94a7bb, FontSize: 13);
+                  }
+                  Label #FoodWarning {
+                    Anchor: (Height: 28);
+                    Visible: false;
+                    Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #edc486, FontSize: 13);
+                  }
+                }
+
+                Group #TownSplit {
+                  LayoutMode: Left;
+                  FlexWeight: 1;
+                  Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+
+                  Group #TownVillagerPane {
+                    LayoutMode: Top;
+                    Anchor: (Width: 380, Right: 14);
+                    Padding: (Right: 10);
+
+                    Label #TownVillagersHeading {
+                      Anchor: (Bottom: 8);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #94a7bb, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Group { LayoutMode: Left; Anchor: (Height: 30, Bottom: 6);
+                      $C.@SecondaryTextButton #Residentsall { @Text="All"; Padding: (Horizontal: 8); Anchor: (Width: 72, Right: 4); }
+                      $C.@SecondaryTextButton #Residentscore { @Text="Villagers"; Padding: (Horizontal: 8); Anchor: (Width: 112, Right: 4); }
+                      $C.@SecondaryTextButton #Residentstownsfolk { @Text="Townsfolk"; Padding: (Horizontal: 8); Anchor: (Width: 124); }
+                    }
+                    Group { LayoutMode: Left; Anchor: (Height: 28, Bottom: 6);
+                      $C.@SecondaryTextButton #ResidentPrevious { @Text="<"; Anchor: (Width: 42); }
+                      Label #ResidentPage { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 12, HorizontalAlignment: Center, VerticalAlignment: Center); }
+                      $C.@SecondaryTextButton #ResidentNext { @Text=">"; Anchor: (Width: 42); }
+                    }
+                    Group #TownVillagerScroll {
+                      LayoutMode: TopScrolling;
+                      FlexWeight: 1;
+                      ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+                      Group #TownVillagerRowList {
+                        LayoutMode: Top;
+                      }
+                    }
+                  }
+
+                  Group #TownPlotPane {
+                    LayoutMode: Top;
+                    FlexWeight: 1;
+                    Padding: (Left: 8);
+                    Background: (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+                    Label #TownPlotsHeading {
+                      Anchor: (Bottom: 8);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #94a7bb, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Group #TownPlotScroll {
+                      LayoutMode: TopScrolling;
+                      FlexWeight: 1;
+                      ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+                      Group #TownPlotRowList {
+                        LayoutMode: Top;
+                      }
+                    }
+                  }
+                }
+              }
+
+              Group #GuidePage {
+                LayoutMode: Top;
+                FlexWeight: 1;
+                Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                Visible: false;
+
+                Label #GuidePluginMissing {
+                  Visible: false;
+                  Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #c8d0dc);
+                  Text: "";
+                }
+
+                Group #GuideSplit {
+                  LayoutMode: Left;
+                  FlexWeight: 1;
+                  Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                  Visible: true;
+
+                  Group #GuideListPane {
+                    LayoutMode: Top;
+                    Anchor: (Width: 300, Right: 14);
+                    Padding: (Right: 10);
+
+                    Label #GuideListHeading {
+                      Anchor: (Bottom: 8);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #94a7bb, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Group #GuideTopicRowList {
+                      LayoutMode: TopScrolling;
+                      FlexWeight: 1;
+                      ScrollbarStyle: $C.@DefaultScrollbarStyle;
+                    }
+                  }
+
+                  Group #GuideDetailPane {
+                    LayoutMode: Top;
+                    FlexWeight: 1;
+                    Padding: (Left: 8);
+                    Background: (TexturePath: "../Common/ContainerPanelPatch.png", Border: 4);
+
+                    Group #GuideMarkdownHost {
+                      LayoutMode: TopScrolling;
+                      FlexWeight: 1;
+                      Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                      ScrollbarStyle: $C.@DefaultScrollbarStyle;
+                    }
+
+                    Group #GuideScheduleBlock {
+                      LayoutMode: Top;
+                      Anchor: (Top: 8);
+                      Visible: false;
+
+                      $C.@SecondaryTextButton #GuideScheduleToggleButton {
+                        Text: "";
+                        Anchor: (Bottom: 8, Height: 36);
+                      }
+
+                      Group #GuideScheduleListScrolling {
+                        LayoutMode: TopScrolling;
+                        Visible: false;
+                        Anchor: (Height: 320);
+                        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+                        Group #GuideScheduleRows {
+                          LayoutMode: Top;
+                        }
+                      }
+                    }
+
+                    Group #GuideGiftBlock {
+                      LayoutMode: Top;
+                      Anchor: (Top: 8);
+                      Visible: false;
+
+                      $C.@SecondaryTextButton #GuideGiftToggleButton {
+                        Text: "";
+                        Anchor: (Bottom: 8, Height: 36);
+                      }
+
+                      Group #GuideGiftListScrolling {
+                        LayoutMode: TopScrolling;
+                        Visible: false;
+                        Anchor: (Height: 280);
+                        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+                        Group #GuideGiftRows {
+                          LayoutMode: Top;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+
+              Group #SettingsPage {
+                LayoutMode: Top;
+                FlexWeight: 1;
+                Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                Visible: false;
+
+                Group #SettingsSubTabStrip {
+                  LayoutMode: Left;
+                  Anchor: (Bottom: 10, Left: 0, Right: 0);
+
+                  $C.@SecondaryTextButton #SettingsTabPersonal {
+                    Text: "";
+                    Anchor: (Right: 10, Width: 200, Height: 36);
+                  }
+
+                  $C.@SecondaryTextButton #SettingsTabServer {
+                    Text: "";
+                    Anchor: (Width: 200, Height: 36);
+                  }
+                }
+
+                Group #SettingsPersonalPage {
+                  LayoutMode: Top;
+                  FlexWeight: 1;
+                  Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                  Visible: false;
+
+                  Group #SettingsPersonalScroll {
+                    LayoutMode: TopScrolling;
+                    FlexWeight: 1;
+                    Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                    ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+                    Group #SettingsPersonalInner {
+                      LayoutMode: Top;
+                      Padding: (Bottom: 12);
+
+                      Label #SettingsPersonalHeading {
+                        Anchor: (Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                        Text: "";
+                      }
+
+                      Label #SettingsPersonalHint {
+                        Anchor: (Bottom: 14);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+
+                      Group #JournalStyleRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 12);
+                        Label {
+                          Anchor: (Width: 130, Top: 8);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "Estilo da interface";
+                        }
+                        $C.@SecondaryTextButton #JournalStyleClassic {
+                          Anchor: (Width: 112, Height: 36, Right: 8);
+                          Text: "Clássica";
+                          Disabled: true;
+                        }
+                        $C.@SecondaryTextButton #JournalStyleDiamond {
+                          Anchor: (Width: 112, Height: 36);
+                          Text: "Diamante";
+                        }
+                      }
+                      Group #SettingsEnglishRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 6);
+                        Group #SettingsEnglishCheck {
+                          LayoutMode: Left;
+                          $C.@CheckBox #CheckBox {}
+                        }
+                        Label {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #f0e6d2);
+                          Text: "Usar inglês no Aetherhaven";
+                        }
+                      }
+                      Label {
+                        Anchor: (Bottom: 14);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "Altera somente este mod. A mudança é aplicada imediatamente e salva para o seu personagem.";
+                      }
+
+                      Group #SettingsMapBorderRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 14);
+
+                        Group #SettingsShowBordersCheck {
+                          LayoutMode: Left;
+                          $C.@CheckBox #CheckBox {}
+                        }
+
+                        Label #SettingsShowBordersLabel {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Group #SettingsTownProtectionSection {
+                        LayoutMode: Top;
+                        Visible: false;
+                        Anchor: (Bottom: 14);
+
+                        Label #SettingsTownProtectionHeading {
+                          Anchor: (Top: 4, Bottom: 6);
+                          Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                          Text: "";
+                        }
+
+                        Label #SettingsTownProtectionHint {
+                          Anchor: (Bottom: 8);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                          Text: "";
+                        }
+
+                        Group #SettingsTerritoryBreakRow {
+                          LayoutMode: Left;
+                          Anchor: (Bottom: 8);
+
+                          Group #SettingsTerritoryBreakCheck {
+                            LayoutMode: Left;
+                            $C.@CheckBox #CheckBox {}
+                          }
+
+                          Label #SettingsTerritoryBreakLabel {
+                            Anchor: (Left: 10, Top: 4);
+                            Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                            Text: "";
+                          }
+                        }
+
+                        Group #SettingsTerritoryUseRow {
+                          LayoutMode: Left;
+                          Anchor: (Bottom: 8);
+
+                          Group #SettingsTerritoryUseCheck {
+                            LayoutMode: Left;
+                            $C.@CheckBox #CheckBox {}
+                          }
+
+                          Label #SettingsTerritoryUseLabel {
+                            Anchor: (Left: 10, Top: 4);
+                            Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                            Text: "";
+                          }
+                        }
+                      }
+
+                      Label #SettingsBirthdayHeading {
+                        Anchor: (Top: 4, Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                        Text: "";
+                      }
+
+                      Label #SettingsBirthdayHint {
+                        Anchor: (Bottom: 8);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+
+                      Group #SettingsBirthdaySeasonRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 8);
+
+                        Label #SettingsBirthdaySeasonLabel {
+                          Anchor: (Top: 8, Right: 12, Width: 80);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+
+                        Group #SettingsBirthdaySeasonDropdown {
+                          LayoutMode: Left;
+                          FlexWeight: 1;
+                          $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+                        }
+                      }
+
+                      Group #SettingsBirthdayDayRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 14);
+
+                        Label #SettingsBirthdayDayLabel {
+                          Anchor: (Top: 8, Right: 12, Width: 80);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+
+                        Group #SettingsBirthdayDayDropdown {
+                          LayoutMode: Left;
+                          FlexWeight: 1;
+                          $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+                        }
+                      }
+
+                      Label #SettingsSpeechHeading {
+                        Anchor: (Top: 4, Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                        Text: "";
+                      }
+
+                      Label #SettingsSpeechHint {
+                        Anchor: (Bottom: 8);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+
+                      Group #SettingsSpeechEnableRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 8);
+                        Group #SettingsSpeechEnableCheck { LayoutMode: Left; $C.@CheckBox #CheckBox {} }
+                        Label #SettingsSpeechEnableLabel {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Label #SettingsSpeechVolumeLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0, RenderBold: true);
+                        Text: "";
+                      }
+                      Group #SettingsSpeechVolumeRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 14, Height: 30);
+
+                        Group {
+                          LayoutMode: Middle;
+                          Anchor: (Width: 360, Height: 30, Right: 12);
+                          $C.@Slider #SettingsSpeechVolumeSlider {
+                            @Anchor = (Width: 340);
+                            Value: 70;
+                            Min: 0;
+                            Max: 100;
+                          }
+                        }
+
+                        Label #SettingsSpeechVolumeValue {
+                          Anchor: (Width: 70, Top: 5);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Label #SettingsVillagerSpeechVolumeLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0, RenderBold: true);
+                        Text: "";
+                      }
+                      Group #SettingsVillagerSpeechVolumeRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 14, Height: 30);
+
+                        Group {
+                          LayoutMode: Middle;
+                          Anchor: (Width: 360, Height: 30, Right: 12);
+                          $C.@Slider #SettingsVillagerSpeechVolumeSlider {
+                            @Anchor = (Width: 340);
+                            Value: 70;
+                            Min: 0;
+                            Max: 100;
+                          }
+                        }
+
+                        Label #SettingsVillagerSpeechVolumeValue {
+                          Anchor: (Width: 70, Top: 5);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Label #SettingsVillagerChatterFrequencyLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0, RenderBold: true);
+                        Text: "";
+                      }
+                      Group #SettingsVillagerChatterFrequencyRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 14, Height: 30);
+
+                        Group {
+                          LayoutMode: Middle;
+                          Anchor: (Width: 360, Height: 30, Right: 12);
+                          $C.@Slider #SettingsVillagerChatterFrequencySlider {
+                            @Anchor = (Width: 340);
+                            Value: 100;
+                            Min: 0;
+                            Max: 200;
+                          }
+                        }
+
+                        Label #SettingsVillagerChatterFrequencyValue {
+                          Anchor: (Width: 70, Top: 5);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Label #SettingsHudHeading {
+                        Anchor: (Top: 8, Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                        Text: "";
+                      }
+
+                      Label #SettingsHudHint {
+                        Anchor: (Bottom: 10);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+
+                      Group #SettingsHudTimeRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 6);
+                        Group #SettingsHudTimeCheck { LayoutMode: Left; $C.@CheckBox #CheckBox {} }
+                        Label #SettingsHudTimeLabel {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Group #SettingsHudDateRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 6);
+                        Group #SettingsHudDateCheck { LayoutMode: Left; $C.@CheckBox #CheckBox {} }
+                        Label #SettingsHudDateLabel {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Group #SettingsHudGoldRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 6);
+                        Group #SettingsHudGoldCheck { LayoutMode: Left; $C.@CheckBox #CheckBox {} }
+                        Label #SettingsHudGoldLabel {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Group #SettingsHudQuestsRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 10);
+                        Group #SettingsHudQuestsCheck { LayoutMode: Left; $C.@CheckBox #CheckBox {} }
+                        Label #SettingsHudQuestsLabel {
+                          Anchor: (Left: 10, Top: 4);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Label #SettingsHudOpacityLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0, RenderBold: true);
+                        Text: "";
+                      }
+                      Group #SettingsHudOpacityRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 12, Height: 30);
+
+                        Group {
+                          LayoutMode: Middle;
+                          Anchor: (Width: 360, Height: 30, Right: 12);
+                          $C.@Slider #SettingsHudOpacitySlider {
+                            @Anchor = (Width: 340);
+                            Value: 0;
+                            Min: 0;
+                            Max: 100;
+                          }
+                        }
+
+                        Label #SettingsHudOpacityValue {
+                          Anchor: (Width: 70, Top: 5);
+                          Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                          Text: "";
+                        }
+                      }
+
+                      Label #SettingsHudStatusPositionLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0, RenderBold: true);
+                        Text: "";
+                      }
+                      Group #SettingsHudStatusPositionRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 8);
+                        Group #SettingsHudStatusPlacement {
+                          LayoutMode: Left;
+                          Anchor: (Width: 250, Right: 10);
+                          $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+                        }
+                        Label #SettingsHudStatusXLabel {
+                          Anchor: (Top: 10, Right: 6, Width: 18);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "";
+                        }
+                        $C.@TextField #SettingsHudStatusXField { Anchor: (Width: 80, Height: 40, Right: 10); }
+                        Label #SettingsHudStatusYLabel {
+                          Anchor: (Top: 10, Right: 6, Width: 18);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "";
+                        }
+                        $C.@TextField #SettingsHudStatusYField { Anchor: (Width: 80, Height: 40); }
+                      }
+
+                      Label #SettingsHudQuestPositionLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #c8c2b0, RenderBold: true);
+                        Text: "";
+                      }
+                      Group #SettingsHudQuestPositionRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 12);
+                        Group #SettingsHudQuestPlacement {
+                          LayoutMode: Left;
+                          Anchor: (Width: 250, Right: 10);
+                          $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+                        }
+                        Label #SettingsHudQuestXLabel {
+                          Anchor: (Top: 10, Right: 6, Width: 18);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "";
+                        }
+                        $C.@TextField #SettingsHudQuestXField { Anchor: (Width: 80, Height: 40, Right: 10); }
+                        Label #SettingsHudQuestYLabel {
+                          Anchor: (Top: 10, Right: 6, Width: 18);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "";
+                        }
+                        $C.@TextField #SettingsHudQuestYField { Anchor: (Width: 80, Height: 40); }
+                      }
+
+                      Label #SettingsRtsPickHeading {
+                        Anchor: (Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                        Text: "";
+                      }
+
+                      Label #SettingsRtsPickFovLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsRtsPickFovField {
+                        Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                      }
+
+                      Label #SettingsRtsPickAspectLabel {
+                        Anchor: (Bottom: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsRtsPickAspectField {
+                        Anchor: (Bottom: 10, Height: 40, Left: 0, Right: 0);
+                      }
+
+                      Group #SettingsPersonalSaveRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 12);
+
+                        $C.@TextButton #SettingsPersonalSaveButton {
+                          Text: "";
+                          Anchor: (Width: 200, Height: 40);
+                        }
+
+                        $C.@SecondaryTextButton #SettingsPersonalResetButton {
+                          Text: "";
+                          Anchor: (Left: 14, Width: 220, Height: 40);
+                        }
+                      }
+
+                      Label #SettingsPersonalStatus {
+                        Anchor: (Top: 6);
+                        Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #a8c8a8);
+                        Text: "";
+                      }
+                    }
+                  }
+                }
+
+                Group #SettingsServerPage {
+                  LayoutMode: Top;
+                  FlexWeight: 1;
+                  Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                  Visible: false;
+
+                Group #SettingsScroll {
+                  LayoutMode: TopScrolling;
+                  FlexWeight: 1;
+                  Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+                  ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+                  Group #SettingsInner {
+                    LayoutMode: Top;
+                    Padding: (Bottom: 12);
+
+                    Group #SettingsDifficultySection {
+                      LayoutMode: Top;
+                      Anchor: (Bottom: 14);
+
+                      Label #SettingsDifficultyHeading {
+                        Anchor: (Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                        Text: "";
+                      }
+
+                      Label #SettingsDifficultyCurrent {
+                        Anchor: (Bottom: 8);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                        Text: "";
+                      }
+
+                      Group {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 4);
+
+                        $C.@SecondaryTextButton #SettingsOpenDifficultyButton {
+                          Anchor: (Width: 220, Height: 36);
+                          Text: "";
+                        }
+                      }
+                    }
+
+                    Label #SettingsGeneralHeading {
+                      Anchor: (Bottom: 10);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                      Text: "";
+                    }
+
+                    Group #SettingsPassiveRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 8);
+                      Group #SettingsPassiveCheck {
+                        LayoutMode: Left;
+                        $C.@CheckBox #CheckBox {}
+                      }
+                      Label #SettingsPassiveLabel {
+                        Anchor: (Left: 10, Top: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                        Text: "";
+                      }
+                    }
+
+                    Label #SettingsConstrHeading {
+                      Anchor: (Top: 8, Bottom: 6);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Label #SettingsConstrBptLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsConstrBptField {
+                      Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsConstrMsLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsConstrMsField {
+                      Anchor: (Bottom: 10, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsLootHeading {
+                      Anchor: (Top: 8, Bottom: 6);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Label #SettingsGeodeLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsGeodeField {
+                      Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsChestJewelryLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsChestJewelryField {
+                      Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsGoldChanceLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsGoldChanceField {
+                      Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Group #SettingsGoldAmountRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 10);
+                      Label #SettingsGoldMinLabel {
+                        Anchor: (Top: 10, Right: 8);
+                        Style: $C.@DefaultLabelStyle;
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsGoldMinField {
+                        Anchor: (Width: 88, Height: 40);
+                      }
+                      Label #SettingsGoldMaxLabel {
+                        Anchor: (Top: 10, Left: 16, Right: 8);
+                        Style: $C.@DefaultLabelStyle;
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsGoldMaxField {
+                        Anchor: (Width: 88, Height: 40);
+                      }
+                    }
+
+                    Label #SettingsBreakableHeading {
+                      Anchor: (Top: 8, Bottom: 6);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Label #SettingsBreakableWeightNoneLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsBreakableWeightNoneField {
+                      Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsBreakableWeightOneLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsBreakableWeightOneField {
+                      Anchor: (Bottom: 8, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsBreakableWeightTwoLabel {
+                      Anchor: (Bottom: 4);
+                      Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8, Wrap: true);
+                      Text: "";
+                    }
+                    $C.@TextField #SettingsBreakableWeightTwoField {
+                      Anchor: (Bottom: 10, Height: 40, Left: 0, Right: 0);
+                    }
+
+                    Label #SettingsGiftHeading {
+                      Anchor: (Top: 8, Bottom: 6);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Group #SettingsGiftEnabledRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 8);
+                      Group #SettingsGiftEnabledCheck {
+                        LayoutMode: Left;
+                        $C.@CheckBox #CheckBox {}
+                      }
+                      Label #SettingsGiftEnabledLabel {
+                        Anchor: (Left: 10, Top: 4);
+                        Style: (...$C.@DefaultLabelStyle, TextColor: #d8ccb8);
+                        Text: "";
+                      }
+                    }
+
+                    Label #SettingsShopHeading {
+                      Anchor: (Top: 8, Bottom: 6);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                      Text: "";
+                    }
+
+                    Group #SettingsShopPriceRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 14);
+                      Label #SettingsShopMemberPriceLabel {
+                        Anchor: (Top: 10, Right: 8);
+                        Style: $C.@DefaultLabelStyle;
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsShopMemberPriceField {
+                        Anchor: (Width: 96, Height: 40);
+                      }
+                    }
+
+                    Group #SettingsGiftDaysRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 14);
+                      Label #SettingsGiftDaysMinLabel {
+                        Anchor: (Top: 10, Right: 8);
+                        Style: $C.@DefaultLabelStyle;
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsGiftDaysMinField {
+                        Anchor: (Width: 96, Height: 40);
+                      }
+                      Label #SettingsGiftDaysMaxLabel {
+                        Anchor: (Top: 10, Left: 12, Right: 8);
+                        Style: $C.@DefaultLabelStyle;
+                        Text: "";
+                      }
+                      $C.@TextField #SettingsGiftDaysMaxField {
+                        Anchor: (Width: 96, Height: 40);
+                      }
+                    }
+
+                    Group #SettingsLandmarkSection {
+                      LayoutMode: Top;
+
+                      Label #SettingsLandmarkHeading {
+                        Anchor: (Top: 8, Bottom: 6);
+                        Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #c8c2b0, FontSize: 13);
+                        Text: "";
+                      }
+
+                      Group #SettingsLandmarkRespawnRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 8);
+                        Label #SettingsLandmarkRespawnLabel {
+                          Anchor: (Top: 8, Right: 12, Width: 170);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "";
+                        }
+                        Group #SettingsLandmarkRespawnDropdown {
+                          LayoutMode: Left;
+                          Anchor: (Width: 280);
+                          $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+                        }
+                      }
+
+                      Group #SettingsLandmarkDaysRow {
+                        LayoutMode: Left;
+                        Anchor: (Bottom: 14);
+                        Label #SettingsLandmarkDaysLabel {
+                          Anchor: (Top: 8, Right: 12, Width: 170);
+                          Style: $C.@DefaultLabelStyle;
+                          Text: "";
+                        }
+                        Group #SettingsLandmarkDaysDropdown {
+                          LayoutMode: Left;
+                          Anchor: (Width: 280);
+                          $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+                        }
+                      }
+                    }
+
+                    Group #SettingsSaveRow {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 16);
+
+                      $C.@TextButton #SettingsSaveButton {
+                        Text: "";
+                        Anchor: (Width: 200, Height: 40);
+                      }
+
+                      $C.@SecondaryTextButton #SettingsResetDefaultsButton {
+                        Text: "";
+                        Anchor: (Left: 14, Width: 220, Height: 40);
+                      }
+                    }
+
+                    Label #SettingsToolsHeading {
+                      Anchor: (Top: 8, Bottom: 10);
+                      Style: (...$C.@DefaultLabelStyle, RenderBold: true, TextColor: #f0e6d2, FontSize: 16);
+                      Text: "";
+                    }
+
+                    Group #SettingsToolsRow1 {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 10);
+                      $C.@SecondaryTextButton #SettingsResetVillagersButton {
+                        Text: "";
+                        Anchor: (Right: 10, Height: 40);
+                      }
+                      $C.@SecondaryTextButton #SettingsFixInnButton {
+                        Text: "";
+                        Anchor: (Right: 10, Height: 40);
+                      }
+                      $C.@SecondaryTextButton #SettingsRepairPlotsButton {
+                        Text: "";
+                        Anchor: (Height: 40);
+                      }
+                    }
+
+                    Group #SettingsToolsRow2 {
+                      LayoutMode: Left;
+                      Anchor: (Bottom: 10);
+                      $C.@SecondaryTextButton #SettingsFinishPlotButton {
+                        Text: "";
+                        Anchor: (Right: 10, Height: 40);
+                      }
+                      $C.@SecondaryTextButton #SettingsVillagerReportButton {
+                        Text: "";
+                        Anchor: (Right: 10, Height: 40);
+                      }
+                      $C.@SecondaryTextButton #SettingsDedupeVillagersButton {
+                        Text: "";
+                        Anchor: (Height: 40);
+                      }
+                    }
+
+                    Label #SettingsToolsBlocked {
+                      Visible: false;
+                      Anchor: (Bottom: 8);
+                      Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #c8d0dc);
+                      Text: "";
+                    }
+
+                    Label #SettingsStatus {
+                      Anchor: (Top: 6);
+                      Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #a8c8a8);
+                      Text: "";
+                    }
+                  }
+                }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      Group #ActiveTownRow {
+        LayoutMode: Middle;
+        Anchor: (Horizontal: 0, Top: @ActiveTownPanelOverlap);
+        Visible: false;
+
+        Group #ActiveTownPanel {
+          LayoutMode: Top;
+          Anchor: (Width: @ActiveTownPanelWidth);
+          Padding: (Top: 18, Bottom: 12, Horizontal: 14);
+          Background: (TexturePath: "../Common/ContainerPatch.png", Border: 23);
+
+          Label #ActiveTownLabel {
+            Anchor: (Bottom: 10, Horizontal: 0);
+            Style: (...$C.@DefaultLabelStyle, RenderBold: true, FontSize: 15, TextColor: #e8dcc4, HorizontalAlignment: Center);
+            Text: "";
+          }
+
+          Group #ActiveTownDropdownRow {
+            LayoutMode: Left;
+            Anchor: (Left: 0, Right: 0);
+
+            Group {
+              FlexWeight: 1;
+            }
+
+            Group #ActiveTownDropdown {
+              Anchor: (Width: @ActiveTownDropdownWidth, Height: 40);
+
+              $C.@DropdownBox #Input { @Anchor = (Left: 0, Right: 0); }
+            }
+
+            Group {
+              FlexWeight: 1;
+            }
+          }
+        }
+      }
+    }
+  }
+
+    Group #JournalAbandonModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 440);
+
+        #Title {
+          Label #JournalAbandonModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #JournalAbandonModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #JournalAbandonModalConfirm {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #JournalAbandonModalCancel {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #JournalPlotRemoveModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 440);
+
+        #Title {
+          Label #JournalPlotRemoveModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #JournalPlotRemoveModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #JournalPlotRemoveModalConfirm {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #JournalPlotRemoveModalCancel {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #JournalSettingsResetModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 440);
+
+        #Title {
+          Label #JournalSettingsResetModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #JournalSettingsResetModalText {
+            Anchor: (Bottom: 16);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #JournalSettingsResetModalConfirm {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #JournalSettingsResetModalCancel {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #JournalSettingsPlotModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 480);
+
+        #Title {
+          Label #JournalSettingsPlotModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #JournalSettingsPlotModalHint {
+            Anchor: (Bottom: 12);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group #JournalSettingsPlotDropdownRow {
+            LayoutMode: Left;
+            Anchor: (Bottom: 14);
+
+            Label #JournalSettingsPlotFieldLabel {
+              Text: "";
+              Anchor: (Top: 6, Right: 12);
+              Style: $C.@DefaultLabelStyle;
+            }
+
+            Group #JournalSettingsPlotDropdown {
+              LayoutMode: Left;
+              FlexWeight: 1;
+
+              $C.@DropdownBox #Input {
+                @Anchor = (Left: 0, Right: 0);
+              }
+            }
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@TextButton #JournalSettingsPlotModalConfirm {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Right: 8);
+            }
+
+            $C.@CancelTextButton #JournalSettingsPlotModalCancel {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+
+    Group #JournalSettingsVillagerModal {
+      LayoutMode: Middle;
+      Visible: false;
+      Anchor: (Top: 0, Left: 0, Right: 0, Bottom: 0);
+      Background: #000000(0.55);
+
+      $C.@DecoratedContainer {
+        Anchor: (Width: 520);
+
+        #Title {
+          Label #JournalSettingsVillagerModalTitle {
+            Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
+            Padding: (Horizontal: 12);
+            Text: "";
+          }
+        }
+
+        #Content {
+          LayoutMode: Top;
+          Padding: (Full: 18);
+
+          Label #JournalSettingsVillagerModalHint {
+            Anchor: (Bottom: 10);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true);
+            Text: "";
+          }
+
+          Group #JournalSettingsVillagerDropdownRow {
+            LayoutMode: Left;
+            Anchor: (Bottom: 10);
+
+            Label #JournalSettingsVillagerFieldLabel {
+              Text: "";
+              Anchor: (Top: 6, Right: 12);
+              Style: $C.@DefaultLabelStyle;
+            }
+
+            Group #JournalSettingsVillagerDropdown {
+              LayoutMode: Left;
+              FlexWeight: 1;
+
+              $C.@DropdownBox #Input {
+                @Anchor = (Left: 0, Right: 0);
+              }
+            }
+          }
+
+          $C.@TextButton #JournalSettingsVillagerBuildReportButton {
+            Text: "";
+            Anchor: (Bottom: 10, Height: 38);
+          }
+
+          Label #JournalSettingsVillagerCopyHint {
+            Anchor: (Bottom: 6);
+            Style: (...$C.@DefaultLabelStyle, Wrap: true, TextColor: #b8c0cc);
+            Text: "";
+          }
+
+          $C.@MultilineTextField #JournalSettingsVillagerReportField {
+            Anchor: (Bottom: 12, Height: 200, Left: 0, Right: 0);
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $C.@CancelTextButton #JournalSettingsVillagerModalClose {
+              Text: "";
+              FlexWeight: 1;
+              Anchor: (Left: 8);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

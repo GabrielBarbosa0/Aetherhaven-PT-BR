@@ -1,0 +1,26 @@
+# Split from server.lang — keys unchanged (same lookups as before; Java uses server.<key>).
+# Bundle: /aetherhaven reload, starter kit, export skin
+
+# === Commands: /aetherhaven (reload, starter kit, export skin) ===
+commands.aetherhaven.root.desc=Comandos de Aetherhaven (/ah)
+commands.aetherhaven.difficulty.desc=Criativo: dificuldade de mundo aberto para custos de construção
+commands.aetherhaven.journal.desc=Abrir o Diário da Cidade
+commands.aetherhaven.reload.desc=Modo Criativo: recarregar configuração e dados do mod a partir do disco.
+commands.aetherhaven.reload.success=Configuração e catálogos de recursos do Aetherhaven recarregados.
+commands.aetherhaven.reload.failure=Falha ao recarregar: {detail}
+commands.aetherhaven.reload.noPlugin=O plugin Aetherhaven não foi carregado.
+commands.aetherhaven.starterkit.desc=Criatividade: monte seu kit inicial (equipe de colocação, carta constitutiva, mesa de planejamento, equipe de construção)
+commands.aetherhaven.starterkit.success=Kit inicial adicionado ao seu inventário.
+commands.aetherhaven.starterkit.partial=Kit inicial parcialmente concedido; {failed} item(ns) não couberam (libere espaço no inventário).
+
+commands.aetherhaven.exportskin.desc=Criativo: exporte a pele do seu avatar como um arquivo de modelo.
+commands.aetherhaven.exportskin.other.desc=Criativo: exportar a skin do avatar de outro jogador
+commands.aetherhaven.exportskin.arg.path=Caminho opcional para o arquivo de saída (padrão: plugin data/avatar_exports/)
+commands.aetherhaven.exportskin.noSkin=Nenhuma skin de personagem está disponível para este jogador.
+commands.aetherhaven.exportskin.invalidSkin=Validação da pele falhou: {detail}
+commands.aetherhaven.exportskin.resolveError=Não foi possível resolver as conexões entre a pele e o modelo: {detail}
+commands.aetherhaven.exportskin.ioError=Falha ao gravar {path}: {detail}
+commands.aetherhaven.exportskin.success=O JSON do modelo foi gravado em {path}
+
+# Chaves adicionadas da versao en-US 5.0.4
+commands.aetherhaven.createTownsfolk.desc = Crie um personagem townsfolk e submeta-o em privado para administradores do site.

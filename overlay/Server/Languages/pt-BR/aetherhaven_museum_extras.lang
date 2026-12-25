@@ -1,0 +1,8 @@
+takeBack.busy = Alguém está a tratar dessa peça. Tente de novo daqui a pouco.
+takeBack.copied = O Curador copiou essa nota da sua leitura. A cópia fica na Sala de Leitura, para que não haja nada para retirar.
+takeBack.done = {item} está de volta à sua embalagem. O seu lugar espera por isso.
+takeBack.forGood = Essa peça foi dada para o bem e fica no Museu.
+takeBack.gone = Essa peça já não está no programa.
+takeBack.membersOnly = Só os membros desta cidade podem recuperar uma parte.
+takeBack.noTown = Estas galerias não pertencem a nenhuma cidade carregada.
+takeBack.owed = A tua mochila está cheia. {item} espera por você na Porta do Museu.

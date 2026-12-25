@@ -1,0 +1,10 @@
+aetherhaven.blockPalette.command.gave = Deu a paleta de blocos {amount}x: {name} a {player}
+aetherhaven.blockPalette.command.noTown = Junte-se a uma cidade antes de desbloquear paletas de blocos.
+aetherhaven.blockPalette.command.playerNotFound = Jogador não encontrado: {name}
+aetherhaven.blockPalette.command.unknown = Paleta de blocos desconhecida: {id}
+aetherhaven.blockPalette.command.unlockall.noneLeft = Sua cidade já possui todas as paletas de blocos.
+aetherhaven.blockPalette.command.unlockall.success = Paletas de blocos {count} desbloqueadas para sua cidade.
+aetherhaven.blockPalette.unlock.already = Sua cidade já possui {name}.
+aetherhaven.blockPalette.unlock.noTown = Junte-se a uma cidade antes de usar uma paleta de blocos.
+aetherhaven.blockPalette.unlock.refunded = Sua cidade já possui {name}. Você recebeu moedas de ouro {gold}.
+aetherhaven.blockPalette.unlock.success = {name} desbloqueado para sua cidade!

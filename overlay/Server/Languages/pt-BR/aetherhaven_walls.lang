@@ -1,0 +1,10 @@
+buildings.plot_wall_palisade_gate.displayName = Portão de vigia da paliçada
+buildings.plot_wall_palisade_segment.displayName = Paliçada de madeira
+buildings.plot_wall_palisade_tower_corner.displayName = Torre de canto paliçada
+buildings.plot_wall_palisade_tower_end.displayName = Torre final da paliçada
+buildings.plot_wall_palisade_tower_straight.displayName = Torre paliçada
+buildings.plot_wall_rampart_gate.displayName = Portaria da muralha
+buildings.plot_wall_rampart_segment.displayName = Muralha coberta de musgo
+buildings.plot_wall_rampart_tower_corner.displayName = Torre de canto da muralha
+buildings.plot_wall_rampart_tower_end.displayName = Torre final da muralha
+buildings.plot_wall_rampart_tower_straight.displayName = Torre da muralha

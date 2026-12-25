@@ -1,0 +1,8 @@
+aetherhaven.support.upload.disabled = Os uploads de suporte estão desativados neste servidor.
+aetherhaven.support.upload.empty = Nada para carregar ainda. Jogue um pouco primeiro para que o mod salve os dados.
+aetherhaven.support.upload.failed = Falha no upload: {reason}
+aetherhaven.support.upload.rateLimited = Aguarde antes de enviar novamente.
+aetherhaven.support.upload.started = Preparando seus arquivos de depuração. Isso pode demorar um pouco.
+aetherhaven.support.upload.success = Arquivos de depuração enviados. ID de referência: {id}
+aetherhaven.support.upload.tooLarge = Os arquivos de depuração são muito grandes para serem carregados. Peça ajuda ao proprietário do servidor.
+commands.aetherhaven.support.upload.note.desc = Nota curta opcional sobre o problema

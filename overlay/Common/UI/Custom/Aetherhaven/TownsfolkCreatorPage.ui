@@ -1,0 +1,92 @@
+$C = "../Common.ui";
+$T = "TownUiTheme.ui";
+@Heading = (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #e0c891, RenderBold: true);
+@Caption = (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #9ab8ae, Wrap: true);
+$C.@PageOverlay { LayoutMode: Middle;
+  Group { Anchor: (Width: 1080, Height: 760);
+    $C.@DecoratedContainer { Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0);
+      #Title { Label { Text: "CRIAR UM MORADOR"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+      #Content { LayoutMode: Top; Padding: (Full: 18);
+        Group { LayoutMode: Left; Anchor: (Height: 28, Bottom: 10);
+          Label { Text: "Uma nova cara. Uma nova história."; FlexWeight: 1; Style: @Heading; }
+          Label { Text: "SUBMISSÃO PRIVADA / ADMINISTRAÇÃO ÚNICA"; Style: @Caption; }
+        }
+        Group #Editor { LayoutMode: Top; FlexWeight: 1;
+          Group { LayoutMode: Left; FlexWeight: 1;
+            Group { LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; Anchor: (Width: 268, Right: 16); Padding: (Full: 12); Background: $T.@Panel;
+              Label { Text: "01 IDENTIDADE"; Anchor: (Height: 28); Style: @Heading; }
+              Label { Text: "Nome do caracter"; Anchor: (Height: 20); Style: @Caption; }
+              $C.@TextField #CharacterName { Anchor: (Height: 32, Bottom: 8); MaxLength: 48; PlaceholderText: "Your townsfolk's name"; }
+              Group { LayoutMode: Left; Anchor: (Height: 52, Bottom: 8);
+                Group { LayoutMode: Top; FlexWeight: 1; Anchor: (Right: 8);
+                  Label { Text: "Sexo"; Anchor: (Height: 20); Style: @Caption; }
+                  $C.@DropdownBox #Gender { Anchor: (Width: 116, Height: 32); }
+                }
+                Group { LayoutMode: Top; FlexWeight: 1;
+                  Label { Text: "Raça"; Anchor: (Height: 20); Style: @Caption; }
+                  $C.@DropdownBox #Race { Anchor: (Width: 116, Height: 32); }
+                }
+              }
+              Label { Text: "Personalidade - escolha três características diferentes"; Anchor: (Height: 32); Style: @Caption; }
+              $C.@DropdownBox #Trait0 { Anchor: (Width: 244, Height: 32, Bottom: 4); }
+              $C.@DropdownBox #Trait1 { Anchor: (Width: 244, Height: 32, Bottom: 4); }
+              $C.@DropdownBox #Trait2 { Anchor: (Width: 244, Height: 32, Bottom: 8); }
+              Label { Text: "Voz"; Anchor: (Height: 20); Style: @Caption; }
+              $C.@DropdownBox #Voice { Anchor: (Width: 244, Height: 32, Bottom: 8); }
+              Label { Text: "A SUA APENAS AINDA"; Anchor: (Height: 24); Style: (...@Caption, TextColor: #e0c891, RenderBold: true); }
+              Label { Text: "Nós copiamos o seu avatar atual quando você enviar. A corrida descreve o seu carácter; não altera o modelo."; Anchor: (Height: 58); Style: @Caption; }
+            }
+            Group { LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; Anchor: (Width: 220, Right: 16);
+              Label { Text: "02 ATRIBUTOS"; Anchor: (Height: 28); Style: @Heading; }
+              Label #AttributeBudget { Anchor: (Height: 26); Style: @Heading; }
+              Label { Text: "Comece em 5, com 5 pontos para gastar. Min 1, max 8. Reduza a pontuação para pontos de reembolso."; Anchor: (Height: 54, Bottom: 6); Style: @Caption; }
+              Group #Attributes { LayoutMode: Top; }
+            }
+            Group { LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; FlexWeight: 1;
+              Label { Text: "03 ARMAS"; Anchor: (Height: 28); Style: (...@Heading, TextColor: #99c7b5); }
+              Label #SkillBudget { Anchor: (Height: 26); Style: (...@Heading, TextColor: #99c7b5); }
+              Label { Text: "Comece em 1, com 10 pontos para gastar. Max 5. Reduza uma habilidade para os pontos de reembolso. Em 0, eles nunca podem aprender."; Anchor: (Height: 54, Bottom: 6); Style: @Caption; }
+              Group { LayoutMode: Left;
+                Group #SkillsLeft { LayoutMode: Top; FlexWeight: 1; Anchor: (Right: 8); }
+                Group #SkillsRight { LayoutMode: Top; FlexWeight: 1; }
+              }
+            }
+          }
+          Group { LayoutMode: Top; Anchor: (Height: 154, Top: 12); Background: $T.@Panel; Padding: (Full: 10);
+            Group { LayoutMode: Left; Anchor: (Height: 32, Bottom: 6);
+              Label { Text: "04 DADOS CIRCULADOS"; Anchor: (Width: 210); Style: @Heading; }
+              Label #ItemSummary { FlexWeight: 1; Style: @Caption; }
+              $C.@SecondaryTextButton #AddItem { Text: "+ Escolher item"; Anchor: (Width: 160, Height: 30); }
+            }
+            Label #ItemsEmpty { Text: "O que convenceria este personagem a juntar-se a uma cidade? Escolha pelo menos um item."; Anchor: (Height: 28); Style: @Caption; }
+            Group #Requirements { LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; FlexWeight: 1; }
+          }
+        }
+        Label #UploadNotice { Visible: false; FlexWeight: 1; Style: (...@Heading, Wrap: true, HorizontalAlignment: Center, VerticalAlignment: Center); }
+        Label #Status { Anchor: (Height: 42, Top: 8); Style: (...@Caption, TextColor: #e0c891); }
+        Group { LayoutMode: Left; Anchor: (Height: 36);
+          $C.@SecondaryTextButton #Close { Text: "Fechar"; Anchor: (Width: 100); }
+          Label { Text: "Apenas os administradores do site podem visualizar ou baixar sua folha e modelo."; FlexWeight: 1; Anchor: (Left: 14, Right: 14); Style: (...@Caption, VerticalAlignment: Center); }
+          $C.@TextButton #Submit { Text: "Enviar aos administradores"; Anchor: (Width: 200); }
+        }
+      }
+    }
+    Group #Picker { Visible: false; LayoutMode: Middle; Anchor: (Top: 0, Bottom: 0, Left: 0, Right: 0); Background: #000000(0.8);
+      $C.@DecoratedContainer { Anchor: (Width: 680, Height: 680);
+        #Title { Label { Text: "ESCOLHA UM DOM MOVE-IN"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+        #Content { LayoutMode: Top; Padding: (Full: 20);
+          Label { Text: "Procurar pelo nome do item ou ID. Clique em um item para adicioná-lo à sua planilha."; Anchor: (Height: 32); Style: @Caption; }
+          $C.@TextField #Search { Anchor: (Height: 36, Bottom: 12); MaxLength: 80; PlaceholderText: "Search items..."; }
+          Group #Choices { LayoutMode: Top; FlexWeight: 1; }
+          Label #NoResults { Visible: false; Text: "Nenhum item corresponde. Tenta outro nome."; Anchor: (Height: 28); Style: @Caption; }
+          Group { LayoutMode: Left; Anchor: (Height: 32, Top: 8, Bottom: 10);
+            $C.@SecondaryTextButton #Previous { Text: "Anterior"; Anchor: (Width: 110); }
+            Label #PageCount { FlexWeight: 1; Style: (...@Caption, HorizontalAlignment: Center, VerticalAlignment: Center); }
+            $C.@SecondaryTextButton #Next { Text: "Próxima"; Anchor: (Width: 110); }
+          }
+          $C.@SecondaryTextButton #ClosePicker { Text: "Voltar à folha de caracteres"; Anchor: (Height: 36); }
+        }
+      }
+    }
+  }
+}

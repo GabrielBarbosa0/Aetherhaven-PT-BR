@@ -1,0 +1,154 @@
+# Split from server.lang — keys unchanged (same lookups as before; Java uses server.<key>).
+# Bundle: POI tool, plots/founder, debug autonomy/rep/gifts/needs/plots/POI
+
+# === POI debug tool (placement & targeting) ===
+# POI tool
+aetherhaven.poi.noPoiInRange=Não há nenhum ponto de interesse (POI) dentro do alcance desse bloco.
+aetherhaven.poi.noPoiSelected=Nenhum ponto de interesse selecionado. Primeiro, clique com o botão direito do mouse em um ponto de interesse.
+aetherhaven.poi.selectedPoiGone=O ponto de interesse selecionado não existe mais.
+aetherhaven.poi.moved=Ponto de interesse movido para {x}, {y}, {z}.
+aetherhaven.poi.noPoiBlock=Nenhum ponto de interesse selecionado. Primeiro, clique com o botão direito do mouse em um bloco de ponto de interesse.
+aetherhaven.poi.clearedInteractionTarget=Alvo de interação liberado; NPCs usam o centro do bloco de ponto de interesse.
+aetherhaven.poi.setInteractionTarget=Defina o alvo de interação para {x}, {y}, {z}.
+aetherhaven.poi.selected=Pontos de interesse selecionados: {id} em {x}, {y}, {z}
+aetherhaven.poi.targetBlockMismatch=O bloco de destino deve corresponder ao tipo esperado {type} para este ponto de interesse.
+aetherhaven.poi.removed=Ponto de interesse removido.
+aetherhaven.poi.noTownPlot=Não há loteamento urbanístico concluído nesse quarteirão.
+
+aetherhaven.adventurerSpawnMarker.label=Lugar para aventureiros
+aetherhaven.adventurerSpawnMarker.placed=Local para aventureiro definido.
+aetherhaven.adventurerSpawnMarker.removed=Vaga para aventureiro removida.
+aetherhaven.adventurerSpawnMarker.alreadyHere=Aqui já existe um local para aventureiros.
+
+aetherhaven.poiMarker.label=Ponto de interesse
+
+aetherhaven.poiMarkerConfig.title=Configurar Ponto de Interesse
+aetherhaven.poiMarkerConfig.needHeader=Necessidade atendida
+aetherhaven.poiMarkerConfig.presetSleep=Dormir
+aetherhaven.poiMarkerConfig.presetEat=Comer
+aetherhaven.poiMarkerConfig.presetSit=Sentar / diversão
+aetherhaven.poiMarkerConfig.presetWork=Trabalhar
+aetherhaven.poiMarkerConfig.summary={preset} ({kind})
+aetherhaven.poiMarkerConfig.capacity=Espaços para NPCs (1–4)
+aetherhaven.poiMarkerConfig.mountToggle=Fixar em móveis (camas, cadeiras)
+aetherhaven.poiMarkerConfig.workAction=Ação de trabalho
+aetherhaven.poiMarkerConfig.workNone=Nenhum
+aetherhaven.poiMarkerConfig.workMine=Meu
+aetherhaven.poiMarkerConfig.workChop=Cortar
+aetherhaven.poiMarkerConfig.confirm=Localizar POI
+aetherhaven.poiMarkerConfig.cancel=Cancelar
+aetherhaven.poiMarkerConfig.placed=Ponto de interesse posicionado.
+
+# === Plots, placement, founder monument (world messages) ===
+# Plots & placement
+aetherhaven.placement.movingBuilding=Mudança de prédio…
+aetherhaven.plotSign.placed=Placa de identificação do terreno instalada.
+aetherhaven.plotSign.couldNotAdd=Não foi possível adicionar a placa de identificação do terreno (inventário cheio?)
+
+# Founder monument
+aetherhaven.founder.inTerritory=Coloque o monumento do fundador dentro do território da sua cidade.
+aetherhaven.founder.cannotPlace=Não é possível colocar o monumento ao fundador aqui.
+aetherhaven.founder.createFailed=Não foi possível criar a estátua do fundador. O bloco foi colocado; quebre-o para tentar novamente.
+
+# === Debug: villager autonomy overlay ===
+# Autonomy debug
+aetherhaven.debug.autonomy.notVillager=Target não é um aldeão da cidade de Aetherhaven.
+aetherhaven.debug.autonomy.toggledOn=Depuração de autonomia ATIVADA (ExibirPersonalizado + CaminhoVisível). Sobreposição AH na placa de identificação.
+aetherhaven.debug.autonomy.toggledOff=Modo de depuração de autonomia DESATIVADO para este aldeão.
+aetherhaven.debug.autonomy.state=Depuração de autonomia para este aldeão: {state}
+aetherhaven.debug.autonomy.cleared=Desbloqueei o modo de depuração de autonomia de Aetherhaven para este aldeão.
+aetherhaven.debug.on=SOBRE
+aetherhaven.debug.off=DESLIGADO
+
+# === Debug: reputation & milestone listing ===
+# Reputation debug
+aetherhaven.debug.rep.unchanged=Reputação inalterada (já é {value}).
+aetherhaven.debug.rep.set=Defina a reputação para {value} com os marcos cruzados enfileirados para diálogo (se a função for resolvida).
+aetherhaven.debug.rep.milestonesHeader=Marcos de reputação (ID da recompensa, função, reputação mínima, nó de diálogo):
+aetherhaven.debug.rep.milestoneLine={id} | {role} | {min} | {node}{items}{learn}
+aetherhaven.debug.rep.granted=Recompensa concedida: {id}.
+aetherhaven.debug.rep.targetInvalid=Aldeão inválido.
+
+# === Debug: gifts ===
+aetherhaven.debug.gift.resetDone=Redefina os limites de presentes em {entries} fileiras de jogadores e aldeões em {towns} cidades neste mundo.
+aetherhaven.debug.gift.unknownRole=Função desconhecida do aldeão: {role}
+aetherhaven.debug.gift.noGiftLists=O personagem {role} não possui atributos como "ama" presentes, "gosta" presentes ou "não gosta" presentes nos dados do morador.
+aetherhaven.debug.gift.fillDone=Adicionada(s) linha(s) de registro de presente {added} para {role} (ignorada(s) quando você já possui uma linha para esse item e nível de reação).
+
+# === Debug: villager needs ===
+# Needs debug
+aetherhaven.debug.needs.whichInvalid=que deve ser fome, energia ou diversão (valores são 0..{max}).
+aetherhaven.debug.needs.elderNoTown=Não há cidade para você neste mundo (necessário para o Ancião).
+aetherhaven.debug.needs.noElderUuid=A cidade ainda não possui nenhum UUID de ancião salvo.
+aetherhaven.debug.needs.noMatch=Nenhum aldeão correspondente (tente inspecionar por identificador, ancião ou UUID completo).
+aetherhaven.debug.needs.multipleMatch=Vários NPCs corresponderam a esse identificador; use o UUID completo da inspeção.
+aetherhaven.debug.needs.entityNotLoaded=Entidade não carregada ou não possui VillagerNeeds: {id}
+aetherhaven.debug.needs.set=Defina {which}={value} em {label} ({id})
+aetherhaven.debug.needs.inspectIntro=Aldeões com necessidades (chunks carregados). Defina com: /aetherhaven needs set <handle|Elder|uuid> <hunger|energy|fun> <0..100>
+aetherhaven.debug.needs.inspectLine={handle} | uuid={uuid} | fome={hunger} energia={energy} diversão={fun} (0..{max})
+aetherhaven.debug.needs.noHandle=(sem alça)
+
+# === Debug: plots, POI dump, town list (console) ===
+# Plots list debug
+aetherhaven.debug.plots.forTown=Lotes para a cidade {id}:
+aetherhaven.debug.plots.header={index}. plot={plotId} state={state} type={type}
+
+# Towns list
+aetherhaven.towns.inWorldCount=Cidades de Aetherhaven neste mundo: {count}
+aetherhaven.towns.entry={name} id={id} proprietário={owner} carta={cx},{cy},{cz} lotes={plots}
+aetherhaven.debug.plots.line={plotId} {construction} {state} sinal@{x},{y},{z}
+aetherhaven.debug.plots.finishassemblyNone=Não é possível montar lotes com uma atividade em andamento na sua cidade (carregue os blocos ao redor das construções ou inicie uma construção primeiro).
+aetherhaven.debug.plots.finishassemblyDone=Concluí instantaneamente a(s) construção(ões) de plotagem em andamento {count}.
+aetherhaven.debug.plots.finishassemblySummary=Finalizar montagem: concluído {finished} falhou {failed} ainda em montagem {still}
+aetherhaven.debug.plots.repairSummary=Reparo de plotagem para {town}: escaneado {scanned} religado {relinked} já ok {ok} ignorado descarregado {skipped} falhou {failed} blocos órfãos {orphans}
+aetherhaven.debug.plots.reconstructNoId=Forneça um ID de construção (por exemplo, plot_inn).
+aetherhaven.debug.plots.reconstructNoMatch=Não há nenhum lote correspondente a "{id}" nessa cidade. Verifique a ortografia ou execute /ah plots list.
+aetherhaven.debug.plots.reconstructBadIndex=Índice fora do intervalo. Use o número da lista abaixo.
+aetherhaven.debug.plots.reconstructAmbiguous=Vários gráficos correspondem a "{id}". Execute novamente com um índice:
+aetherhaven.debug.plots.reconstructAmbiguousUsage=Uso: /ah plots reconstruct {id} <index>
+aetherhaven.debug.plots.reconstructOk=Reconstruindo {construction} [{index}] em {x}, {y}, {z} (fique por perto até a pasta terminar).
+aetherhaven.debug.plots.reconstructChunks=Carregue primeiro todos os blocos ao redor daquele edifício e tente novamente.
+aetherhaven.debug.plots.reconstructUnknown=Construção desconhecida para esse terreno.
+aetherhaven.debug.plots.reconstructPrefab=Arquivo pré-fabricado ausente para esse edifício.
+aetherhaven.debug.plots.reconstructWall=Não é possível reconstruir muros e decorações com este comando.
+aetherhaven.debug.plots.reconstructFailed=A reconstrução falhou. Verifique o registro do servidor.
+aetherhaven.debug.plots.diagnoseHeader=Diagnóstico do link do gráfico para {town}:
+aetherhaven.debug.plots.diagnoseLine={construction} {state} @ {x},{y},{z} links={link}
+aetherhaven.debug.plots.removeBadUuid=UUID de plotagem inválido. Use o ID da lista de plotagens em /aetherhaven.
+aetherhaven.debug.plots.removeNotFound=Não há lote {plotId} em sua cidade.
+aetherhaven.debug.plots.removeDataFailed=O mundo foi limpo, mas a remoção do terreno dos dados da cidade falhou (verifique os registros).
+aetherhaven.debug.plots.removedPlot=O terreno {plotId} foi removido da cidade e sua área foi limpa.
+aetherhaven.debug.poi.invalidTownUuid=UUID da cidade inválido: {raw}
+aetherhaven.debug.poi.noTownArg=Você não possui nenhuma cidade neste mundo (use um argumento UUID de cidade).
+aetherhaven.debug.poi.listHeader=Pontos de interesse para a cidade {town} ({count}):
+aetherhaven.debug.poi.listEmpty=Nenhum registro para esta cidade (complete um edifício ou verifique o arquivo pois.json).
+aetherhaven.debug.poi.listLine={x},{y},{z} tipo={kind} blockTypeId={block} tags={tags} cap={cap} plot={plot}
+aetherhaven.debug.poi.dumpHeader=Todos os POIs no registro mundial ({count}):
+aetherhaven.debug.poi.dumpLine=cidade={town} {x},{y},{z} tipo={kind} blockTypeId={block} tags={tags} lote={plot}
+
+aetherhaven.debug.tourist.noTown=Você não tem cidade neste mundo.
+aetherhaven.debug.tourist.targetsHeader=Metas de visitação turística para {town} (parcelas {count}):
+aetherhaven.debug.tourist.targetsEmpty=Não há lotes concluídos com o touristDestination ativado (verifique o criador do lote ou o JSON do edifício).
+aetherhaven.debug.tourist.plotLine={building} plot={plot} entry=({entryX},{entryY},{entryZ}) preferred={preferred} visitPois={poiCount}
+aetherhaven.debug.tourist.poiLine=poi {x},{y},{z} tipo={kind} tags={tags}
+
+# Wall wand placement debug (/ah walldebug)
+aetherhaven.debug.wall.on=Depuração da varinha de parede ATIVADA (bate-papo + registro do servidor).
+aetherhaven.debug.wall.off=Depuração da varinha de parede DESLIGADA.
+aetherhaven.debug.wall.noSession=Nenhuma sessão ativa com o dispositivo de estimulação vibratória de parede. Abra o dispositivo primeiro.
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.debug.inn.notLoaded = A pousada não está carregada. Fique perto da pousada e tente novamente.
+aetherhaven.debug.inn.notReady = A pousada ainda não está pronta.
+aetherhaven.debug.inn.rerollDone = Visitantes da pousada revigorados.
+aetherhaven.debug.needs.mealPerkLine = benefício de refeição {perk}: {percent}% por {seconds} mais segundos
+aetherhaven.debug.npc_stick.cooldown = O stick de depuração do NPC está em espera; espere um momento.
+aetherhaven.debug.npc_stick.noPermission = O stick de depuração NPC requer permissão do Editor Mundial.
+aetherhaven.debug.npc_stick.noTarget = Nenhum alvo NPC válido ao alcance.
+aetherhaven.debug.npc_stick.notNpc = O alvo não é um NPC.
+aetherhaven.debug.npc_stick.success = Telemetria NPC gravada em: {path}
+aetherhaven.debug.npc_stick.writeFailed = Falha ao gravar o arquivo de telemetria NPC (verifique o log do servidor).
+aetherhaven.debug.plots.reconstructAnchor = Não foi possível determinar a âncora pré-fabricada no local para esse gráfico.
+aetherhaven.debug.questboard.rerollDone = Quadro de missões atualizado.
+aetherhaven.debug.townrank.setDone = A classificação da cidade mudou de {oldRank} para {rank} ({xp} XP).
+aetherhaven.debug.townrank.unknownRank = Classificação desconhecida. Use E, D, C, B, A, S, SS ou SSS.

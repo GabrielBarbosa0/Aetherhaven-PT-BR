@@ -1,0 +1,13 @@
+items.Aetherhaven_Charter_Ring.description = Uma banda de ouro que se lembra da sua cidade. Fica quieto enquanto aquece e leva-te para casa. Descansa por cinco minutos após cada viagem.
+items.Aetherhaven_Charter_Ring.name = Anel de Carta
+msg.cancelDamaged = A batida quebra seu foco, e o anel esfria novamente.
+msg.cancelGone = O anel esfria outra vez.
+msg.cancelMoved = Mexeste-te e o anel arrefeceu outra vez.
+msg.cooldown = O anel ainda está a descansar. Tente novamente em {minutes}m {seconds}s.
+msg.damaged = Estás demasiado abalado para te concentrares. Tente novamente em {seconds}s.
+msg.dead = O anel não tem poder sobre os caídos.
+msg.noTown = O anel mantém-se frio. Ainda não pertences a uma cidade.
+msg.pageOpen = Feche a janela aberta primeiro.
+msg.windUp = O anel aquece-te no dedo. Fica quieto...
+msg.wrongWorld = O anel não pode alcançar {town} deste mundo.
+toast.arrived = Bem- vindo ao {town}

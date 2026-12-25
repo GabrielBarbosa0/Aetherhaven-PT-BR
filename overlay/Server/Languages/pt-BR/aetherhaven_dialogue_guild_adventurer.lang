@@ -1,0 +1,11 @@
+aetherhaven.dialogue.aetherhaven_guild_adventurer.main_hub.hire=Gostaria de morar em nossa cidade?
+aetherhaven.dialogue.aetherhaven_guild_adventurer.main_hub.leave=Adeus
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_confirm.body=Eu gostaria de morar aqui. Traga-me {items} e eu me juntarei à sua cidade. Depois, você poderá escolher meu trabalho no diário ou o serviço de guarda no meu perfil.
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_confirm.yes=Entregar {items} e dar as boas-vindas à cidade
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_confirm.no=Agora não
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_done.body=Eles são seus. Mantenha-os alimentados e abrigados se quiser que fiquem por muito tempo.
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_done.leave=Adeus
+
+# Chaves adicionadas da versao en-US 5.0.4
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_limitReached = Aumente a classificação da sua cidade para contratar mais.
+aetherhaven.dialogue.aetherhaven_guild_adventurer.hire_roster = Guardas contratados: {current}/{max}.
