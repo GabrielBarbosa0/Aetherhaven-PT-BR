@@ -1,31 +1,31 @@
-items.Aetherhaven_Command_Post.name=Posto de comando da guarda
+items.Aetherhaven_Command_Post.name=Posto de Comando da Guarda
 items.Aetherhaven_Command_Post.description=Sente-se neste banquinho para comandar os guardas da sua cidade de cima.
 
-items.Aetherhaven_Rts_Flag.name=Flag de comando
+items.Aetherhaven_Rts_Flag.name=Flag de Comando
 items.Aetherhaven_Rts_Flag.description=Envie guardas para um ponto específico no chão.
 
-items.Aetherhaven_Rts_Sword.name=Espada de comando
+items.Aetherhaven_Rts_Sword.name=Espada de Comando
 items.Aetherhaven_Rts_Sword.description=Concentre seus guardas em uma única criatura.
 
-items.Aetherhaven_Rts_Select_All.name=Selecione todos os guardas
+items.Aetherhaven_Rts_Select_All.name=Selecione Todos os Guardas
 items.Aetherhaven_Rts_Select_All.description=Selecione todos os guardas contratados da cidade.
 
-items.Aetherhaven_Rts_Select_Knight.name=Selecione os cavaleiros
+items.Aetherhaven_Rts_Select_Knight.name=Selecione os Cavaleiros
 items.Aetherhaven_Rts_Select_Knight.description=Selecione todos os guardas cavaleiros e ladinos.
 
-items.Aetherhaven_Rts_Select_Archer.name=Selecionar arqueiros
+items.Aetherhaven_Rts_Select_Archer.name=Selecionar Arqueiros
 items.Aetherhaven_Rts_Select_Archer.description=Selecione todos os guardas arqueiros.
 
-items.Aetherhaven_Rts_Select_Mage.name=Selecione magos
+items.Aetherhaven_Rts_Select_Mage.name=Selecione Magos
 items.Aetherhaven_Rts_Select_Mage.description=Selecione todos os guardas magos.
 
-items.Aetherhaven_Rts_Stance_Banner.name=Banner de posição
+items.Aetherhaven_Rts_Stance_Banner.name=Banner de Posição
 items.Aetherhaven_Rts_Stance_Banner.description=Defina como os guardas selecionados lutam.
 
-items.Aetherhaven_Rts_Free.name=Equipe de lançamento
+items.Aetherhaven_Rts_Free.name=Equipe de Lançamento
 items.Aetherhaven_Rts_Free.description=Retornar os guardas selecionados às suas funções normais.
 
-items.Aetherhaven_Rts_Exit.name=Comando de saída
+items.Aetherhaven_Rts_Exit.name=Comando de Saída
 items.Aetherhaven_Rts_Exit.description=Saia do modo de comando de guarda e retorne ao jogo normal.
 
 aetherhaven.rts.hudTitle=Comando da Guarda

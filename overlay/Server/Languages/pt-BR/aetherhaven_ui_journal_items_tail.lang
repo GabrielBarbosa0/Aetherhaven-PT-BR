@@ -172,7 +172,7 @@ aetherhaven.ui.questjournal.dismissShort=×
 aetherhaven.ui.questjournal.detailPlaceholder=Detalhes da missão
 aetherhaven.ui.questjournal.detailPlaceholderBody=Escolha uma missão acima.
 
-items.Aetherhaven_Management_Block.name=Prateleira de registros da cidade
+items.Aetherhaven_Management_Block.name=Prateleira de Registros da Cidade
 items.Aetherhaven_Management_Block.description=Prateleira de informações para um edifício concluído. Exibe o status da construção do respectivo lote.
 
 
@@ -199,28 +199,28 @@ npcRoles.Aetherhaven_Florist.name=Hera Bloomwell
 npcRoles.Aetherhaven_Builder.name=Rowan Ridgecraft
 npcRoles.Aetherhaven_Guard.name=Guarda da cidade
 
-items.Aetherhaven_Quest_Board.name=Quadro de missões
+items.Aetherhaven_Quest_Board.name=Quadro de Missões
 items.Aetherhaven_Quest_Board.description=Um quadro de madeira onde os moradores anunciam trabalhos e recompensas. Use-o para conseguir tarefas para sua cidade.
 
-items.Aetherhaven_Production_Storage.name=Lojas no local de trabalho
+items.Aetherhaven_Production_Storage.name=Lojas no Local de Trabalho
 items.Aetherhaven_Production_Storage.description=Armazena o que seus trabalhadores trazem. Abra para definir as saídas e pegar pilhas. Faz parte do prédio e <color is="#ffa726">não pode ser coletado</color>.
-items.Aetherhaven_Plot_Token_Miners_Hut.name=Ficha de terreno da cabana dos mineiros
+items.Aetherhaven_Plot_Token_Miners_Hut.name=Ficha de Terreno da Cabana dos Mineiros
 items.Aetherhaven_Plot_Token_Miners_Hut.description=Indica onde a cabana pré-fabricada dos mineiros pode ser construída. Fabricada na mesa de planejamento urbano.
-items.Aetherhaven_Plot_Token_Builders_Hut.name=Ficha de lote para cabana de construtor
+items.Aetherhaven_Plot_Token_Builders_Hut.name=Ficha de Lote para Cabana de Construtor
 items.Aetherhaven_Plot_Token_Builders_Hut.description=Indica onde a cabana pré-fabricada do construtor pode ser construída. Fabricada na mesa de planejamento urbano.
-items.Aetherhaven_Plot_Token_Lumbermill.name=Ficha de terreno da serraria
+items.Aetherhaven_Plot_Token_Lumbermill.name=Ficha de Terreno da Serraria
 items.Aetherhaven_Plot_Token_Lumbermill.description=Indica onde a estrutura pré-fabricada da serraria pode ser construída. Faça o pedido na secretaria de planejamento urbano.
-items.Aetherhaven_Plot_Token_Barn.name=Ficha de lote de celeiro
+items.Aetherhaven_Plot_Token_Barn.name=Ficha de Lote de Celeiro
 items.Aetherhaven_Plot_Token_Barn.description=Indica onde o celeiro pré-fabricado pode ser construído. Faça a solicitação na secretaria de planejamento urbano.
-items.Aetherhaven_Plot_Token_Barn_Hytiny.name=Ficha do terreno do celeiro de Hytiny
+items.Aetherhaven_Plot_Token_Barn_Hytiny.name=Ficha do Terreno do Celeiro de Hytiny
 items.Aetherhaven_Plot_Token_Barn_Hytiny.description=Marcas indicam onde o celeiro pré-fabricado compacto Hytiny pode ser construído. Pré-fabricado pela HytinyBuilds. Não vendido no balcão de planejamento. Reaproveite em um ferro-velho por cinco moedas de ouro.
-items.Aetherhaven_Plot_Token_House_Hytiny_Cozy_Cottage.name=Token de terreno para a aconchegante cabana de Hytiny
+items.Aetherhaven_Plot_Token_House_Hytiny_Cozy_Cottage.name=Token de Terreno para a Aconchegante Cabana de Hytiny
 items.Aetherhaven_Plot_Token_House_Hytiny_Cozy_Cottage.description=Indica onde a aconchegante cabana de Hytiny pode ser construída. Pré-fabricado por HytinyBuilds. Crie na mesa de planejamento urbano. Recupere com um catador de sucata por cinco moedas de ouro.
-items.Aetherhaven_Plot_Token_House_Hytiny_Japanese_Tea_House.name=Ficha de localização da casa de chá japonesa de Hytiny
+items.Aetherhaven_Plot_Token_House_Hytiny_Japanese_Tea_House.name=Ficha de Localização da Casa de Chá Japonesa de Hytiny
 items.Aetherhaven_Plot_Token_House_Hytiny_Japanese_Tea_House.description=Indica onde a casa de chá japonesa de Hytiny pode ser construída. Pré-fabricado por HytinyBuilds. Fabricado na mesa de planejamento urbano. Reciclado em um ferro-velho para receber cinco moedas de ouro de volta.
-items.Aetherhaven_Plot_Token_House_Hytiny_Cozy_Camper.name=Token de enredo de trailer aconchegante de Hytiny
+items.Aetherhaven_Plot_Token_House_Hytiny_Cozy_Camper.name=Token de Enredo de Trailer Aconchegante de Hytiny
 items.Aetherhaven_Plot_Token_House_Hytiny_Cozy_Camper.description=Indica onde a aconchegante caravana de Hytiny pode ser construída. Pré-fabricada por HytinyBuilds. Fabricada na mesa de planejamento urbano. Desmontada em um ferro-velho para receber cinco moedas de ouro de volta.
-items.Aetherhaven_Plot_Token_Decoration_Hytiny_Potted_Treehouse.name=Ficha de lote da casa na árvore em vaso de Hytiny
+items.Aetherhaven_Plot_Token_Decoration_Hytiny_Potted_Treehouse.name=Ficha de Lote da Casa na Árvore em Vaso de Hytiny
 items.Aetherhaven_Plot_Token_Decoration_Hytiny_Potted_Treehouse.description=<color is="#e53935">Aviso: este é um pré-fabricado muito grande e pode causar lentidão ou travamentos perceptíveis no cliente e no servidor durante a montagem. Coloque-o quando tiver tempo para aguardar a conclusão.</color> Marca o local onde a casa na árvore em vaso de Hytiny pode ser construída (apenas decorativa). Pré-fabricado por HytinyBuilds. Não é vendido na mesa de planejamento. Desmonte-o com um catador de sucata por cinco moedas de ouro.
 
 items.Aetherhaven_Plot_Token_Gaia_Altar.name=Ficha de Terreno do Altar de Gaia

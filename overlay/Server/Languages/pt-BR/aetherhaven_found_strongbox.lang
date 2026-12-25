@@ -1,7 +1,7 @@
 hint.open = Pressione [{key}] para olhar para dentro
 hint.pick = Pressione [{key}] para abrir a fechadura
 items.Aetherhaven_Found_Strongbox_Gilded.description = Uma caixa rica deixada no mundo. Abra o cadeado onde está, ou solte-o e leve-o para casa.
-items.Aetherhaven_Found_Strongbox_Gilded.name = Caixa forte dourada
+items.Aetherhaven_Found_Strongbox_Gilded.name = Caixa Forte Dourada
 items.Aetherhaven_Found_Strongbox_Iron.description = Uma caixa fechada e resistente, deixada no mundo. Abra o cadeado onde está, ou solte-o e leve-o para casa.
 items.Aetherhaven_Found_Strongbox_Iron.name = Cofre de Ferro
 items.Aetherhaven_Found_Strongbox_Wooden.description = Uma caixa trancada deixada no mundo. Abra o cadeado onde está, ou solte-o e leve-o para casa.

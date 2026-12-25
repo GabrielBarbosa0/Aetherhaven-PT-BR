@@ -1,6 +1,6 @@
 # Shop spot block, config UI, look-at HUD, and purchase messages (en-US)
 
-items.Aetherhaven_Shop_Spot.name=Loja local
+items.Aetherhaven_Shop_Spot.name=Loja Local
 items.Aetherhaven_Shop_Spot.description=Coloque em um terreno já construído para abrir uma loja, ou no modo criativo/criador de terrenos para incorporar barracas configuráveis em estruturas pré-fabricadas. As barracas ficam abertas durante o dia e fecham à noite. O estoque dos NPCs é reabastecido ao amanhecer. Os moradores da cidade podem listar itens nos espaços destinados aos jogadores.
 
 aetherhaven.shop.notInTown=Coloque isso dentro de uma cidade.
