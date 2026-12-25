@@ -1,7 +1,7 @@
 # Pop-up da missão introdutória no primeiro acesso.
 aetherhaven.introQuest.prompt.title=Bem-vindo a Aetherhaven
 aetherhaven.introQuest.prompt.body=Gostaria de iniciar uma breve missão guiada para ajudar você a fundar sua primeira cidade?
-aetherhaven.introQuest.prompt.accept=Sim, mostre-me como
+aetherhaven.introQuest.prompt.accept=Sim, vamos lá
 aetherhaven.introQuest.prompt.decline=Agora não
 aetherhaven.introQuest.birthday.heading=Quando é o seu aniversário?
 aetherhaven.introQuest.birthday.season=Estação
