@@ -2,7 +2,7 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
  $C.@DecoratedContainer { Anchor: (Width: 1210, Height: 880);
-  #Title { Label { Text: "PLANADOR DE MINESHAFT"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+  #Title { Label { Text: "PLANEJADOR DA MINA"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 22);
    Label #Name { Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, FontSize: 19, RenderBold: true, TextColor: #dec68d); }
    Label { Text: "Escolha um andar, em seguida, uma passagem ou o quadrado vazio além de seu fim. Escolha uma direção e forma, reveja e, em seguida, adicione-o. Reabrir este planejador dentro da base."; Anchor: (Height: 22, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
@@ -104,7 +104,7 @@ $C.@PageOverlay { LayoutMode: Middle;
     $C.@SmallSecondaryTextButton #MapWest { Text: "Oeste"; Anchor: (Width: 80, Right: 10); }
     $C.@SmallSecondaryTextButton #Home { Text: "Base"; Anchor: (Width: 125, Right: 12); }
     $C.@SmallSecondaryTextButton #Settings { Text: "Configuração da base"; Anchor: (Width: 135, Right: 10); }
-    $C.@SmallSecondaryTextButton #Bench { Text: "Craft neste banco"; Anchor: (Width: 180, Right: 10); Visible: false; }
+    $C.@SmallSecondaryTextButton #Bench { Text: "Produzir neste banco"; Anchor: (Width: 180, Right: 10); Visible: false; }
     $C.@SmallSecondaryTextButton #Storage { Text: "Armazenamento de saída aberto"; FlexWeight: 1; }
    }
    Label #Status { Anchor: (Height: 50); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true, TextColor: #dec68d); }

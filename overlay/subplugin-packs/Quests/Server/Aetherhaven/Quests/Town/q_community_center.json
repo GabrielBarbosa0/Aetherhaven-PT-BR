@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "q_community_center",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_civic_center",
+  "title": "O Centro Comunitário",
+  "description": "Lyren conhece um antigo salão público que vale a pena reconstruir, cômodo por cômodo, com a ajuda de todos.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_build_town_hall"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue o token de enredo do Centro Comunitário de Lyren.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_community_center.objective.token"
+    },
+    {
+      "id": "place_build",
+      "kind": "construction_built",
+      "constructionId": "plot_civic_center",
+      "text": "Estaque e construa o Centro Comunitário.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_community_center.objective.place_build"
+    },
+    {
+      "id": "tell_elder",
+      "kind": "dialogue_turn_in",
+      "text": "Diga a Lyren que o corredor está de pé.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_community_center.objective.tell_elder"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Elder_Lyren",
+      "amount": 20,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 25,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_community_center.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_community_center.description"
+}

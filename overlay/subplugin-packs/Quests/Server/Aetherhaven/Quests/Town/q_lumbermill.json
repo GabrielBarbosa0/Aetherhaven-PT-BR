@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "q_lumbermill",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_lumbermill",
+  "title": "Serraria de Seren",
+  "description": "Construa um moinho para que Seren possa transformar anéis de madeira em pilhas para a cidade, em vez de ficar andando de um lado para o outro na sala comum.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de terreno da serraria com Seren.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_lumbermill.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_lumbermill",
+      "text": "Estaqueie e construa a estrutura pré-fabricada da serraria.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_lumbermill.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Seren na mesa e finalize a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_lumbermill.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Logger",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Rootstone",
+      "count": 2,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_lumbermill.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_lumbermill.description"
+}

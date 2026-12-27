@@ -48,6 +48,6 @@ aetherhaven.ui.wallplacement.errorBlocked=Não foi possível colocar a placa aqu
 aetherhaven.ui.wallplacement.errorPickDirection=Primeiro, escolha uma direção usando as setas.
 
 # Chaves adicionadas da versao en-US 5.0.4
-aetherhaven.ui.wallplacement.styleNext = Próximo estilo de parede
-aetherhaven.ui.wallplacement.stylePrev = Estilo de parede anterior
+aetherhaven.ui.wallplacement.styleNext = Próximo estilo
+aetherhaven.ui.wallplacement.stylePrev = Estilo anterior
 aetherhaven.ui.wallplacement.styleUnknown = Sem estilo de parede

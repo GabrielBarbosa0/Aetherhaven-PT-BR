@@ -23,7 +23,7 @@ $C.@PageOverlay { LayoutMode: Middle;
      }
      Label #PlacardNext { Anchor: (Height: 18, Top: 3); Text: "Quando a baía está inteira"; Style: (...$M.@InkLabel, FontSize: 12, TextColor: #6b5444); }
     }
-    Label #PlacardRewardHead { Anchor: (Width: 64, Right: 6); Text: "REWARD"; Style: (...$M.@SmallHead, HorizontalAlignment: End, VerticalAlignment: Center); }
+    Label #PlacardRewardHead { Anchor: (Width: 64, Right: 6); Text: "RECOMPENSA"; Style: (...$M.@SmallHead, HorizontalAlignment: End, VerticalAlignment: Center); }
     Group #PlacardRewardSlot { Anchor: (Width: 56, Height: 56); Background: $M.@Slot;
      ItemIcon #PlacardRewardIcon { Anchor: (Left: 10, Top: 10, Width: 36, Height: 36); }
      Label #PlacardRewardCount { Anchor: (Right: 6, Bottom: 3, Width: 40, Height: 16); Style: (...$M.@InkLabel, FontSize: 12, RenderBold: true, HorizontalAlignment: End); }

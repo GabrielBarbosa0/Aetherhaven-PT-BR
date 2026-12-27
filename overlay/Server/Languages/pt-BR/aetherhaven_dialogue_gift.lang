@@ -1,0 +1,13 @@
+# Diálogo de presentes
+aetherhaven.dialogue.gift.disabled.daily=Presente já entregue hoje
+aetherhaven.dialogue.gift.disabled.weekly=Dois presentes entregues nesta semana
+aetherhaven.dialogue.gift.offer=Oferecer um presente
+aetherhaven.dialogue.gift.confirmBody=Dar como presente um item da sua barra de acesso rápido ativa?
+aetherhaven.dialogue.gift.confirmYes=Sim, entregar
+aetherhaven.dialogue.gift.confirmNo=Deixa para lá
+aetherhaven.dialogue.gift.back=Tudo bem
+aetherhaven.dialogue.gift.fail.visitor=Somente moradores da cidade podem receber presentes armazenados.
+aetherhaven.dialogue.gift.fail.emptyHand=Segure na barra de acesso rápido o item que deseja oferecer.
+aetherhaven.dialogue.gift.fail.dailyLimit=Você já deu um presente a esta pessoa hoje.
+aetherhaven.dialogue.gift.fail.weeklyLimit=Você já usou os presentes semanais para esta pessoa.
+aetherhaven.dialogue.gift.fail.generic=Não é possível dar esse presente agora.

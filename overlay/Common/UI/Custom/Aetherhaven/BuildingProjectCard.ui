@@ -19,5 +19,5 @@ Group { LayoutMode: Top; Background: $T.@Panel; Padding: (Full: 12); Anchor: (He
   $C.@SecondaryTextButton #Later { Text: "Mais tarde."; FlexWeight: 1; Anchor: (Right: 6); }
   $C.@SecondaryTextButton #Remove { Text: "Remover"; FlexWeight: 1; }
  }
- $C.@TextButton #Add { Text: "Adicionar ao pátio"; Anchor: (Height: 30); }
+ $C.@TextButton #Add { Text: "Adicionar"; Anchor: (Height: 30); }
 }

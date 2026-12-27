@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "q_house_innkeeper",
+  "category": "housing",
+  "grantPlotTokenConstructionId": "plot_house",
+  "title": "A casa de Corin",
+  "description": "Corin alimenta todos os outros primeiro. Ele gostaria de uma porta que se fechasse sobre a sua própria bagunça quando a noite terminasse.",
+  "assignNpcRoleId": "Aetherhaven_Innkeeper",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno da casa com Corin.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_innkeeper.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_house",
+      "text": "Estaqueie e construa a casa pré-fabricada.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_innkeeper.objective.build"
+    },
+    {
+      "id": "assign",
+      "kind": "assign_house_resident",
+      "npcRoleId": "Aetherhaven_Innkeeper",
+      "text": "Atribua Corin como residente no bloco de administração do prédio.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_innkeeper.objective.assign"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Corin e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_innkeeper.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Innkeeper",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 16,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_innkeeper.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_innkeeper.description"
+}

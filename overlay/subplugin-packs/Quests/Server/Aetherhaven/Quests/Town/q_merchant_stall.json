@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_merchant_stall",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_market_stall",
+  "title": "Barraca de Mercado da Vex",
+  "description": "Dê a Vex um balcão e um teto para que a sucata tenha um lugar confiável para pousar.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de terreno para barraca de mercado com Vex.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_merchant_stall.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_market_stall",
+      "text": "Estaqueie e monte a barraca pré-fabricada do mercado.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_merchant_stall.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Vex na barraca e finalize a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_merchant_stall.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Merchant",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_merchant_stall.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_merchant_stall.description"
+}

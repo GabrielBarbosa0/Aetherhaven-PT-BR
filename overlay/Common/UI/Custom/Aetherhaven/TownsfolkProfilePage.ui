@@ -53,7 +53,7 @@ $C.@PageOverlay { LayoutMode: Middle;
           $C.@SecondaryTextButton #GuardDuty { Text: "Serviço de guarda"; Anchor: (Height: 38, Top: 10); }
         }
         Group { LayoutMode: Top; Anchor: (Width: 234, Right: 16);
-          Label { Text: "ATTRIBUTES"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 18, TextColor: #e0c891, RenderBold: true); }
+          Label { Text: "ATRIBUTOS"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 18, TextColor: #e0c891, RenderBold: true); }
           Label { Text: "Combate e capacidade física"; Anchor: (Height: 28, Bottom: 10); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #92a5af); }
           Group #Attributes { LayoutMode: Top; }
           Group { LayoutMode: Left; Anchor: (Height: 36, Top: 8);

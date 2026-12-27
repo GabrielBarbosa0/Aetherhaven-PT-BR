@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "q_priestess_gaia_draught",
+  "category": "town",
+  "assignNpcRoleId": "Aetherhaven_Priestess",
+  "requiresSubplugin": "ReputationUnlocks",
+  "dialogueOfferEntryNodeId": "draught_quest_offer",
+  "title": "Caminhos Sob os Mortos",
+  "description": "Elimine os mortos-vivos inquietos das estradas e depois retorne a Serah para pegar a Poção de Gaia e a receita em sua mesa de planejamento.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_gaia_altar"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "journal",
+      "kind": "journal",
+      "text": "Cace doze mortos-vivos nas estradas e depois relate o ocorrido a Serah.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_priestess_gaia_draught.objective.journal"
+    },
+    {
+      "id": "purge_undead",
+      "kind": "entity_kills",
+      "text": "Derrote mortos-vivos nas estradas.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_priestess_gaia_draught.objective.purge",
+      "killCount": 12,
+      "entityTagsAny": [
+        "Undead"
+      ]
+    },
+    {
+      "id": "report",
+      "kind": "dialogue_turn_in",
+      "text": "Volte para Serah e relate sua caçada.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_priestess_gaia_draught.objective.report"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "learn_recipe",
+      "recipeItemId": "Aetherhaven_Gaias_Draught",
+      "grantTo": "town_members"
+    },
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Priestess",
+      "amount": 18,
+      "grantTo": "quest_beneficiary_npc"
+    }
+  ],
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_priestess_gaia_draught.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_priestess_gaia_draught.description"
+}

@@ -690,7 +690,7 @@ $C.@PageOverlay {
       Padding: (Horizontal: 8, Vertical: 8);
       Background: (TexturePath: "AetherWalk/ShopBtn.png", Border: 8);
 
-      TextButton #ShopStaff { Style: @WGhost; Text: "Gerenciar o pessoal da loja"; Anchor: (Height: 38, Bottom: 10); }
+      TextButton #ShopStaff { Style: @WGhost; Text: "Funcionários"; Anchor: (Height: 38, Bottom: 10); }
 
       Group #PlayerShopNpcBuyAllowRow {
         LayoutMode: Left;
@@ -1681,7 +1681,7 @@ $C.@PageOverlay {
 
     $C.@TextField #WorkplaceWorkerSearch {
       Anchor: (Height: 36, Bottom: 12);
-      PlaceholderText: "Search by name";
+      PlaceholderText: "Buscar por nome";
       Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
       PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
       Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));
@@ -1782,7 +1782,7 @@ $C.@PageOverlay {
 
     $C.@TextField #HouseResidentSearch {
       Anchor: (Height: 36, Bottom: 12);
-      PlaceholderText: "Search by name";
+      PlaceholderText: "Buscar por nome";
       Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
       PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
       Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));

@@ -2,21 +2,21 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
   $C.@DecoratedContainer { Anchor: (Width: 800, Height: 680);
-    #Title { Label { Text: "CONSTRUÇÃO DE PESSOAL"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+    #Title { Label { Text: "CAJADO DE CONSTRUÇÃO"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
     #Content { LayoutMode: Top; Padding: (Full: 24);
-      Label { Text: "Uma equipa. Molde a sua cidade."; Anchor: (Height: 34, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #acbdb7, HorizontalAlignment: Center); }
+      Label { Text: "Um cajado. Molde a sua cidade."; Anchor: (Height: 34, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #acbdb7, HorizontalAlignment: Center); }
       Group { LayoutMode: Left; Anchor: (Height: 180, Bottom: 12);
         Button #BUILD { LayoutMode: Top; FlexWeight: 1; Anchor: (Right: 10); Padding: (Full: 14);
           Style: (Default: (Background: $T.@Card), Hovered: (Background: $T.@CardHovered), Pressed: (Background: $T.@CardPressed));
           Group { LayoutMode: Left; Anchor: (Height: 86, Bottom: 8);
             Group { Anchor: (Width: 94); ItemIcon { ItemId: "Aetherhaven_Building_Staff"; Anchor: (Left: 12, Top: 2, Width: 72, Height: 72); } }
             Group { LayoutMode: Top; FlexWeight: 1;
-              Label { Text: "BUILDING"; Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 10, TextColor: #a9c7b4, RenderBold: true); }
-              Label { Text: "Estruturas de compilação"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
-              Label #Active { Text: "SELECTED"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
+              Label { Text: "CONSTRUÇÃO"; Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 10, TextColor: #a9c7b4, RenderBold: true); }
+              Label { Text: "Construir estruturas"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
+              Label #Active { Text: "SELECIONADO"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
             }
           }
-          Label { Text: "Guiar construção e montar sua cidade."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #b5c6ce, Wrap: true); }
+          Label { Text: "Oriente e acelere as construções da sua cidade."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #b5c6ce, Wrap: true); }
         }
         Button #CREATE { LayoutMode: Top; FlexWeight: 1; Anchor: (Right: 10); Padding: (Full: 14);
           Style: (Default: (Background: $T.@Card), Hovered: (Background: $T.@CardHovered), Pressed: (Background: $T.@CardPressed));
@@ -33,8 +33,8 @@ Group { Anchor: (Left: 31, Top: 32, Width: 20, Height: 4); Background: #a1d4b7; 
 Group { Anchor: (Left: 39, Top: 24, Width: 4, Height: 20); Background: #a1d4b7; } }
             Group { LayoutMode: Top; FlexWeight: 1;
               Label { Text: "LOCAIS DE TRABALHO"; Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 10, TextColor: #a9c7b4, RenderBold: true); }
-              Label { Text: "Criar local de trabalho"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
-              Label #Active { Text: "SELECTED"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
+              Label { Text: "Criar local"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
+              Label #Active { Text: "SELECIONADO"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
             }
           }
           Label { Text: "Marque dois cantos para estabelecer uma nova área de trabalho."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #b5c6ce, Wrap: true); }
@@ -55,8 +55,8 @@ Group { Anchor: (Left: 65, Top: 59, Width: 7, Height: 7); Background: #a1d4b7; }
 AssetImage { AssetPath: "UI/Custom/cog.png"; Anchor: (Left: 28, Top: 28, Width: 28, Height: 28); } }
             Group { LayoutMode: Top; FlexWeight: 1;
               Label { Text: "LOCAIS DE TRABALHO"; Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 10, TextColor: #a9c7b4, RenderBold: true); }
-              Label { Text: "Gerir o local de trabalho"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
-              Label #Active { Text: "SELECTED"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
+              Label { Text: "Gerenciar"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
+              Label #Active { Text: "SELECIONADO"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
             }
           }
           Label { Text: "Abra um local de trabalho para gerenciar seu nome, tipo e ordens."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #b5c6ce, Wrap: true); }
@@ -79,8 +79,8 @@ Group { Anchor: (Left: 82, Top: 30, Width: 2, Height: 46); Background: #d9b675; 
 AssetImage { AssetPath: "UI/Custom/arrow_forward_256.png"; Anchor: (Left: 39, Top: 35, Width: 26, Height: 26); } }
             Group { LayoutMode: Top; FlexWeight: 1;
               Label { Text: "LOCAIS DE TRABALHO"; Anchor: (Height: 20); Style: (...$C.@DefaultLabelStyle, FontSize: 10, TextColor: #a9c7b4, RenderBold: true); }
-              Label { Text: "Redimensionar o local de trabalho"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
-              Label #Active { Text: "SELECTED"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
+              Label { Text: "Redimensionar"; Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, Wrap: true, RenderBold: true); }
+              Label #Active { Text: "SELECIONADO"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
             }
           }
           Label { Text: "Selecione um local de trabalho e marque seus novos cantos."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #b5c6ce, Wrap: true); }
@@ -89,8 +89,8 @@ AssetImage { AssetPath: "UI/Custom/arrow_forward_256.png"; Anchor: (Left: 39, To
       Button #MINESHAFT { LayoutMode: Left; Anchor: (Height: 70, Bottom: 8); Padding: (Full: 14);
         Style: (Default: (Background: $T.@Card), Hovered: (Background: $T.@CardHovered), Pressed: (Background: $T.@CardPressed));
         Group { LayoutMode: Top; Anchor: (Width: 220, Right: 16);
-          Label { Text: "Gerir eixos de minas"; Anchor: (Height: 24); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, RenderBold: true); }
-          Label #Active { Text: "SELECTED"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
+          Label { Text: "Gerir minas"; Anchor: (Height: 24); Style: (...$C.@DefaultLabelStyle, FontSize: 20, TextColor: #eee0bf, RenderBold: true); }
+          Label #Active { Text: "SELECIONADO"; Anchor: (Height: 18); Style: (...$C.@DefaultLabelStyle, FontSize: 11, TextColor: #9cdeb4, RenderBold: true); }
         }
         Label { Text: "Abra o mapa de um local de trabalho de mineração existente. Use Criar local de trabalho para marcar uma nova base em torno de uma bancada de trabalho."; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #b5c6ce, Wrap: true); }
       }

@@ -1,0 +1,58 @@
+{
+  "id": "plot_wall_tower_endcap_s",
+  "displayName": "Wall tower end",
+  "description": "Uma torre que encerra a muralha de um dos lados.",
+  "prefabPath": "Wall_Tower_EndCap_S.prefab.json",
+  "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",
+  "plotAnchorOffset": [
+    0,
+    0,
+    0
+  ],
+  "rotationYaw": "None",
+  "selfBuildGameDays": 0.35,
+  "treasuryGoldCoinCost": 20,
+  "consumesPlotToken": false,
+  "excludeFromTownJournal": true,
+  "wallSegment": true,
+  "materials": [
+    {
+      "itemId": "Rock_Stone_Cobble",
+      "count": 250
+    },
+    {
+      "itemId": "Rock_Stone_Brick",
+      "count": 150
+    },
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 100
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_wall_tower_endcap_s.displayName",
+  "styleId": "core",
+  "wallPiece": {
+    "role": "tower_end",
+    "boundsLocal": {
+      "min": [
+        -4,
+        0,
+        -4
+      ],
+      "max": [
+        4,
+        16,
+        4
+      ]
+    },
+    "connections": [
+      {
+        "face": "south",
+        "local": [
+          0,
+          4
+        ]
+      }
+    ]
+  }
+}

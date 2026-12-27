@@ -20,7 +20,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    Label #Hint { Anchor: (Height: 56); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true, TextColor: #dec68d); }
    Group { LayoutMode: Left; Anchor: (Height: 40);
     $C.@SecondaryTextButton #Back { Text: "De volta ao trabalho"; Anchor: (Width: 190, Right: 12); }
-    $C.@TextButton #Upgrade { Text: "Estação de atualização"; FlexWeight: 1; }
+    $C.@TextButton #Upgrade { Text: "Melhorias"; FlexWeight: 1; }
    }
   }
  }

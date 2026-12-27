@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "q_first_workplace",
+  "category": "town",
+  "title": "Um lugar para trabalhar",
+  "description": "Lyren quer que seus habitantes façam um trabalho qualificado. Monte um local de trabalho do início ao fim: desbloqueie uma espécie de obra, marque seu terreno, escolha o que é e dê-lhe sua bancada. Qualquer tipo de trabalho serve.",
+  "autoStart": {
+    "when": "workplace_supervisor_ready",
+    "skipWhenDone": true,
+    "announceLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.started"
+  },
+  "autoPin": true,
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "unlock",
+      "kind": "workplace_type_unlocked",
+      "text": "Desbloqueie um tipo de local de trabalho nas melhorias de edifício e de locais de trabalho de um morador.",
+      "textLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.objective.unlock",
+      "hudTextLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.hud.unlock"
+    },
+    {
+      "id": "mark",
+      "kind": "workplace_marked",
+      "text": "Marque um local de trabalho com uma equipe de construção.",
+      "textLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.objective.mark",
+      "hudTextLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.hud.mark"
+    },
+    {
+      "id": "choose",
+      "kind": "workplace_type_chosen",
+      "text": "Escolha o tipo na página do local de trabalho e salve.",
+      "textLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.objective.choose",
+      "hudTextLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.hud.choose"
+    },
+    {
+      "id": "bench",
+      "kind": "workplace_bench_placed",
+      "text": "Coloque a bancada do local de trabalho dentro dela.",
+      "textLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.objective.bench",
+      "hudTextLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.hud.bench"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Diga ao Élder Lyren que seu local de trabalho está pronto. Ele dirá como colocar os habitantes da cidade para trabalhar nisso.",
+      "textLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.objective.talk",
+      "hudTextLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.hud.talk",
+      "hudText": "Diga ao Élder Lyren que seu local de trabalho está pronto."
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Elder_Lyren",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 20,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.title",
+  "descriptionLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.description"
+}

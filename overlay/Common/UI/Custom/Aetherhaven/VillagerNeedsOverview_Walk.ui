@@ -455,7 +455,7 @@ $C.@PageOverlay {
           Style: @AfSel100x24;
           Anchor: (Left: 354, Top: 157, Width: 100, Height: 24);
           Padding: (Bottom: 3);
-          Text: "Povos";
+          Text: "Moradores";
         }
         Group {
           Anchor: (Left: 50, Top: 184, Width: 380, Height: 3);

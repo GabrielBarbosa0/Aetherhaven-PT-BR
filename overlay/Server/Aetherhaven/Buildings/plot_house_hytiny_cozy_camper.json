@@ -1,0 +1,67 @@
+{
+  "id": "plot_house_hytiny_cozy_camper",
+  "displayName": "Hytiny's Cozy Camper",
+  "description": "Uma casa compacta sobre rodas. Conta como casa padrão para atribuição de moradores e missões. Construção criada por HytinyBuilds.",
+  "prefabPath": "Hytinys_Cozy_Camper.prefab.json",
+  "countsAsConstructionId": "plot_house",
+  "selfBuildGameDays": 0.5,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_House_Hytiny_Cozy_Camper",
+  "plotTokenLockedByDefault": true,
+  "plotAnchorOffset": [
+    4,
+    0,
+    4
+  ],
+  "managementBlockLocalPos": [
+    0,
+    5,
+    -4
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1,
+  "autonomyNavMaxStandYSpanAboveMinY": 2,
+  "autonomyNavRoofExclusionYBelowMaxY": 5,
+  "treasuryGoldCoinCost": 48,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 235
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 75
+    },
+    {
+      "itemId": "Bench_Cooking",
+      "count": 1
+    },
+    {
+      "itemId": "Bench_Farming",
+      "count": 1
+    },
+    {
+      "itemId": "Bench_Lumbermill",
+      "count": 1
+    },
+    {
+      "itemId": "Bench_WorkBench",
+      "count": 1
+    }
+  ],
+  "pois": [
+    {
+      "localX": 3,
+      "localY": 3,
+      "localZ": -4,
+      "blockTypeId": "Furniture_Feran_Bed",
+      "interactionKind": "SLEEP",
+      "tags": [
+        "SLEEP",
+        "ENERGY"
+      ],
+      "capacity": 1
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_house_hytiny_cozy_camper.displayName",
+  "styleId": "hytiny"
+}

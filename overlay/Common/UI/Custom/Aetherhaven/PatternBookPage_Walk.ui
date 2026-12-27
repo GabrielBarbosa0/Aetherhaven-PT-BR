@@ -239,7 +239,7 @@ $C.@PageOverlay {
           Anchor: (Left: 48, Top: 62, Width: 200, Height: 18);
           Style: @TmEyebrow;
           HitTestVisible: false;
-          Text: "PATTERNS";
+          Text: "MOLDES";
         }
         Label #SumCount {
           Anchor: (Left: 48, Top: 80, Width: 60, Height: 40);
@@ -352,7 +352,7 @@ $C.@PageOverlay {
         TextButton #Salvage {
           Style: @WLink;
           Anchor: (Left: 680, Top: 544, Width: 452, Height: 28);
-          Text: "Salvage um para materiais";
+          Text: "Reciclar";
         }
         Group {
           Anchor: (Left: 48, Top: 602, Width: 1084, Height: 3);
@@ -508,7 +508,7 @@ $C.@PageOverlay {
         TextButton #Learn {
           Style: @WPrimary;
           Anchor: (Left: 48, Top: 796, Width: 760, Height: 46);
-          Text: "Mostre-me o que está fazendo.";
+          Text: "Mostrar itens";
         }
         TextButton #Refresh {
           Style: @WLink;

@@ -27,7 +27,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    Group { LayoutMode: Left; Anchor: (Height: 40);
     $C.@SecondaryTextButton #Catalog { Text: "Catálogo de construção"; Anchor: (Width: 180, Right: 8); }
     $C.@SecondaryTextButton #Preview { Text: "Mostrar no mundo"; Anchor: (Width: 180, Right: 8); }
-    $C.@TextButton #Apply { Text: "Aplicar a disposição do nó"; FlexWeight: 1; }
+    $C.@TextButton #Apply { Text: "Aplicar"; FlexWeight: 1; }
    }
   }
  }

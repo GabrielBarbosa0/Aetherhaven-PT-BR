@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "q_monster_hunter_old_stones",
+  "category": "town",
+  "title": "Pedras Velhas",
+  "description": "Kael tem notícias de uma velha ruína perto da cidade onde os mortos ainda vigiam. Encontrem-na e ponham os guardas em repouso.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_monster_hunter"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "find",
+      "kind": "landmark_entered",
+      "landmark": {
+        "tag": "ruin",
+        "state": [
+          "WILD"
+        ],
+        "near": "town",
+        "maxDistance": 1000,
+        "bind": "ruin"
+      },
+      "text": "Encontre {landmarkName}, sobre {landmarkDistance} blocos {landmarkDirection} da cidade.",
+      "textLangKey": "aetherhaven_landmarkquests.oldStones.objective.find",
+      "hudTextLangKey": "aetherhaven_landmarkquests.oldStones.objective.findHud",
+      "hudText": "Encontrar o {landmarkName}"
+    },
+    {
+      "id": "clear",
+      "kind": "landmark_cleared",
+      "landmark": {
+        "bind": "ruin"
+      },
+      "text": "Ponha os guardas de {landmarkName} para descansar.",
+      "textLangKey": "aetherhaven_landmarkquests.oldStones.objective.clear",
+      "hudTextLangKey": "aetherhaven_landmarkquests.oldStones.objective.clearHud",
+      "hudText": "Limpar {landmarkName}"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Volte para Kael.",
+      "textLangKey": "aetherhaven_landmarkquests.oldStones.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Monster_Hunter",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 20,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_landmarkquests.oldStones.title",
+  "descriptionLangKey": "aetherhaven_landmarkquests.oldStones.description"
+}

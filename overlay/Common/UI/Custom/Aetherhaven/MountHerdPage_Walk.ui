@@ -470,7 +470,7 @@ Group #MountHerdRoot {
         Label #ChosenState { Style: (...@TmDim, Wrap: true); Anchor: (Height: 20, Bottom: 10); Text: ""; }
         TextButton #RideButton { Style: @WPrimary; Anchor: (Height: 34, Bottom: 8); Text: "Monta esta."; }
         TextButton #SellButton { Style: @WGhost; Anchor: (Height: 30, Bottom: 8); Text: "Venda"; }
-        TextButton #NewHorseButton { Style: @WGhost; Anchor: (Height: 30); Text: "Compre outro cavalo."; }
+        TextButton #NewHorseButton { Style: @WGhost; Anchor: (Height: 30); Text: "Comprar cavalo"; }
       }
     }
   }

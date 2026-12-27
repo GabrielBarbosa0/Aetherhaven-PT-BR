@@ -5,7 +5,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   Group { Anchor: (Width: 620, Height: 300); Background: $T.@Panel; Padding: (Full: 22); LayoutMode: Top;
     Label { Text: "Teste de teclas: pressione as teclas"; Anchor: (Height: 34); Style: (...$C.@TitleStyle, HorizontalAlignment: Center); }
     Label { Text: "Clique na caixa e, em seguida, pressione algumas teclas (cartas, Enter, setas). Cada KeyDown a página ouve é impressa para conversar. Pressione Escapar para fechar."; Anchor: (Height: 60, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
-    $C.@TextField #KeySpikeField { Anchor: (Height: 34, Bottom: 10); PlaceholderText: "Click here, then press keys"; MaxLength: 40; }
+    $C.@TextField #KeySpikeField { Anchor: (Height: 34, Bottom: 10); PlaceholderText: "Clique aqui e pressione as teclas"; MaxLength: 40; }
     Label #KeySpikeLast { Anchor: (Height: 60); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #e8c984, Wrap: true); Text: ""; }
   }
 }

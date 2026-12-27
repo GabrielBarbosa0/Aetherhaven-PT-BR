@@ -1,0 +1,50 @@
+{
+  "id": "plot_house_hytiny_japanese_tea_house",
+  "displayName": "Hytiny's Japanese Tea House",
+  "description": "Uma tranquila casa de chá. Conta como casa padrão para atribuição de moradores e missões. Construção criada por HytinyBuilds.",
+  "prefabPath": "Hytinys_Japanese_Tea_House.prefab.json",
+  "countsAsConstructionId": "plot_house",
+  "selfBuildGameDays": 1,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_House_Hytiny_Japanese_Tea_House",
+  "plotTokenLockedByDefault": true,
+  "plotAnchorOffset": [
+    4,
+    0,
+    4
+  ],
+  "managementBlockLocalPos": [
+    -2,
+    3,
+    5
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1,
+  "autonomyNavMaxStandYSpanAboveMinY": 2,
+  "autonomyNavRoofExclusionYBelowMaxY": 5,
+  "treasuryGoldCoinCost": 48,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 235
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 75
+    }
+  ],
+  "pois": [
+    {
+      "localX": 2,
+      "localY": 3,
+      "localZ": 3,
+      "interactionKind": "SLEEP",
+      "tags": [
+        "SLEEP",
+        "ENERGY"
+      ],
+      "capacity": 1
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_house_hytiny_japanese_tea_house.displayName",
+  "styleId": "hytiny"
+}

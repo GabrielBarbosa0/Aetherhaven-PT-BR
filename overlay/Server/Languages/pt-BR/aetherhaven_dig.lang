@@ -82,3 +82,6 @@ stroke.scratched = Arranhado! A descoberta perdeu {lost} condição. Para a pró
 tool.brush = Escova uma camada.
 tool.rod = A haste entra.
 tool.trowel = Espátulas a terra solta.
+
+# Diálogos revisados manualmente
+items.Aetherhaven_Trowel.description=Segure-a e use-a em uma coluna de escavação para remover duas camadas de uma vez. Atravessar a crosta arranha a descoberta.

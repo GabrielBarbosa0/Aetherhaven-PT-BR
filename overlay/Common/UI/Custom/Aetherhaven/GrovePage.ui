@@ -2,9 +2,9 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
  $C.@DecoratedContainer #GroveWindow { Anchor: (Width: 900, Height: 700);
-  #Title { Label { Text: "O GROVE CANTO"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+  #Title { Label { Text: "RECANTO DO BOSQUE"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 24);
-   Label #Summary { Text: "ROOTSTONES"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 16, RenderBold: true, TextColor: #dec68d); }
+   Label #Summary { Text: "PEDRAS-RAIZ"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 16, RenderBold: true, TextColor: #dec68d); }
    Group #Stones { LayoutMode: Left; Anchor: (Height: 100, Bottom: 6); }
    Group { LayoutMode: Left; Anchor: (Height: 36, Bottom: 12);
     $C.@SecondaryTextButton #Previous { Text: "Anterior"; Anchor: (Width: 130, Right: 8); }
@@ -25,15 +25,15 @@ $C.@PageOverlay { LayoutMode: Middle;
    Label #SaplingHint { Text: "ESCOLHA UM PEQUENO QUE VOCÊ TRANSPORTE"; Anchor: (Height: 22); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); Visible: false; }
    Group #Saplings { LayoutMode: Left; Anchor: (Height: 64, Bottom: 10); Visible: false; }
    Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 6);
-    $C.@TextButton #Bind { Text: "Amarre esta árvore"; FlexWeight: 1; Anchor: (Right: 10); Visible: false; }
-    $C.@TextButton #Bless { Text: "Abençoe com 5 Essência de Vida"; FlexWeight: 1; Anchor: (Right: 10); }
+    $C.@TextButton #Bind { Text: "Vincular"; FlexWeight: 1; Anchor: (Right: 10); Visible: false; }
+    $C.@TextButton #Bless { Text: "Abençoar"; FlexWeight: 1; Anchor: (Right: 10); }
     $C.@SecondaryTextButton #Uproot { Text: "Desenraiza esta árvore"; Anchor: (Width: 250); }
    }
    Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 12);
     $C.@SecondaryTextButton #Preview { Text: "Mostrar o espaço em crescimento"; Anchor: (Width: 280, Right: 12); }
     $C.@SecondaryTextButton #Refresh { Text: "Atualizar"; Anchor: (Width: 150); }
    }
-   Label { Text: "MILL STORES"; Anchor: (Height: 22); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); }
+   Label { Text: "ESTOQUE DA SERRARIA"; Anchor: (Height: 22); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); }
    Group { LayoutMode: Left; Anchor: (Height: 78, Bottom: 10); Background: $T.@Panel; Padding: (Full: 10);
     Group #Stock { FlexWeight: 1; LayoutMode: Left; }
     Label #StockEmpty { Text: "Nada guardado ainda. Madeira, mudas, seiva e paus chegam aqui quando a Seren os traz para casa."; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #b7c9bb, VerticalAlignment: Center); Visible: false; }

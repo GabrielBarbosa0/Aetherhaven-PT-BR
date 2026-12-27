@@ -1,7 +1,7 @@
 hint = Pressione [{key}] para ler o quadro de avisos
 items.Aetherhaven_Notice_Board.description = O boletim diário da cidade. Veja a data, os próximos festivais e aniversários, e as últimas notícias da cidade.
 items.Aetherhaven_Notice_Board.name = Câmara Municipal
-log.helped = {player} trouxe {villager} {count} {item} do conselho de administração.
+log.helped = {player} trouxe {count} {item} para {villager} pelo quadro de avisos.
 page.bdayInDaysLoves = Nos dias de {days}. Adora {item}
 page.bdayInDaysUnknown = Nos dias de {days}. Dar presentes para aprender o que eles amam.
 page.bdayNone = Não há aniversários esta semana.
@@ -16,7 +16,7 @@ page.festivalNone = Não há festival no calendário.
 page.festivalToday = {name} é hoje!
 page.festivalTomorrow = {name} é amanhã.
 page.food = Comida {food}, suficiente para residentes {capacity}
-page.level = Nível {level}. Próximo no {next} residentes.
+page.level = Nível {level}. Próximo nível com {next} moradores.
 page.levelTop = Nível {level}. O nível mais alto!
 page.neighbour = Um vizinho
 page.newsHead = Últimas notícias
@@ -33,3 +33,7 @@ page.weekday.sunday = Domingo
 page.weekday.thursday = Quinta-feira
 page.weekday.tuesday = Terça-feira
 page.weekday.wednesday = Quarta-feira
+
+# Chaves finais revisadas manualmente
+noTown=Este quadro de avisos ainda não está dentro de uma cidade. Primeiro, entre em uma cidade ou funde uma.
+page.title=QUADRO DE AVISOS DA CIDADE

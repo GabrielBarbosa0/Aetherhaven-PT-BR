@@ -428,7 +428,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   }
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
- Label { Visible: false; Text: "PLANADOR DE MINESHAFT"; Style: @TmTitle; } 
+ Label { Visible: false; Text: "PLANEJADOR DA MINA"; Style: @TmTitle; }
   }
   Group { Anchor: (Left: 0, Right: 0, Top: $C.@TitleHeight, Bottom: 0); Padding: (Horizontal: 36, Top: 10, Bottom: 32);
   Group { LayoutMode: Top; Padding: (Full: 22);
@@ -438,7 +438,7 @@ $C.@PageOverlay { LayoutMode: Middle;
     Group { LayoutMode: Top; Anchor: (Width: 498, Right: 18); Padding: (Full: 12); Background: PatchStyle(TexturePath: "AetherWalk/TM_Black.png", Border: 8);
      Group { LayoutMode: Left; Anchor: (Height: 32, Bottom: 8);
       TextButton #Down {
-  Style: @WGhostS2; Text: "Andar para baixo"; Anchor: (Width: 125); }
+  Style: @WGhostS2; Text: "Descer"; Anchor: (Width: 125); }
       Label #Floor { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", HorizontalAlignment: Center, VerticalAlignment: Center); }
       TextButton #Up {
   Style: @WGhostS2; Text: "Piso acima"; Anchor: (Width: 125); }
@@ -461,21 +461,21 @@ $C.@PageOverlay { LayoutMode: Middle;
      }
      Group { LayoutMode: Left; Anchor: (Height: 34, Bottom: 8);
       TextButton #Shorter {
-  Style: @WGhostS2; Text: "3 mais curto"; Anchor: (Width: 105); }
+  Style: @WGhostS2; Text: "Encurtar 3"; Anchor: (Width: 105); }
       Label #Length { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", HorizontalAlignment: Center, VerticalAlignment: Center); }
       TextButton #Longer {
   Style: @WGhostS2; Text: "3 mais"; Anchor: (Width: 105); }
      }
      Group { LayoutMode: Left; Anchor: (Height: 34, Bottom: 8);
       TextButton #Straight {
-  Style: @WGhost; Text: "Túnel de nível"; FlexWeight: 1; Anchor: (Right: 4); }
+  Style: @WGhost; Text: "Túnel reto"; FlexWeight: 1; Anchor: (Right: 4); }
       TextButton #StairsUp {
-  Style: @WGhost; Text: "Escadas para cima"; FlexWeight: 1; Anchor: (Right: 4); }
+  Style: @WGhost; Text: "Escada acima"; FlexWeight: 1; Anchor: (Right: 4); }
       TextButton #StairsDown {
-  Style: @WGhost; Text: "Escadas para baixo"; FlexWeight: 1; Anchor: (Right: 4); }
+  Style: @WGhost; Text: "Escada abaixo"; FlexWeight: 1; Anchor: (Right: 4); }
      }
      TextButton #Room {
-  Style: @WGhost; Text: "Quarto 9 x 9 x 5"; Anchor: (Height: 28, Bottom: 4); }
+  Style: @WGhost; Text: "Sala 9×9×5"; Anchor: (Height: 28, Bottom: 4); }
      Label #Shape { Anchor: (Height: 36, Bottom: 4); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
      Group { LayoutMode: Left; Anchor: (Height: 32, Bottom: 4);
       Group { LayoutMode: Left; FlexWeight: 1; Anchor: (Right: 10);
@@ -523,9 +523,9 @@ $C.@PageOverlay { LayoutMode: Middle;
       TextButton #Fix {
   Style: @WGhostS3; Text: "Mover início"; FlexWeight: 13; Anchor: (Right: 8); Visible: false; }
       TextButton #Refresh {
-  Style: @WGhostS3; Text: "Reveja o terreno"; FlexWeight: 10; Anchor: (Right: 8); }
+  Style: @WGhostS3; Text: "Revisar"; FlexWeight: 10; Anchor: (Right: 8); }
       TextButton #Add {
-  Style: @WGhostS3; Text: "Adicionar túnel revisado"; FlexWeight: 12; }
+  Style: @WGhostS3; Text: "Adicionar túnel"; FlexWeight: 12; }
      }
      Group { LayoutMode: Left; Anchor: (Height: 32, Bottom: 8);
       TextButton #Previous {
@@ -536,7 +536,7 @@ $C.@PageOverlay { LayoutMode: Middle;
      }
      Group { LayoutMode: Left; Anchor: (Height: 32, Bottom: 8);
       TextButton #Pause {
-  Style: @WGhost; Text: "Pausar o túnel"; FlexWeight: 1; Anchor: (Right: 8); }
+  Style: @WGhost; Text: "Pausar"; FlexWeight: 1; Anchor: (Right: 8); }
       TextButton #Remove {
   Style: @WGhost; Text: "Remover túnel"; FlexWeight: 1; }
      }
@@ -560,11 +560,11 @@ $C.@PageOverlay { LayoutMode: Middle;
     TextButton #Home {
   Style: @WGhostS2; Text: "Base"; Anchor: (Width: 125, Right: 12); }
     TextButton #Settings {
-  Style: @WGhostS2; Text: "Configuração da base"; Anchor: (Width: 135, Right: 10); }
+  Style: @WGhostS2; Text: "Configurar base"; Anchor: (Width: 135, Right: 10); }
     TextButton #Bench {
-  Style: @WGhostS2; Text: "Craft neste banco"; Anchor: (Width: 200, Right: 10); Visible: false; }
+  Style: @WGhostS2; Text: "Produzir"; Anchor: (Width: 200, Right: 10); Visible: false; }
     TextButton #Storage {
-  Style: @WGhostS2; Text: "Armazenamento de saída aberto"; FlexWeight: 1; }
+  Style: @WGhostS2; Text: "Abrir depósito"; FlexWeight: 1; }
    }
    Label #Status { Anchor: (Height: 50); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true, TextColor: #d6b46a); }
   

@@ -15,19 +15,19 @@ $C.@PageOverlay { LayoutMode: Middle;
      Label #Name { Anchor: (Height: 54); Style: (...$C.@DefaultLabelStyle, FontSize: 20, Wrap: true, RenderBold: true, HorizontalAlignment: Center); }
      Label #Duty { Anchor: (Height: 34); Style: (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #a7cbbb, HorizontalAlignment: Center); }
      Label #Capacity { Anchor: (Height: 36); Style: (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #d2bc85, HorizontalAlignment: Center); }
-     Label { Text: "Town Rank desbloqueia mais lugares de guarda. Os residentes mantêm sua casa e aprendem habilidades ao mudar de serviço."; Anchor: (Height: 100, Top: 10); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #acbeb4); }
+     Label { Text: "O nível da cidade desbloqueia mais postos de guarda. Os moradores mantêm sua casa e aprendem habilidades ao mudar de função."; Anchor: (Height: 100, Top: 10); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #acbeb4); }
     }
     Group { LayoutMode: Top; FlexWeight: 1;
      Label { Text: "ESCOLHA SUA CLASSE"; Anchor: (Height: 38); Style: (...$C.@DefaultLabelStyle, FontSize: 18, RenderBold: true); }
      Group { LayoutMode: Left; Anchor: (Height: 194, Bottom: 10);
       @Class #Class0 {
        ItemIcon { ItemId: "Weapon_Sword_Copper"; Anchor: (Width: 56, Height: 56); }
-       Label { Text: "KNIGHT"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #d2bc85); }
+       Label { Text: "CAVALEIRO"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #d2bc85); }
        Label { Text: "Espada e escudo. Mantém a linha da frente."; Anchor: (Height: 54); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true); }
       }
       @Class #Class1 {
        ItemIcon { ItemId: "Weapon_Shortbow_Copper"; Anchor: (Width: 56, Height: 56); }
-       Label { Text: "ARCHER"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #a7cbbb); }
+       Label { Text: "ARQUEIRO"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #a7cbbb); }
        Label { Text: "Arco e armadura leve. Suporta à distância."; Anchor: (Height: 54); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true); }
       }
      }
@@ -48,7 +48,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    }
    Label #Hint { Anchor: (Height: 52, Top: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #c0cbbb); }
    Group { LayoutMode: Left; Anchor: (Height: 40);
-    $C.@TextButton #Assign { Text: "Atribuir serviço de guarda"; Anchor: (Width: 230, Right: 12); }
+    $C.@TextButton #Assign { Text: "Designar guarda"; Anchor: (Width: 230, Right: 12); }
     $C.@SecondaryTextButton #Return { Text: "Regressar à vida civil"; Anchor: (Width: 250); }
     Group { FlexWeight: 1; }
     $C.@SecondaryTextButton #Back { Text: "Perfil"; Anchor: (Width: 120); }

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "q_house_townsfolk",
+  "category": "housing",
+  "assignByEntity": true,
+  "grantPlotTokenConstructionId": "plot_house",
+  "dialogueOfferEntryNodeId": "tourist_house_offer",
+  "title": "Um lar para um visitante",
+  "description": "Este visitante do portal quer uma casa antes de ser considerado residente permanente.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "gift",
+      "kind": "tourist_move_in_items",
+      "text": "Traga ao visitante o que ele pediu.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.objective.gift"
+    },
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Fale com o visitante e pegue uma ficha de terreno para construção de casa.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_house",
+      "text": "Estaqueie e construa a casa.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.objective.build"
+    },
+    {
+      "id": "assign",
+      "kind": "assign_house_resident",
+      "text": "Atribua o nome deste visitante à placa da casa.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.objective.assign"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Fale novamente com o visitante quando ele estiver morando lá.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_tourist_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "per_entity"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_townsfolk.description"
+}

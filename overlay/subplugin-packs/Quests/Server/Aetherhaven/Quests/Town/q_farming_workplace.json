@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "q_farming_workplace",
+  "category": "town",
+  "title": "Trigo para a cidade",
+  "description": "Irienne ensinará você a criar um local de trabalho agrícola. Os moradores plantam e cuidam do próprio trigo para sustentar mais residentes. Esse local de trabalho gera abastecimento de comida, não itens para coletar.",
+  "autoStart": {
+    "when": "farmer_ready",
+    "skipWhenDone": true
+  },
+  "autoPin": true,
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_farm_plot"
+    ]
+  },
+  "objectives": [
+    {
+      "id": "unlock",
+      "kind": "workplace_type_unlocked",
+      "text": "Desbloqueie locais de trabalho agrícolas nas melhorias de edifício e de locais de trabalho de Irienne.",
+      "workType": "farming"
+    },
+    {
+      "id": "choose",
+      "kind": "workplace_type_chosen",
+      "text": "Marque um terreno livre com o Cajado de Construção, escolha Agricultura e salve. Inclua pelo menos quatro espaços livres de terra, grama ou solo arado.",
+      "workType": "farming"
+    },
+    {
+      "id": "bench",
+      "kind": "workplace_bench_placed",
+      "text": "Coloque uma Bancada do Fazendeiro dentro da área marcada, no mesmo nível dos espaços de cultivo.",
+      "workType": "farming"
+    },
+    {
+      "id": "tend",
+      "kind": "workplace_food_tended",
+      "text": "Empregue um residente, habilite Agricultura nas prioridades de trabalho e deixe que ele plante trigo e conclua os cuidados. Não são necessárias sementes. Cada plantação comestível cuidada na área adiciona 1 ponto de alimento; 2 pontos sustentam 1 residente. Os trabalhadores continuarão plantando nos espaços de solo livres restantes. Nenhum item é produzido no inventário.",
+      "workType": "farming"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Volte até Irienne para conversar sobre o abastecimento de comida da cidade."
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Farmer",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    }
+  ],
+  "repeat": {
+    "mode": "none"
+  }
+}

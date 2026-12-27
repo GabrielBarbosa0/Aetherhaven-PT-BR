@@ -1,0 +1,63 @@
+{
+  "id": "plot_blacksmith_shop",
+  "displayName": "Blacksmith shop",
+  "description": "Uma forja e balcão para Garren trabalhar metal na cidade.",
+  "touristDestination": true,
+  "prefabPath": "Blacksmith_Shop.prefab.json",
+  "selfBuildGameDays": 1.0,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Blacksmith_Shop",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "managementBlockLocalPos": [
+    7,
+    0,
+    13
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 2.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 5.0,
+  "treasuryGoldCoinCost": 58,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 350
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 180
+    },
+    {
+      "itemId": "Bench_Armour",
+      "count": 1
+    },
+    {
+      "itemId": "Bench_Weapon",
+      "count": 1
+    }
+  ],
+  "pois": [
+    {
+      "localX": 8,
+      "localY": 0,
+      "localZ": 7,
+      "tags": [
+        "WORK",
+        "workActivity:smith"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Bench_Weapon",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "blacksmith",
+      "interactionTargetYawDegrees": -162.99109
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_blacksmith_shop.displayName",
+  "styleId": "core",
+  "tags": [
+    "work"
+  ]
+}

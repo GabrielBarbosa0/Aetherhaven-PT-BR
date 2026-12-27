@@ -1,0 +1,138 @@
+{
+  "id": "plot_crystal_keepers_shop",
+  "displayName": "Crystal Keeper's Shop",
+  "description": "Uma loja para vender pedras preciosas e cristais.",
+  "prefabPath": "plot_crystal_keepers_shop.prefab.json",
+  "plotTokenItemId": "Aetherhaven_Plot_Token",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "rotationYaw": "None",
+  "selfBuildGameDays": 1.0,
+  "treasuryGoldCoinCost": 100,
+  "materials": [
+    {
+      "itemId": "Ingredient_Crystal_Green",
+      "count": 10
+    },
+    {
+      "itemId": "Ingredient_Crystal_Red",
+      "count": 10
+    },
+    {
+      "itemId": "Ingredient_Crystal_Cyan",
+      "count": 10
+    },
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 360
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 130
+    }
+  ],
+  "pois": [
+    {
+      "localX": 5,
+      "localY": 0,
+      "localZ": -5,
+      "tags": [
+        "workActivity:craft",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Lightwood_Planks",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "crystal_keeper",
+      "interactionTargetYawDegrees": 151.09961
+    },
+    {
+      "localX": 7,
+      "localY": 0,
+      "localZ": -6,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 20.262207
+    },
+    {
+      "localX": 10,
+      "localY": 0,
+      "localZ": -7,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 7.4386077
+    },
+    {
+      "localX": 8,
+      "localY": 0,
+      "localZ": -8,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -70.87809
+    },
+    {
+      "localX": 8,
+      "localY": 0,
+      "localZ": -7,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 22.40036
+    },
+    {
+      "localX": 9,
+      "localY": 0,
+      "localZ": -6,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -92.04797
+    }
+  ],
+  "managementBlockLocalPos": [
+    5,
+    1,
+    -7
+  ],
+  "touristDestination": true,
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_crystal_keepers_shop.displayName",
+  "styleId": "core",
+  "frontFacing": "South",
+  "tags": [
+    "shop",
+    "work"
+  ],
+  "boundsLocal": {
+    "min": [
+      1,
+      0,
+      -11
+    ],
+    "max": [
+      14,
+      11,
+      -1
+    ]
+  }
+}

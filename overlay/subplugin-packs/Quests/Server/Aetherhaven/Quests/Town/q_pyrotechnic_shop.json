@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_pyrotechnic_shop",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_bomb_shop",
+  "title": "Loja de Bombas do Grubble",
+  "description": "Grubble quer uma loja decente onde possa vender seus produtos explosivos para a cidade.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue o token da trama da loja de bombas do Gribble.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_shop.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_bomb_shop",
+      "text": "Crie um marcador de terreno para loja e construa a loja pré-fabricada de bombas.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_shop.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Grubble na loja e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_shop.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Pyrotechnic",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_shop.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_shop.description"
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "q_druid",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_druid",
+  "title": "Um Jardim de Maravilhas Tranquilas",
+  "description": "Construa um conservatório para Rowan cultivar plantas para a alquimia.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue com Rowan a ficha de terreno do conservatório.",
+      "textLangKey": "aetherhaven_druid.quest.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_druid",
+      "text": "Construa o conservatório.",
+      "textLangKey": "aetherhaven_druid.quest.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Volte até Rowan.",
+      "textLangKey": "aetherhaven_druid.quest.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Druid",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Spirit_Planter",
+      "count": 2,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_druid.quest.title",
+  "descriptionLangKey": "aetherhaven_druid.quest.description"
+}

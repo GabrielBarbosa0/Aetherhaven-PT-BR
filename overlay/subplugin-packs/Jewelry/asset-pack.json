@@ -1,0 +1,9 @@
+{
+  "Group": "Hexvane",
+  "Name": "Jewelry",
+  "Version": "5.0.4",
+  "Description": "Avaliação, fabricação e equipamentos de joalheria do Aetherhaven (pacote opcional do subplugin).",
+  "ServerVersion": ">=0.8.0 <0.9.0",
+  "IncludesAssetPack": true,
+  "DisabledByDefault": false
+}

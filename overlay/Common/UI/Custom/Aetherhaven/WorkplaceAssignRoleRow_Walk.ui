@@ -203,7 +203,7 @@ Group #WorkplaceAssignRole {
     TextButton #TeleportWorker {
       Style: @WGhostS1;
       Anchor: (Top: 12, Width: 160, Height: 36);
-      Text: "Teletransporte para mim";
+      Text: "Teletransportar";
       Visible: false;
       TextTooltipStyle: $C.@DefaultTextTooltipStyle;
       TooltipText: "Traga o aldeão designado para o seu lado";

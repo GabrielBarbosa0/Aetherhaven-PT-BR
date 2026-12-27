@@ -14,7 +14,7 @@ Group { Anchor: (Width: 84, Height: 42);
     }
     Group #TileOff { Anchor: (Full: 0); Background: "LockpickCellOff.png"; Visible: false; HitTestVisible: false; }
     Group #TileSet { Anchor: (Full: 0); Background: "LockpickPinSet.png"; Visible: false; HitTestVisible: false;
-      Label { Text: "SET"; Anchor: (Top: 18, Height: 22); Style: (FontSize: 12, RenderBold: true, TextColor: #4a3414, HorizontalAlignment: Center, VerticalAlignment: Center); }
+      Label { Text: "DEFINIR"; Anchor: (Top: 18, Height: 22); Style: (FontSize: 12, RenderBold: true, TextColor: #4a3414, HorizontalAlignment: Center, VerticalAlignment: Center); }
     }
     Label #TileHeight { Anchor: (Full: 0); Style: (FontName: "Secondary", FontSize: 18, TextColor: #b8ad98, HorizontalAlignment: Center, VerticalAlignment: Center); HitTestVisible: false; }
   }

@@ -14,6 +14,7 @@ log.old_well = A cidade concluiu o Poço Antigo.
 log.town_granary = A cidade concluiu o Celeiro Municipal.
 log.waterwheel = A cidade concluiu a Roda-d'Água.
 need.gold = Moedas de ouro
+need.anyLogs = Qualquer madeira
 page.carry = Você carrega {count}
 page.covered = Coberto
 page.detailFinished = FINISHED
@@ -61,3 +62,7 @@ projects.town_granary.perk = Fornecimento de alimentos +10
 projects.waterwheel.description = Uma grande roda gira ao longo do rio e dirige as bombas, fole e pedras de moinho da mina, fazenda e celeiro.
 projects.waterwheel.name = Roda de água
 projects.waterwheel.perk = Mina, fazenda, celeiro 5% mais rápido
+
+# Chaves finais revisadas manualmente
+page.title=PROJETOS DA CIDADE
+page.summary=CONCLUÍDOS {done} / {total}

@@ -779,13 +779,13 @@ $C.@PageOverlay {
             TextButton #Back {
               Style: @WGhost;
               Anchor: (Right: 12, Width: 190, Height: 40);
-              Text: "De volta ao trabalho";
+              Text: "Voltar";
             }
             TextButton #Upgrade {
               Style: @WPrimary;
               Anchor: (Height: 42);
               FlexWeight: 1;
-              Text: "Estação de atualização";
+              Text: "Melhorias";
             }
           }
         }

@@ -28,3 +28,4 @@ hud.row.zoom.desc = Câmera mais longe ou mais perto
 hud.row.zoom.name = Ampliação
 hud.status.armed = Mover um edifício não pode ser desfeito. Confirmar novamente para mover para aqui.
 hud.status.ok = Encaixa aqui.
+hud.title = Posicionar uma construção

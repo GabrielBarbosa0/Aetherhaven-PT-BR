@@ -1,0 +1,124 @@
+{
+  "com/hexvane/aetherhaven/noticeboard/NoticeBoardOpenCommand.class": {
+    "Open the Town Notice Board page for your town, without the block": "Abre o Quadro de Avisos da sua cidade sem precisar do bloco",
+    "You are not a member of a town in this world.": "Você não faz parte de uma cidade neste mundo."
+  },
+  "com/hexvane/aetherhaven/outpost/OutpostCommand$Simple.class": {
+    "No landmark with a socket within 96 blocks.": "Nenhum marco com encaixe foi encontrado em um raio de 96 blocos.",
+    "No outpost in this world.": "Não há postos avançados neste mundo.",
+    "The socket cell is not loaded.": "A célula do encaixe não está carregada."
+  },
+  "com/hexvane/aetherhaven/outpost/OutpostRepairCommand$CrewSub.class": {
+    "No outpost in this world.": "Não há postos avançados neste mundo."
+  },
+  "com/hexvane/aetherhaven/outpost/OutpostRepairCommand$Simple.class": {
+    "No outpost in this world.": "Não há postos avançados neste mundo."
+  },
+  "com/hexvane/aetherhaven/outpost/OutpostRepairCommand$SkillSub.class": {
+    "No outpost in this world.": "Não há postos avançados neste mundo."
+  },
+  "com/hexvane/aetherhaven/outpost/OutpostResidentsCommand.class": {
+    "No outpost in this world.": "Não há postos avançados neste mundo."
+  },
+  "com/hexvane/aetherhaven/outpost/OutpostUpgradeCommand.class": {
+    "No outpost in this world.": "Não há postos avançados neste mundo."
+  },
+  "com/hexvane/aetherhaven/plotcreator/PlacedMineNodeDraft.class": {
+    "The mine changed. Start a new review.": "A mina mudou. Inicie uma nova revisão.",
+    "Choose a cell inside this mine.": "Escolha uma célula dentro desta mina.",
+    "This mining cell is already selected.": "Esta célula de mineração já está selecionada.",
+    "A mine can have at most 64 node locations.": "Uma mina pode ter no máximo 64 locais de nós."
+  },
+  "com/hexvane/aetherhaven/plotcreator/PlacedMineNodeEditing$Session.class": {
+    "Choose rock, ore or soil inside this mine. Nothing changes until you apply the reviewed layout.": "Escolha rocha, minério ou solo dentro desta mina. Nada será alterado até você aplicar a disposição revisada."
+  },
+  "com/hexvane/aetherhaven/plotcreator/PlacedMineNodeEditing.class": {
+    "Choose a loaded cell inside this mine.": "Escolha uma célula carregada dentro desta mina."
+  },
+  "com/hexvane/aetherhaven/plotcreator/PlotCreatorBarnPens.class": {
+    "Choose a clear pen floor inside the building bounds.": "Escolha um piso livre para o cercado dentro dos limites da construção.",
+    "A barn has at most five pen markers.": "Um celeiro pode ter no máximo cinco marcadores de cercado."
+  },
+  "com/hexvane/aetherhaven/plotcreator/PlotCreatorMiningNodes.class": {
+    "This mining cell is already selected.": "Esta célula de mineração já está selecionada.",
+    "A mine can have at most 64 node locations.": "Uma mina pode ter no máximo 64 locais de nós."
+  },
+  "com/hexvane/aetherhaven/plotcreator/PlotCreatorSubstepHandler.class": {
+    "Place and select \u0001 inside the building bounds.": "Coloque e selecione \u0001 dentro dos limites da construção."
+  },
+  "com/hexvane/aetherhaven/production/BuildingProductionLayout.class": {
+    "Choose between 1 and 75 mining cells.": "Escolha entre 1 e 75 células de mineração."
+  },
+  "com/hexvane/aetherhaven/production/HerdProductionState.class": {
+    "Choose an animal from the shop.": "Escolha um animal na loja.",
+    "This barn already owns 75 animals.": "Este celeiro já possui 75 animais.",
+    "You need \u0001 gold.": "Você precisa de \u0001 de ouro."
+  },
+  "com/hexvane/aetherhaven/production/MiningLayoutAdoption.class": {
+    "A mining cell has changed. Review the building's node locations.": "Uma célula de mineração mudou. Revise os locais dos nós da construção."
+  },
+  "com/hexvane/aetherhaven/production/NativeFarmCrops.class": {
+    "This farm is too large for a field review.": "Esta fazenda é grande demais para revisar o campo."
+  },
+  "com/hexvane/aetherhaven/production/NativeTimberGrowth.class": {
+    "This timber does not have a supported sapling.": "Esta madeira não possui uma muda compatível.",
+    "This sapling has unsupported growth stages.": "Esta muda possui estágios de crescimento incompatíveis.",
+    "This sapling needs a supported seed and mature tree stage.": "Esta muda precisa de estágios compatíveis de semente e árvore adulta.",
+    "This sapling does not grow through supported tree prefabs.": "Esta muda não cresce usando modelos de árvore compatíveis.",
+    "This sapling stops growing before its final tree stage.": "Esta muda para de crescer antes do estágio final da árvore.",
+    "The tree's growth assets could not be prepared.": "Não foi possível preparar os recursos de crescimento da árvore.",
+    "A tree part has no supported growing bounds.": "Uma parte da árvore não possui limites de crescimento compatíveis.",
+    "This tree needs unsupported growing space.": "Esta árvore exige um espaço de crescimento incompatível."
+  },
+  "com/hexvane/aetherhaven/production/NativeTimberHarvest.class": {
+    "No tree is planted here.": "Não há árvore plantada aqui.",
+    "The tree must be in the active area.": "A árvore precisa estar na área ativa.",
+    "This tree is still growing.": "Esta árvore ainda está crescendo.",
+    "This tree's growth assets need review.": "Os recursos de crescimento desta árvore precisam ser revistos."
+  },
+  "com/hexvane/aetherhaven/production/ProductionBootstrap.class": {
+    "Build a lumbermill first. Its Logger tends the Rootstones.": "Construa primeiro uma serraria. O Lenhador cuidará das Pedras-Raiz."
+  },
+  "com/hexvane/aetherhaven/questboard/RaidQuestSpawnService.class": {
+    "The town owner's level is not available yet. Have the owner join, wait a few seconds, then accept the rescue again.": "O nível do dono da cidade ainda não está disponível. Peça para ele entrar, aguarde alguns segundos e aceite o resgate novamente.",
+    "The town owner's level is not available yet. Have the owner join, wait a few seconds, then start the raid again.": "O nível do dono da cidade ainda não está disponível. Peça para ele entrar, aguarde alguns segundos e inicie a invasão novamente."
+  },
+  "com/hexvane/aetherhaven/stables/mount/MountAdminCommand.class": {
+    "The horse mount type is not loaded.": "O tipo de montaria cavalo não foi carregado.",
+    "No Stablemaster loaded here.": "Nenhum Mestre dos Estábulos foi carregado aqui.",
+    "You are not in a lesson.": "Você não está em uma aula.",
+    "Your horse is not loaded here, or someone is on it.": "Seu cavalo não está carregado aqui ou alguém está montado nele.",
+    "Could not start the lesson.": "Não foi possível iniciar a aula.",
+    "Your horse is not loaded here.": "Seu cavalo não está carregado aqui."
+  },
+  "com/hexvane/aetherhaven/startertown/StarterTownBuildService.class": {
+    "The world unloaded before starter-town construction completed.": "O mundo foi descarregado antes de a construção da cidade inicial terminar.",
+    "The target town no longer exists.": "A cidade selecionada não existe mais."
+  },
+  "com/hexvane/aetherhaven/startertown/StarterTownLayoutPlanner.class": {
+    "The selected preset has no available building definitions.": "A predefinição selecionada não possui construções disponíveis.",
+    "No valid line position found for \u0001.": "Nenhuma posição válida em linha foi encontrada para \u0001."
+  },
+  "com/hexvane/aetherhaven/town/CoreCitizenVillagerEligibility.class": {
+    "That entity is not registered as a villager in this town.": "Essa entidade não está registrada como aldeão desta cidade.",
+    "Inn visitors cannot be respawned with this command.": "Visitantes da pousada não podem ser recriados com este comando.",
+    "Hired guards cannot be respawned with this command.": "Guardas contratados não podem ser recriados com este comando.",
+    "Could not resolve villager role for this town citizen.": "Não foi possível determinar a função deste cidadão.",
+    "Only core story citizens can be respawned with this command.": "Apenas cidadãos da história principal podem ser recriados com este comando."
+  },
+  "com/hexvane/aetherhaven/workplace/MineshaftNetwork.class": {
+    "This room starts between stair landings. Remove this room order, select the bottom floor, and plan it beyond the stairs.": "Esta sala começa entre patamares da escada. Remova a ordem da sala, selecione o andar inferior e planeje-a depois da escada.",
+    "This route has no new rock. Choose a longer route or another direction.": "Esta rota não possui rocha nova. Escolha uma rota mais longa ou outra direção.",
+    "This tunnel would fill in the open space of ": "Este túnel preencheria o espaço aberto de ",
+    "This tunnel would dig out the floor of ": "Este túnel escavaria o piso de ",
+    "This tunnel would fill in the open space of \u0001 at \u0001. Choose another direction, or start from the other end of that passage.": "Este túnel preencheria o espaço aberto de \u0001 em \u0001. Escolha outra direção ou comece pela outra extremidade dessa passagem.",
+    "The floor of \u0001": "O piso de \u0001",
+    "Dig \u0001 from here.": "Escavar \u0001 a partir daqui.",
+    "This tunnel would dig out the floor of \u0001 at \u0001. Choose another direction, or a start further from that passage.": "Este túnel escavaria o piso de \u0001 em \u0001. Escolha outra direção ou um início mais distante dessa passagem."
+  },
+  "com/hexvane/aetherhaven/workplace/WorkplaceNativeBench.class": {
+    "Use this bench": "Usar esta bancada",
+    "A processing bench has its own window": "Uma bancada de processamento possui sua própria janela",
+    "The bench could not be opened. Stand next to it and try again.": "Não foi possível abrir a bancada. Aproxime-se e tente novamente."
+  }
+}

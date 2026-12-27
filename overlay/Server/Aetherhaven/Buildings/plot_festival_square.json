@@ -1,0 +1,162 @@
+{
+  "id": "plot_festival_square",
+  "scheduleSharedUtilityPick": true,
+  "touristDestination": true,
+  "displayName": "Festival square",
+  "description": "Uma praça pavimentada ampla com bancos e estátuas. Nos dias de festival a praça é decorada e a cidade se reúne aqui.",
+  "prefabPath": "Festivals/Festival_Square.prefab.json",
+  "selfBuildGameDays": 3.0,
+  "plotTokenItemId": "Aetherhaven_Plot_Token",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 6.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 8.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 40.0,
+  "treasuryGoldCoinCost": 140,
+  "tags": [
+    "amenity",
+    "fun"
+  ],
+  "materials": [
+    {
+      "resourceTypeId": "Rock",
+      "count": 260
+    },
+    {
+      "resourceTypeId": "Soils",
+      "count": 120
+    },
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 40
+    },
+    {
+      "itemId": "Ingredient_Life_Essence",
+      "count": 12
+    }
+  ],
+  "pois": [
+    {
+      "localX": 24,
+      "localY": 0,
+      "localZ": 16,
+      "tags": [
+        "FUN",
+        "SIT"
+      ],
+      "capacity": 2,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": 15,
+      "localY": 0,
+      "localZ": 7,
+      "tags": [
+        "FUN",
+        "SIT"
+      ],
+      "capacity": 2,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": 16,
+      "localY": 0,
+      "localZ": 24,
+      "tags": [
+        "FUN",
+        "SIT"
+      ],
+      "capacity": 2,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": 7,
+      "localY": 0,
+      "localZ": 16,
+      "tags": [
+        "workActivity:read",
+        "FUN",
+        "SIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 90.00001
+    },
+    {
+      "localX": 9,
+      "localY": 6,
+      "localZ": 0,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -90.00001
+    },
+    {
+      "localX": 1,
+      "localY": 6,
+      "localZ": 9,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 180.0
+    },
+    {
+      "localX": -8,
+      "localY": 6,
+      "localZ": 1,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 90.00001
+    },
+    {
+      "localX": 0,
+      "localY": 6,
+      "localZ": -8,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Castle_Bench",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 0.0
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_festival_square.displayName",
+  "styleId": "core",
+  "managementBlockLocalPos": [
+    -8,
+    6,
+    -1
+  ],
+  "frontFacing": "North",
+  "boundsLocal": {
+    "min": [
+      -14,
+      0,
+      -14
+    ],
+    "max": [
+      15,
+      54,
+      15
+    ]
+  }
+}

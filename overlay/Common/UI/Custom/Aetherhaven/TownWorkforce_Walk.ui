@@ -349,7 +349,7 @@ Group {
       Label {
         Anchor: (Right: 4, Width: 32, Height: 24);
         Style: @TnLegendWord;
-        Text: "OFF";
+        Text: "DESLIGADO";
       }
       Group {
         Anchor: (Right: 6, Width: 24, Height: 24);
@@ -372,7 +372,7 @@ Group {
       Label {
         Anchor: (Right: 4, Width: 48, Height: 24);
         Style: @TnLegendWord;
-        Text: "FIRST";
+        Text: "PRIMEIRO";
       }
       Group {
         Anchor: (Right: 6, Width: 24, Height: 24);
@@ -442,7 +442,7 @@ Group {
       Label {
         Anchor: (Left: 4, Width: 40, Height: 24);
         Style: @TnLegendWord;
-        Text: "LAST";
+        Text: "ÚLTIMO";
       }
     }
   }

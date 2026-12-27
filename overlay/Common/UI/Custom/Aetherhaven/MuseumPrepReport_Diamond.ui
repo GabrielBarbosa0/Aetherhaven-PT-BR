@@ -35,7 +35,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    $K.@RuleDia { Anchor: (Height: 14, Top: 4, Bottom: 10); }
    Group #PrepScroll { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle;
     Group #PrepRooms { LayoutMode: Top; }
-    Label #PrepRefusedHead { Anchor: (Height: 22, Top: 10); Text: "ESQUECEU NA SUA EMBALAGEM"; Visible: false; Style: $M.@SmallHead; }
+    Label #PrepRefusedHead { Anchor: (Height: 22, Top: 10); Text: "ESQUECIDO NA MOCHILA"; Visible: false; Style: $M.@SmallHead; }
     Group #PrepRefused { LayoutMode: Top; }
    }
    $K.@Dash { Anchor: (Height: 3, Top: 6, Bottom: 6); }

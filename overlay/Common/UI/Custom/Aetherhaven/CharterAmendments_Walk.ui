@@ -603,7 +603,7 @@ $C.@PageOverlay {
           TextButton #Purchase {
             Style: @WPrimary;
             Anchor: (Height: 44);
-            Text: "ADOPT";
+            Text: "ADOTAR";
           }
         }
         Group {

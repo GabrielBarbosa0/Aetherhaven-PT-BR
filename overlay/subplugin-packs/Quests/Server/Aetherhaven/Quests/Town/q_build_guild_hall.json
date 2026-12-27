@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "q_build_guild_hall",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_guild_hall",
+  "title": "Construa o Salão da Guilda",
+  "description": "Lyra quer uma sede de guilda adequada, onde aventureiros possam se inscrever e guardas possam ser contratados.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_build_town_hall"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de trama da guilda com Lyra.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_guild_hall.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_guild_hall",
+      "text": "Marque e construa a estrutura pré-fabricada da sede da guilda.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_guild_hall.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Lyra na sede da guilda e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_guild_hall.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Guild_Master",
+      "amount": 16,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 18,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      },
+      {
+        "effect": "activate_guild_hall_if_ready",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_guild_hall.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_guild_hall.description"
+}

@@ -2,7 +2,7 @@ $C = "../Common.ui";
 $T = "BuildingMasteryTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
   Group { Anchor: (Width: 1080, Height: 790); Background: $T.@Panel;
-    Group { Anchor: (Top: 8, Left: 50, Right: 50, Height: 32); Label { Text: "CONSTRUÇÃO DE UPGRADES"; Style: (...$C.@TitleStyle, FontName: "Secondary", FontSize: 24, LetterSpacing: 1.5, TextColor: #e8c984, HorizontalAlignment: Center); } }
+    Group { Anchor: (Top: 8, Left: 50, Right: 50, Height: 32); Label { Text: "MELHORIAS DA CONSTRUÇÃO"; Style: (...$C.@TitleStyle, FontName: "Secondary", FontSize: 24, LetterSpacing: 1.5, TextColor: #e8c984, HorizontalAlignment: Center); } }
     Group { Anchor: (Top: 40, Bottom: 0, Left: 0, Right: 0); LayoutMode: Top; Padding: (Full: 20);
       Label #Summary { Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 15, TextColor: #c5cdd5); }
       Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 12);

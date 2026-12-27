@@ -4,7 +4,7 @@ $Sounds = "../Sounds.ui";
 
 $C.@PageOverlay { LayoutMode: Middle;
   Group #MountDesignerRoot { Anchor: (Width: 1020, Height: 680); Background: $T.@Panel; Padding: (Full: 22); LayoutMode: Top;
-    Label #Title { Anchor: (Height: 36); Style: (...$C.@TitleStyle, TextColor: #e8c984, HorizontalAlignment: Center); Text: "Wren's Stable"; }
+    Label #Title { Anchor: (Height: 36); Style: (...$C.@TitleStyle, TextColor: #e8c984, HorizontalAlignment: Center); Text: "Estábulo da Wren"; }
     Group { FlexWeight: 1; LayoutMode: Left;
 
       Group #PreviewFrame { Anchor: (Width: 540, Right: 14); Background: $T.@Inset; Padding: (Full: 6); LayoutMode: Full;

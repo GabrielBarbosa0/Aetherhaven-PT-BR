@@ -445,6 +445,6 @@ Group {
   TextButton #Add {
     Style: @WGhost;
     Anchor: (Height: 30);
-    Text: "Adicionar ao pátio";
+    Text: "Adicionar";
   }
 }

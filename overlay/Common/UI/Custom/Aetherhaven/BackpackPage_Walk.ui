@@ -581,7 +581,7 @@ $C.@PageOverlay {
       TextButton #ChooseBag {
         Style: @WGhost;
         Anchor: (Left: 372, Top: 26, Width: 150, Height: 36);
-        Text: "Saco de troca";
+        Text: "Trocar saco";
       }
       Group #Contents {
         Anchor: (Left: 0, Top: 76, Width: 522, Height: 290);
@@ -590,7 +590,7 @@ $C.@PageOverlay {
       TextButton #StoreMatching {
         Style: @WGhost;
         Anchor: (Left: 0, Top: 378, Width: 522, Height: 38);
-        Text: "Armazene itens correspondentes";
+        Text: "Guardar iguais";
       }
       Group #Options {
         Anchor: (Left: 0, Top: 426, Width: 522, Height: 40);
@@ -608,7 +608,7 @@ $C.@PageOverlay {
       TextButton #PickerBack {
         Style: @WGhost;
         Anchor: (Left: 904, Top: -10, Width: 200, Height: 36);
-        Text: "De volta à mochila";
+        Text: "Voltar";
       }
       Group {
         Anchor: (Left: 0, Top: 40, Width: 1104, Height: 448);

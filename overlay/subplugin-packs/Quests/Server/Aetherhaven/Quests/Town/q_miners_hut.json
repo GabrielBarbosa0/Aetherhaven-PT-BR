@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_miners_hut",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_miners_hut",
+  "title": "Cabana do Mineiro Gorruk",
+  "description": "Dê a Gorruk um barracão e uma bancada adequados para que ele possa transportar pedra e minério sem sobrecarregar a estalagem.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de terreno da cabana dos mineiros com Gorruk.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_miners_hut.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_miners_hut",
+      "text": "Estaqueie e construa a cabana pré-fabricada dos mineiros.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_miners_hut.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Gorruk na bancada de trabalho e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_miners_hut.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Miner",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_miners_hut.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_miners_hut.description"
+}

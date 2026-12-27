@@ -1,6 +1,6 @@
 aetherhaven.warehouse.matchingNoRoom = Não há mais espaço para esses itens.
 aetherhaven.warehouse.matchingNone = Nada do que você carrega corresponde ao que está armazenado aqui. Sua hotbar foi deixada sozinha.
-aetherhaven.warehouse.stacksPerSlot = Cada slot contém pilhas {count} de um item.
+aetherhaven.warehouse.stacksPerSlot = Cada espaço contém {count} pilhas de um item.
 aetherhaven.warehouse.storeMatching = Armazene itens correspondentes
 aetherhaven.warehouse.storedMatching = Itens correspondentes {count} armazenados.
 dialogue.couriers = Vamos rever as prioridades de trabalho da cidade.

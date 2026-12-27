@@ -1,0 +1,155 @@
+{
+  "id": "plot_restaurant",
+  "displayName": "Restaurant",
+  "description": "Um lugar para as pessoas se reunirem para comer.",
+  "prefabPath": "plot_restaurant.prefab.json",
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Restaurant",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 2.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 5.0,
+  "selfBuildGameDays": 1.0,
+  "treasuryGoldCoinCost": 56,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 400
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 150
+    }
+  ],
+  "pois": [
+    {
+      "localX": 4,
+      "localY": 1,
+      "localZ": -8,
+      "tags": [
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "chef",
+      "interactionTargetYawDegrees": 180.0
+    },
+    {
+      "localX": 4,
+      "localY": 1,
+      "localZ": -8,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": 7,
+      "localY": 1,
+      "localZ": -6,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": 10,
+      "localY": 2,
+      "localZ": -8,
+      "tags": [
+        "EAT",
+        "RESTAURANT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Tavern_Chair",
+      "interactionKind": "USE_BENCH",
+      "interactionTargetYawDegrees": 90.00001
+    },
+    {
+      "localX": 9,
+      "localY": 2,
+      "localZ": -6,
+      "tags": [
+        "EAT",
+        "RESTAURANT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Tavern_Chair",
+      "interactionKind": "USE_BENCH",
+      "interactionTargetYawDegrees": 0.0
+    },
+    {
+      "localX": 8,
+      "localY": 2,
+      "localZ": -9,
+      "tags": [
+        "EAT",
+        "RESTAURANT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Tavern_Chair",
+      "interactionKind": "USE_BENCH",
+      "interactionTargetYawDegrees": 180.0
+    },
+    {
+      "localX": 13,
+      "localY": 2,
+      "localZ": -8,
+      "tags": [
+        "EAT",
+        "RESTAURANT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Tavern_Chair",
+      "interactionKind": "USE_BENCH",
+      "interactionTargetYawDegrees": 180.0
+    },
+    {
+      "localX": 12,
+      "localY": 2,
+      "localZ": -5,
+      "tags": [
+        "EAT",
+        "RESTAURANT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Tavern_Chair",
+      "interactionKind": "USE_BENCH",
+      "interactionTargetYawDegrees": 0.0
+    }
+  ],
+  "managementBlockLocalPos": [
+    13,
+    3,
+    -3
+  ],
+  "styleId": "core",
+  "tags": [
+    "shop",
+    "work"
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_restaurant.displayName",
+  "touristDestination": true,
+  "frontFacing": "North",
+  "boundsLocal": {
+    "min": [
+      1,
+      1,
+      -11
+    ],
+    "max": [
+      15,
+      9,
+      -1
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "com/hexvane/aetherhaven/production/FarmFieldWork.class": {
+    "could not reach it a moment ago": "não conseguiu chegar lá há pouco",
+    "empty, but no soil to till or something stands on it": "vazio, mas sem solo para arar ou com algo bloqueando",
+    "empty, ready to plant": "vazio, pronto para plantar",
+    "empty, crop not learnt or unlocked: \u0001": "vazio, cultivo ainda não aprendido ou liberado: \u0001",
+    "empty, no seed of \u0001 and too little Life Essence": "vazio, sem sementes de \u0001 e com pouca Essência Vital"
+  },
+  "com/hexvane/aetherhaven/museum/MuseumDonations.class": {
+    "this room belongs to no loaded town": "esta sala não pertence a nenhuma cidade carregada",
+    "the town is gone": "a cidade não existe mais",
+    "the galleries were built from another plan; they are rebuilt at the next opening of the empty interior": "as galerias foram construídas com outro plano; serão reconstruídas ao abrir novamente o interior vazio",
+    "not a member": "não é membro da cidade",
+    "the wing or exhibit is not in this game": "a ala ou peça não existe nesta versão do jogo",
+    "the donor carries it but does not hold it": "o doador carrega o item, mas não o está segurando",
+    "the donor does not hold it": "o doador não está segurando o item",
+    "nothing carried that the Museum lacks and has a display for": "nenhum item carregado está faltando no Museu ou possui expositor disponível",
+    "the item left the pack before it could be taken": "o item saiu da mochila antes de ser recolhido",
+    "the town record refused it; the item was handed back": "o registro da cidade recusou o item; ele foi devolvido",
+    "no slot at \u0001,\u0001,\u0001": "nenhum espaço em \u0001,\u0001,\u0001",
+    "\u0001 is not accepted by a reserved seat of mount \u0001": "\u0001 não é aceito no espaço reservado da montaria \u0001",
+    "the record could not be changed; nothing moved": "não foi possível alterar o registro; nada foi movido"
+  },
+  "com/hexvane/aetherhaven/museum/MuseumPatronsBox.class": {
+    "no loaded town owns these galleries": "nenhuma cidade carregada é dona destas galerias",
+    "the town's world takes no work": "o mundo da cidade não aceita esta operação",
+    "the town is gone": "a cidade não existe mais",
+    "refused at the town": "recusado pela cidade",
+    "the record could not be changed; nothing moved": "não foi possível alterar o registro; nada foi movido"
+  },
+  "com/hexvane/aetherhaven/diamondui/BubbleCommand$Flag.class": {
+    "[Aetherfolk] Bubbles are on for you.": "[Aetherfolk] Balões ativados para você.",
+    "[Aetherfolk] Bubbles are off for you: you see none, and yours show to nobody.": "[Aetherfolk] Balões desativados: você não verá nenhum e os seus não aparecerão para ninguém."
+  },
+  "com/hexvane/aetherhaven/diamondui/BubbleCommand.class": {
+    "Show bubbles for you.": "Exibe balões para você.",
+    "Say how bubbles are set.": "Mostra a configuração dos balões.",
+    "The little tick sound of bubbles: on or off.": "Ativa ou desativa o som dos balões.",
+    "[Aetherfolk] No position for you right now.": "[Aetherfolk] Não há posição disponível para você agora."
+  },
+  "com/hexvane/aetherhaven/diamondui/WhyCommand.class": {
+    "[Aetherfolk] No villager within 16 blocks.": "[Aetherfolk] Nenhum aldeão em um raio de 16 blocos."
+  }
+}

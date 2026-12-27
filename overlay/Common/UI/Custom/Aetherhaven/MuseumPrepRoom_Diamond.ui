@@ -7,7 +7,7 @@ Group { LayoutMode: Top; Padding: (Bottom: 8);
    Label #PrepRoomName { FlexWeight: 1; Style: (...$K.@TmRowName, FontSize: 17); }
    Label #PrepRoomCount { Anchor: (Width: 90, Right: 10); Style: (...$K.@TmAmount, FontSize: 14, HorizontalAlignment: End); }
    Button #PrepRoomGo { Anchor: (Width: 200, Height: 32); Style: $M.@ButtonStyle;
-    Label #PrepRoomGoText { Text: "Leva-me lá."; Anchor: (Full: 0); Style: (...$M.@ButtonLabel, FontSize: 12); HitTestVisible: false; }
+    Label #PrepRoomGoText { Text: "Ir agora"; Anchor: (Full: 0); Style: (...$M.@ButtonLabel, FontSize: 12); HitTestVisible: false; }
    }
   }
   Group #PrepRoomPieces { LayoutMode: LeftWrap; Padding: (Top: 6); }

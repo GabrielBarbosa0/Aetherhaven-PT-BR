@@ -559,18 +559,18 @@ $C.@PageOverlay {
             TextButton #Refresh {
               Style: @WGhostS2;
               Anchor: (Top: 2, Right: 12, Width: 170, Height: 36);
-              Text: "Actualizar os projectos";
+              Text: "Atualizar";
             }
             TextButton #Bench {
               Style: @WGhostS2;
               Anchor: (Top: 2, Right: 12, Width: 200, Height: 36);
               Visible: false;
-              Text: "Craft neste banco";
+              Text: "Produzir";
             }
             TextButton #Station {
               Style: @WGhostS2;
               Anchor: (Top: 2, Width: 180, Height: 36);
-              Text: "Detalhes da estação";
+              Text: "Ver estação";
             }
           }
           Label {

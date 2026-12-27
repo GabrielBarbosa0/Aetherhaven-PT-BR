@@ -32,7 +32,7 @@ $C.@PageOverlay { LayoutMode: Middle;
         Label #ChosenState { Anchor: (Height: 20, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #a8b4c0); Text: ""; }
         $C.@TextButton #RideButton { Anchor: (Height: 34, Bottom: 8); Text: "Monta esta."; }
         $C.@TextButton #SellButton { Anchor: (Height: 34, Bottom: 8); Text: "Venda"; }
-        $C.@TextButton #NewHorseButton { Anchor: (Height: 34); Text: "Compre outro cavalo."; }
+        $C.@TextButton #NewHorseButton { Anchor: (Height: 34); Text: "Comprar cavalo"; }
       }
     }
   }

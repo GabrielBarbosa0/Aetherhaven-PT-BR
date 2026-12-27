@@ -41,7 +41,7 @@ $C.@PageOverlay { LayoutMode: Middle;
      Group { FlexWeight: 1; }
      Label #DirDetailNote { Anchor: (Height: 40); Style: (...$M.@InkLabel, FontSize: 12, Wrap: true, TextColor: #7a2430); }
      Button #DirGo { Anchor: (Height: 40, Top: 6); Style: $M.@ButtonStyle;
-      Label #DirGoText { Text: "Vai para o quarto."; Style: $M.@ButtonLabel; HitTestVisible: false; }
+      Label #DirGoText { Text: "Abrir sala"; Style: $M.@ButtonLabel; HitTestVisible: false; }
      }
     }
    }

@@ -1,4 +1,11 @@
 finishBody = Um telhado só meu! Obrigado por me dares uma casa de verdade na cidade.
-offerBody = O meu trabalho tem um lugar aqui. Agora adoraria ter uma casa. Construir uma casa ou usar uma com um quarto grátis, e depois atribuir-me na sua prateleira Town Records.
+offerBody = Meu trabalho tem um lugar aqui. Agora eu adoraria ter uma casa. Construa uma casa ou use uma com um quarto livre e depois me atribua na estante de Registros Municipais.
 remind = Sobre a sua casa...
-remindBody = Use o token do enredo da casa para construir uma casa, ou escolha uma casa existente com um quarto gratuito. Atribua-me na estante da Town Records e depois volte e fale comigo.
+remindBody = Use a ficha de terreno da casa para construir uma ou escolha uma casa existente com um quarto livre. Atribua-me na estante de Registros Municipais e depois volte para falar comigo.
+
+# Chaves finais revisadas manualmente
+offer=Vamos encontrar uma casa para você.
+accept=Vou preparar uma casa para você.
+later=Outra hora.
+finish=Sua casa está pronta.
+back=Voltar.

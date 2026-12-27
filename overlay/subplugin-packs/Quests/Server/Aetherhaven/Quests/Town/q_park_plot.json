@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "q_park_plot",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_park",
+  "title": "Um lugar para respirar",
+  "description": "Corin quer um pequeno parque com bancos para que os moradores da cidade possam sentar-se ao ar livre e sentir-se um pouco mais leves entre as tarefas.",
+  "assignNpcRoleId": "Aetherhaven_Innkeeper",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_build_inn"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno do parque com Corin.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_park_plot.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_park",
+      "text": "Delimite e construa o parque.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_park_plot.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Corin na estalagem e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_park_plot.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Innkeeper",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_park_plot.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_park_plot.description"
+}

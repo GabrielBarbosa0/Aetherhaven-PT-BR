@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_barn",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_barn",
+  "title": "Celeiro de Thalen",
+  "description": "Construa um celeiro para que Thalen Meadowrun possa cuidar do gado, coletar peles e lã e manter a despensa abastecida com carne e ovos.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno do celeiro com Thalen.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_barn.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_barn",
+      "text": "Estaqueie e monte o celeiro pré-fabricado.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_barn.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Thalen na bancada de cultivo e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_barn.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Rancher",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_barn.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_barn.description"
+}

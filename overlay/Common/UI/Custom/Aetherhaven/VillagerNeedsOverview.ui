@@ -157,7 +157,7 @@ $C.@PageOverlay { LayoutMode: Middle;
             Group { Anchor: (Width: 8); }
             $C.@SecondaryTextButton #FilterCore { Text: "Aldeões"; FlexWeight: 1; Anchor: (Height: 32); Padding: (Horizontal: 6); }
             Group { Anchor: (Width: 8); }
-            $C.@SecondaryTextButton #FilterTownsfolk { Text: "Povos"; FlexWeight: 1; Anchor: (Height: 32); Padding: (Horizontal: 6); }
+            $C.@SecondaryTextButton #FilterTownsfolk { Text: "Moradores"; FlexWeight: 1; Anchor: (Height: 32); Padding: (Horizontal: 6); }
           }
           Group #VillagerListScroll { LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; FlexWeight: 1;
             Group #VillagerRows { LayoutMode: Top; }

@@ -85,8 +85,8 @@ aetherhaven.villager.respawnDone=Respawned {role} perto de você.
 aetherhaven.villager.respawnFailed=Não foi possível ressuscitar o aldeão: {reason}
 aetherhaven.villager.respawnNotCitizen=Aquele aldeão não é um cidadão de história. {reason}
 commands.aetherhaven.villager.purge.desc=Emergência: remover todos os NPCs carregados de um papel neste mundo (sem filtro de ligação)
-commands.aetherhaven.villager.purge.role.desc=NPC role id (exemplo Aetherhaven  Florist)
-aetherhaven.villager.purgeDone=Purged {count} loaded NPC(s) with role {role}. Town save data was not changed - use /ah villager respawn or reset to bring the tracked villager back. Unloaded chunks may still hold copies; run again after visiting those areas.
+commands.aetherhaven.villager.purge.role.desc=ID da função do NPC (exemplo: Aetherhaven_Florist)
+aetherhaven.villager.purgeDone={count} NPC(s) carregado(s) com a função {role} foram removidos. Os dados salvos da cidade não foram alterados. Use /ah villager respawn ou reset para restaurar o morador registrado. Regiões não carregadas ainda podem conter cópias; execute novamente após visitá-las.
 aetherhaven.villager.purgeFailed=Não foi possível limpar os aldeões: {reason}
 commands.aetherhaven.gift.desc=Depuração: auxiliares de limite de presentes e histórico
 commands.aetherhaven.gift.resetLimits.desc=Depuração: redefine os limites de presentes para todos neste mundo.
@@ -141,7 +141,7 @@ commands.aetherhaven.guild.respawn.ok=Reaparecimento da guilda: caixas obsoletas
 commands.aetherhaven.guild.clearguards.desc=Remova todos os guardas contratados da sua cidade e libere as entradas deles na piscina.
 commands.aetherhaven.guild.clearguards.ok=Removemos as entidades de segurança contratadas {count} e limpamos os registros da guarda municipal.
 commands.aetherhaven.guild.status.desc=Exibir diagnósticos do grupo de aventureiros da guilda para sua cidade.
-commands.aetherhaven.guild.status.ok=Guild hall active={active} epochDay={epochDay} lastMorning={lastMorning} oldingSlots={filledSlots} rastreadoNpcIds={tracked} contratadoGuardes={hiredGuards} pool(total={poolTotal} guard={poolGuards} aventurer={poolAdventurers} other={poolOther})
+commands.aetherhaven.guild.status.ok=Salão da Guilda ativo={active} diaDaEra={epochDay} últimaManhã={lastMorning} vagasOcupadas={filledSlots} npcRastreados={tracked} guardasContratados={hiredGuards} grupo(total={poolTotal} guardas={poolGuards} aventureiros={poolAdventurers} outros={poolOther})
 
 commands.aetherhaven.tourist.desc=Depuração: alvos de visita ao portal turístico
 commands.aetherhaven.tourist.targets.desc=Depuração: lista os pontos turísticos e os pontos de interesse opcionais em sua cidade.
@@ -253,7 +253,7 @@ commands.aetherhaven.argtype.townMemberRole.usage = Retorna CONSTRUÍDO, PERGUNT
 commands.aetherhaven.argtype.townName.name = nome da cidade
 commands.aetherhaven.argtype.townName.usage = Retorna um nome de exibição da cidade ou UUID neste mundo
 commands.aetherhaven.argtype.townsfolkAssignmentKind.name = tipo de atribuição
-commands.aetherhaven.argtype.townsfolkAssignmentKind.usage = Retorna ocioso, turista, guarda ou guild adventurer
+commands.aetherhaven.argtype.townsfolkAssignmentKind.usage = Retorna ocioso, turista, guarda ou aventureiro da guilda
 commands.aetherhaven.argtype.townsfolkCharacterId.name = ID do caractere
 commands.aetherhaven.argtype.townsfolkCharacterId.usage = Devolve um ID de caracteres do catálogo
 commands.aetherhaven.argtype.villagerNpcRole.name = ID da função NPC
@@ -341,7 +341,7 @@ commands.aetherhaven.prop.give.player.desc = Jogador a dar
 commands.aetherhaven.prop.give.propId.desc = Id Prop
 commands.aetherhaven.prop.wand.desc = Dê uma varinha de embalagem
 commands.aetherhaven.prop.wand.player.desc = Jogador a dar
-commands.aetherhaven.questboard.desc = Depuração: guild hall quest board helpers
+commands.aetherhaven.questboard.desc = Depuração: auxiliares do quadro de missões do Salão da Guilda
 commands.aetherhaven.questboard.reroll.desc = Depurar: atualizar as ofertas do quadro de busca para sua cidade
 commands.aetherhaven.startertown.badLayout = O layout deve ser linha ou gerado
 commands.aetherhaven.startertown.badPreset = Predefinição deve ser mínima ou completa

@@ -2,7 +2,7 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
  $C.@DecoratedContainer { Anchor: (Width: 1050, Height: 750);
-  #Title { Label { Text: "LODGE DO HUNTER"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+  #Title { Label { Text: "CABANA DO CAÇADOR"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 22);
    Group { LayoutMode: Left; FlexWeight: 1;
     Group { LayoutMode: Top; Anchor: (Width: 270, Right: 20); Padding: (Full: 18); Background: $T.@Panel;
@@ -46,7 +46,7 @@ $C.@PageOverlay { LayoutMode: Middle;
       Group #TrainingCards { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle; }
      }
      Group #SpoilsPanel { LayoutMode: Top; FlexWeight: 1;
-      Label { Text: "ESPOLAS DE LODGE"; Anchor: (Height: 38); Style: (...$C.@DefaultLabelStyle, FontSize: 20, RenderBold: true); }
+      Label { Text: "ESPÓLIOS DA CABANA"; Anchor: (Height: 38); Style: (...$C.@DefaultLabelStyle, FontSize: 20, RenderBold: true); }
       Label { Text: "As gotas recolhidas são mantidas quando termina uma corrida. O armazenamento completo pausa a próxima onda."; Anchor: (Height: 54); Style: (...$C.@DefaultLabelStyle, FontSize: 15, Wrap: true); }
       Group #SpoilsCards { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle; }
       Label #SpoilsEmpty { Text: "Nenhum espólio recolhido ainda."; Anchor: (Height: 40); Style: (...$C.@DefaultLabelStyle, FontSize: 15); }

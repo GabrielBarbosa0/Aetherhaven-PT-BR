@@ -1,0 +1,176 @@
+{
+  "id": "plot_inn",
+  "scheduleSharedUtilityPick": true,
+  "touristDestination": true,
+  "displayName": "Inn",
+  "description": "Uma estalagem completa para a cidade, com quartos de hóspedes, lareira para refeições e uma mesa para registros e recepção de viajantes.",
+  "prefabPath": "Inn.prefab.json",
+  "selfBuildGameDays": 0.5,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Inn",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "managementBlockLocalPos": [
+    15,
+    1,
+    10
+  ],
+  "innkeeperSpawnLocal": [
+    13,
+    0,
+    9
+  ],
+  "guildMasterSpawnLocal": [
+    16,
+    0,
+    8
+  ],
+  "visitorSpawnLocals": [
+    [
+      14,
+      0,
+      6
+    ],
+    [
+      11,
+      0,
+      6
+    ]
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 6.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 5.0,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 580
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 200
+    }
+  ],
+  "pois": [
+    {
+      "localX": 3,
+      "localY": 0,
+      "localZ": 10,
+      "tags": [
+        "SLEEP",
+        "ENERGY"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Village_Bed",
+      "interactionKind": "SLEEP"
+    },
+    {
+      "localX": 7,
+      "localY": 0,
+      "localZ": 10,
+      "tags": [
+        "SLEEP",
+        "ENERGY"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Village_Bed",
+      "interactionKind": "SLEEP"
+    },
+    {
+      "localX": 13,
+      "localY": 0,
+      "localZ": 10,
+      "tags": [
+        "workActivity:read",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Editor_Empty",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "innkeeper",
+      "interactionTargetYawDegrees": 0
+    },
+    {
+      "localX": 13,
+      "localY": 0,
+      "localZ": 5,
+      "tags": [
+        "EAT"
+      ],
+      "capacity": 4,
+      "blockTypeId": "Editor_Empty",
+      "interactionKind": "NONE"
+    },
+    {
+      "localX": 12,
+      "localY": 0,
+      "localZ": 5,
+      "tags": [
+        "EAT"
+      ],
+      "capacity": 2,
+      "blockTypeId": "Editor_Empty",
+      "interactionKind": "NONE"
+    },
+    {
+      "localX": 11,
+      "localY": 0,
+      "localZ": 5,
+      "tags": [
+        "EAT"
+      ],
+      "capacity": 2,
+      "blockTypeId": "Editor_Empty",
+      "interactionKind": "NONE"
+    },
+    {
+      "localX": 14,
+      "localY": 0,
+      "localZ": 5,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Roof_Leather_Flat",
+      "interactionKind": "NONE",
+      "interactionTargetYawDegrees": 146.4642
+    },
+    {
+      "localX": 10,
+      "localY": -1,
+      "localZ": 6,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Drywood_Planks",
+      "interactionKind": "NONE",
+      "interactionTargetYawDegrees": -147.97057
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_inn.displayName",
+  "styleId": "core",
+  "innBellLocalPos": [
+    12,
+    1,
+    8
+  ],
+  "frontFacing": "North",
+  "tags": [
+    "civic"
+  ],
+  "boundsLocal": {
+    "min": [
+      1,
+      -1,
+      1
+    ],
+    "max": [
+      17,
+      8,
+      12
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "q_bard",
+  "category": "town",
+  "assignNpcRoleId": "Aetherhaven_Bard",
+  "dialogueOfferEntryNodeId": "move_in_offer",
+  "title": "Uma canção para nossa cidade",
+  "description": "Convide Elias para fazer do salão da guilda seu palco habitual.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_build_guild_hall"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "stage",
+      "kind": "construction_built",
+      "constructionId": "plot_guild_hall",
+      "text": "Disponibilize um salão da guilda concluído para Elias se apresentar."
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Dê as boas-vindas a Elias na cidade."
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Bard",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  }
+}

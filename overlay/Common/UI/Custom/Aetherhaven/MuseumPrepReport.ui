@@ -12,7 +12,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    $M.@Rule {}
    Group #PrepScroll { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle;
     Group #PrepRooms { LayoutMode: Top; }
-    Label #PrepRefusedHead { Anchor: (Height: 22, Top: 6); Text: "ESQUECEU NA SUA EMBALAGEM"; Visible: false; Style: $M.@SmallHead; }
+    Label #PrepRefusedHead { Anchor: (Height: 22, Top: 6); Text: "ESQUECIDO NA MOCHILA"; Visible: false; Style: $M.@SmallHead; }
     Group #PrepRefused { LayoutMode: Top; }
    }
    $M.@Rule {}

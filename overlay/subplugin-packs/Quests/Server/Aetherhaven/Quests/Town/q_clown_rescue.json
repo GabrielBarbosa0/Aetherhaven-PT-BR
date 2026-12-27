@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "q_clown_rescue",
+  "category": "town",
+  "title": "Palhaço Premiado",
+  "description": "Você ganhou um palhaço na roda do carnaval. Ele disse que mora aqui agora.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [],
+  "rewards": [],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_rescue.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_rescue.description"
+}

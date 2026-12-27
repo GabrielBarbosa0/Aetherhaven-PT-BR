@@ -1,0 +1,22 @@
+{
+  "Group": "Hexvane",
+  "Name": "Aetherhaven",
+  "Version": "5.0.4",
+  "Description": "Um mod de construção da aldeia para Hytale",
+  "Authors": [
+    {
+      "Name": "Hexvane"
+    }
+  ],
+  "Website": "https://www.curseforge.com/hytale/mods/aetherhaven",
+  "ServerVersion": ">=0.8.0 <0.9.0",
+  "OptionalDependencies": {
+    "Hytale:NPC": "*",
+    "Hytale:WorldEvents": "*",
+    "Airijko:EndlessLevelingCore": "*",
+    "Zuxaw:RPGLeveling": "*"
+  },
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Main": "com.hexvane.aetherhaven.AetherhavenPlugin"
+}

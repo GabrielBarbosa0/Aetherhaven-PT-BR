@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "q_build_inn",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_inn",
+  "title": "Construa a Estalagem",
+  "description": "Lyren quer uma hospedaria de verdade para que os viajantes tenham um teto que não pareça caridade.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "place_plot",
+      "kind": "construction_placed",
+      "constructionId": "plot_inn",
+      "text": "Marque o terreno da estalagem com sua equipe de posicionamento.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_inn.objective.place_plot"
+    },
+    {
+      "id": "build_prefab",
+      "kind": "construction_built",
+      "constructionId": "plot_inn",
+      "text": "Reúna os materiais e termine a construção junto à placa de demarcação do terreno.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_inn.objective.build_prefab"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Avise o estalajadeiro que a estalagem está concluída."
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Elder_Lyren",
+      "amount": 18,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 16,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [
+      {
+        "effect": "spawn_innkeeper_if_inn_ready",
+        "params": {}
+      }
+    ],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_inn.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_inn.description"
+}

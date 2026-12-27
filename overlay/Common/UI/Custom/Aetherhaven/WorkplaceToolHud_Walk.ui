@@ -413,12 +413,12 @@ Group #BuildingStaffStatusRoot {
         Label #ToolEyebrow {
           Anchor: (Top: 3, Height: 14);
           Style: @TpEye;
-          Text: "Ferramenta do local de trabalho";
+          Text: "Cajado de construção";
         }
         Label #Mode {
           Anchor: (Height: 24);
           Style: @TpTitle;
-          Text: "Estruturas de compilação";
+          Text: "Construir estruturas";
         }
       }
     }
@@ -444,7 +444,7 @@ Group #BuildingStaffStatusRoot {
           Anchor: (Left: -8, Top: 36, Right: -8, Height: 12);
           Style: @TpMode;
           HitTestVisible: false;
-          Text: "Compilar";
+          Text: "Construir";
         }
         Group #ModeOnBUILD {
           Anchor: (Full: 0);
@@ -470,7 +470,7 @@ Group #BuildingStaffStatusRoot {
             Anchor: (Left: -8, Top: 36, Right: -8, Height: 12);
             Style: @TpModeOn;
             HitTestVisible: false;
-            Text: "Compilar";
+            Text: "Construir";
           }
         }
       }
@@ -714,7 +714,7 @@ Group #BuildingStaffStatusRoot {
       SelectedTab: "BUILD";
       TabButton {
         Icon: "../hammer.png";
-        TooltipText: "Estruturas de compilação";
+        TooltipText: "Construir estruturas";
         Id: "BUILD";
       }
       TabButton {
@@ -724,7 +724,7 @@ Group #BuildingStaffStatusRoot {
       }
       TabButton {
         Icon: "../cog.png";
-        TooltipText: "Gerir o local de trabalho";
+        TooltipText: "Gerenciar local de trabalho";
         Id: "SELECT";
       }
       TabButton {
@@ -734,8 +734,8 @@ Group #BuildingStaffStatusRoot {
       }
       TabButton {
         Icon: "../location.png";
-        TooltipText: "Planeje o eixo da mina";
-        Id: "MINESHAFT";
+        TooltipText: "Gerenciar galerias de mina";
+        Id: "MINA";
       }
     }
   }

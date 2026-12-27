@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "q_house_guard",
+  "category": "housing",
+  "assignByEntity": true,
+  "grantPlotTokenConstructionId": "plot_house",
+  "dialogueOfferEntryNodeId": "guard_house_offer",
+  "title": "Um lar para um guarda",
+  "description": "Esse guarda quer uma casa na cidade antes de ser considerado um residente efetivo.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_build_guild_hall"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Fale com o guarda e pegue uma ficha de terreno para construção de casa.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_guard.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_house",
+      "text": "Estaqueie e construa a casa.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_guard.objective.build"
+    },
+    {
+      "id": "assign",
+      "kind": "assign_house_resident",
+      "text": "Designe este guarda para a placa da casa.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_guard.objective.assign"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Fale com o guarda novamente quando eles estiverem morando lá.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_guard.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "per_entity"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_guard.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_guard.description"
+}

@@ -2,7 +2,7 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
   $C.@DecoratedContainer #MasteryWindow { Anchor: (Width: 1080, Height: 840);
-    #Title { Label { Text: "PERFIL DE VILAGER"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+    #Title { Label { Text: "PERFIL DO MORADOR"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
     #Content { LayoutMode: Top; Padding: (Full: 24);
       Group { LayoutMode: Left; FlexWeight: 1;
         Group { LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; Anchor: (Width: 282, Right: 18); Background: $T.@Panel; Padding: (Full: 14);
@@ -32,7 +32,7 @@ $C.@PageOverlay { LayoutMode: Middle;
           Label #MasteryXp { Anchor: (Height: 22); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Ganhe XP quando a produção atinge o armazenamento, uma poção é engarrafada ou o Construtor coloca um bloco. Catalisadores conceder um nível e manter o seu merecido XP."; Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #99c7b5); }
           $C.@ProgressBar #MasteryXpBar { Anchor: (Height: 12, Bottom: 12); Value: 0.0; }
           Label #MasteryPerk { Visible: false; Anchor: (Bottom: 4); Style: (...$C.@DefaultLabelStyle, FontSize: 12, RenderBold: true, TextColor: #e0c891, Wrap: true); }
-          $C.@TextButton #Train { Text: "Comboio +1 Mastery"; Anchor: (Height: 38, Bottom: 6); }
+          $C.@TextButton #Train { Text: "Treinar +1 Maestria"; Anchor: (Height: 38, Bottom: 6); }
           Group { LayoutMode: Left; Anchor: (Height: 38);
             ItemIcon { ItemId: "Aetherhaven_Verdant_Catalyst"; Anchor: (Width: 28, Height: 28, Right: 6); }
             Label { Text: "Um Catalisador Verdant por nível"; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #99c7b5, Wrap: true); }
@@ -48,11 +48,11 @@ $C.@PageOverlay { LayoutMode: Middle;
             $C.@SecondaryTextButton #Refresh { Text: "Atualizar"; Anchor: (Width: 114); }
           }
           Group #FriendshipPanel { LayoutMode: Top; FlexWeight: 1;
-            Label { Text: "RECOMENDAÇÕES DE REPUTAÇÃO"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #e0c891); }
-            Label { Text: "Continua a aumentar a tua amizade. Reivindicar recompensas desbloqueadas através do diálogo."; Anchor: (Height: 32, Bottom: 6); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #92a5af, Wrap: true); }
+            Label { Text: "RECOMPENSAS DE REPUTAÇÃO"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #e0c891); }
+            Label { Text: "Continue aumentando a amizade. Resgate pelo diálogo as recompensas desbloqueadas."; Anchor: (Height: 32, Bottom: 6); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #92a5af, Wrap: true); }
             Group #Rewards { LayoutMode: Top; }
             Label #NoRewards { Text: "Nenhum marco de reputação está disponível."; Anchor: (Height: 48); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #92a5af); }
-            Label { Text: "PREFERÊNCIAS DO DOM DESCOBERTAS"; Anchor: (Height: 28, Top: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #99c7b5); }
+            Label { Text: "PREFERÊNCIAS DE PRESENTES"; Anchor: (Height: 28, Top: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 17, RenderBold: true, TextColor: #99c7b5); }
             Label { Text: "Só os presentes que você deu pessoalmente aparecem aqui."; Anchor: (Height: 24, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #92a5af); }
             Label #NoGifts { Text: "Dê um presente para descobrir o que este aldeão gosta."; Anchor: (Height: 72); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #92a5af, Wrap: true, VerticalAlignment: Center); }
             Group #Gifts { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle; }

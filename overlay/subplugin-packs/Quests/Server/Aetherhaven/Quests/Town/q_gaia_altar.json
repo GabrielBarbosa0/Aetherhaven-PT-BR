@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_gaia_altar",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_gaia_altar",
+  "title": "Altar de Serah",
+  "description": "Dê a Serah um espaço para Gaia: caminhos, bancos e uma estátua onde ela possa trabalhar sem fumaça de cozinha nos cabelos.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do altar de Gaia com Serah.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_gaia_altar.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_gaia_altar",
+      "text": "Estaqueie e monte o altar pré-fabricado de Gaia.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_gaia_altar.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Serah junto à estátua e conclua a missão através do diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_gaia_altar.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Priestess",
+      "amount": 13,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 12,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_gaia_altar.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_gaia_altar.description"
+}

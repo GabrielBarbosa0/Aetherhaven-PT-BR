@@ -282,7 +282,7 @@ aetherhaven.patrolWand.toastCleared=Guarda removida
 aetherhaven.patrolWand.toastNewRoute=Nova rota
 
 items.Aetherhaven_Plot_Token_Inn.name=Ficha de Terreno da Estalagem
-items.Aetherhaven_Plot_Token_Inn.description=Necessário no inventário para usar a equipe de posicionamento de terrenos na área da pousada.
+items.Aetherhaven_Plot_Token_Inn.description=Necessário no inventário para usar a equipe de posicionamento de terrenos na área da estalagem.
 
 items.Aetherhaven_Plot_Token_Market_Stall.name=Ficha de Terreno da Barraca de Mercado
 items.Aetherhaven_Plot_Token_Market_Stall.description=É necessário posicionar o desenho da barraca de mercado conforme indicado pela equipe de localização dos terrenos.

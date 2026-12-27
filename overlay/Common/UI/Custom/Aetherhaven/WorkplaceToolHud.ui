@@ -25,19 +25,19 @@ Group #BuildingStaffStatusRoot {
     Anchor: (Height: 48, Left: 4, Right: 0);
     Style: @BuildingStaffTabsStyle;
     SelectedTab: "BUILD";
-    TabButton { Icon: "../hammer.png"; TooltipText: "Estruturas de compilação"; Id: "BUILD"; }
+    TabButton { Icon: "../hammer.png"; TooltipText: "Construir estruturas"; Id: "BUILD"; }
     TabButton { Icon: "../location.png"; TooltipText: "Criar local de trabalho"; Id: "CREATE"; }
-    TabButton { Icon: "../cog.png"; TooltipText: "Gerir o local de trabalho"; Id: "SELECT"; }
+    TabButton { Icon: "../cog.png"; TooltipText: "Gerenciar local de trabalho"; Id: "SELECT"; }
     TabButton { Icon: "../move_icon_256.png"; TooltipText: "Redimensionar o local de trabalho"; Id: "RESIZE"; }
-    TabButton { Icon: "../location.png"; TooltipText: "Planeje o eixo da mina"; Id: "MINESHAFT"; }
+    TabButton { Icon: "../location.png"; TooltipText: "Gerenciar galerias de mina"; Id: "MINA"; }
   }
   $C.@DecoratedContainer {
     Anchor: (Width: 520, Top: 4);
-    #Title { Label { Text: "CONSTRUÇÃO DE PESSOAL"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); Padding: (Horizontal: 12); } }
+    #Title { Label { Text: "CAJADO DE CONSTRUÇÃO"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); Padding: (Horizontal: 12); } }
     #Content {
       LayoutMode: Top;
       Padding: (Left: 14, Right: 14, Top: 10, Bottom: 14);
-      Label #Mode { Text: "Estruturas de compilação"; Anchor: (Bottom: 6); Style: (...$C.@DefaultLabelStyle, TextColor: #b8d8ff, FontSize: 17, RenderBold: true); }
+      Label #Mode { Text: "Construir estruturas"; Anchor: (Bottom: 6); Style: (...$C.@DefaultLabelStyle, TextColor: #b8d8ff, FontSize: 17, RenderBold: true); }
       Label #Hint { Text: " "; Anchor: (Bottom: 10); Style: (...$C.@DefaultLabelStyle, TextColor: #dce4ec, FontSize: 14, Wrap: true); }
       Group #Controls { LayoutMode: Top; }
     }

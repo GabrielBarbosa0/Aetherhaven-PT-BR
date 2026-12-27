@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "q_house_logger",
+  "category": "housing",
+  "grantPlotTokenConstructionId": "plot_house",
+  "title": "Casa de Seren",
+  "description": "Seren quer um telhado que não seja emprestado do pátio da fábrica, com uma cama que seja realmente dela.",
+  "assignNpcRoleId": "Aetherhaven_Logger",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno da casa com Seren.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_logger.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_house",
+      "text": "Estaqueie e construa a casa pré-fabricada.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_logger.objective.build"
+    },
+    {
+      "id": "assign",
+      "kind": "assign_house_resident",
+      "npcRoleId": "Aetherhaven_Logger",
+      "text": "Atribua Seren como residente no bloco de administração do prédio.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_logger.objective.assign"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Seren e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_logger.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Logger",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 16,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_logger.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_logger.description"
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "q_farm_plot",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_farm",
+  "title": "Terreno da Fazenda de Irienne",
+  "description": "Dê a Irienne um terreno cercado e um banco para que ela pare de sonhar com fileiras no chão de uma estalagem.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno agrícola com Irienne.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_farm_plot.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_farm",
+      "text": "Marque e construa a área pré-fabricada para o terreno agrícola.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_farm_plot.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Irienne na bancada de cultivo e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_farm_plot.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Farmer",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Scarecrow",
+      "count": 1,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_farm_plot.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_farm_plot.description"
+}

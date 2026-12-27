@@ -1,0 +1,96 @@
+{
+  "id": "plot_park_koi_pond",
+  "scheduleSharedUtilityPick": true,
+  "touristDestination": true,
+  "displayName": "Koi Pond",
+  "description": "Um lago de lírios com juncos, uma pequena ponte de prancha e lanternas de pedra.",
+  "prefabPath": "Park_Koi_Pond.prefab.json",
+  "selfBuildGameDays": 1,
+  "plotTokenItemId": "Aetherhaven_Plot_Token",
+  "plotAnchorOffset": [
+    10,
+    0,
+    10
+  ],
+  "managementBlockLocalPos": [
+    -2,
+    1,
+    -7
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 3,
+  "autonomyNavMaxStandYSpanAboveMinY": 5,
+  "autonomyNavRoofExclusionYBelowMaxY": 5,
+  "treasuryGoldCoinCost": 45,
+  "materials": [
+    {
+      "resourceTypeId": "Soils",
+      "count": 80
+    },
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 70
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 40
+    }
+  ],
+  "pois": [
+    {
+      "localX": 7,
+      "localY": 1,
+      "localZ": 0,
+      "blockTypeId": "Furniture_Village_Bench",
+      "interactionKind": "SIT",
+      "tags": [
+        "FUN",
+        "SIT",
+        "workActivity:read"
+      ],
+      "capacity": 2
+    },
+    {
+      "localX": -5,
+      "localY": 1,
+      "localZ": -7,
+      "blockTypeId": "Furniture_Village_Bench",
+      "interactionKind": "SIT",
+      "tags": [
+        "FUN",
+        "SIT",
+        "workActivity:read"
+      ],
+      "capacity": 2
+    },
+    {
+      "localX": 4,
+      "localY": 1,
+      "localZ": 7,
+      "blockTypeId": "Furniture_Village_Bench",
+      "interactionKind": "SIT",
+      "tags": [
+        "FUN",
+        "SIT",
+        "workActivity:read"
+      ],
+      "capacity": 2
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_parks.buildings.plot_park_koi_pond.name",
+  "countsAsConstructionId": "plot_park",
+  "styleId": "core",
+  "frontFacing": "North",
+  "boundsLocal": {
+    "min": [
+      -9,
+      -2,
+      -9
+    ],
+    "max": [
+      9,
+      9,
+      9
+    ]
+  }
+}

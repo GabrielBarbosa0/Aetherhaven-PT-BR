@@ -471,7 +471,7 @@ $C.@PageOverlay {
         LayoutMode: Center;
         Anchor: (Top: 10, Height: 38);
         TextButton #OpenHerd {
-  Style: @WGhost; Anchor: (Width: 240, Height: 38); Text: "Reveja o rebanho"; }
+  Style: @WGhost; Anchor: (Width: 240, Height: 38); Text: "Ver rebanho"; }
       }
       Group #FieldRow {
         Visible: false;
@@ -480,7 +480,7 @@ $C.@PageOverlay {
         TextButton #OpenField {
   Style: @WGhost;
           Anchor: (Width: 240, Height: 38);
-          Text: "Rever camas de colheita";
+          Text: "Ver plantio";
         }
       }
       Group #GroveRow {
@@ -490,7 +490,7 @@ $C.@PageOverlay {
         TextButton #OpenGrove {
   Style: @WGhost;
           Anchor: (Width: 240, Height: 38);
-          Text: "Cuidar do bosque";
+          Text: "Ver bosque";
         }
       }
     

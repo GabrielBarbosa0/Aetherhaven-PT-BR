@@ -652,20 +652,10 @@ $C.@PageOverlay {
         Group { Anchor: (Left: 14, Right: 14, Top: 0, Bottom: 0); Background: PatchStyle(TexturePath: "AetherWalk/Btn_A.png", HorizontalBorder: 20, VerticalBorder: 0); }
         Group { Anchor: (Left: 1, Top: 19, Width: 26, Height: 26); Background: PatchStyle(TexturePath: "AetherWalk/WDia.png", Color: #f3e5c5); }
         Group { Anchor: (Right: 1, Top: 19, Width: 26, Height: 26); Background: PatchStyle(TexturePath: "AetherWalk/WDia.png", Color: #f3e5c5); }
-        Group { Anchor: (Left: 0, Right: 0, Top: 10, Height: 17); LayoutMode: Center;
-          Group { Anchor: (Width: 149, Height: 17); LayoutMode: Full;
-            Group { Anchor: (Left: 0, Top: 0, Width: 12, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_0054.png"); }
-            Group { Anchor: (Left: 13, Top: 0, Width: 13, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_006f.png"); }
-            Group { Anchor: (Left: 27, Top: 0, Width: 15, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_0077.png"); }
-            Group { Anchor: (Left: 43, Top: 0, Width: 13, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_006e.png"); }
-            Group { Anchor: (Left: 64, Top: 0, Width: 8, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_004a.png"); }
-            Group { Anchor: (Left: 72, Top: 0, Width: 13, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_006f.png"); }
-            Group { Anchor: (Left: 87, Top: 0, Width: 12, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_0075.png"); }
-            Group { Anchor: (Left: 100, Top: 0, Width: 12, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_0072.png"); }
-            Group { Anchor: (Left: 112, Top: 0, Width: 13, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_006e.png"); }
-            Group { Anchor: (Left: 127, Top: 0, Width: 11, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_0061.png"); }
-            Group { Anchor: (Left: 139, Top: 0, Width: 10, Height: 17); Background: (TexturePath: "AetherWalk/NameGlyph_006c.png"); }
-          }
+        Label {
+          Anchor: (Left: 12, Right: 12, Top: 8, Height: 20);
+          Style: (FontName: "Secondary", FontSize: 17, LetterSpacing: 2.2, TextColor: #f3e5c5, RenderBold: true, RenderUppercase: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+          Text: "Jornal da Cidade";
         }
         Group { Anchor: (Left: 0, Right: 0, Top: 28, Height: 8); LayoutMode: Center;
           Group { Anchor: (Width: 66, Height: 8); Group { Anchor: (Left: 0, Right: 0, Top: 4, Height: 1); Background: PatchStyle(Color: #967c46); } }

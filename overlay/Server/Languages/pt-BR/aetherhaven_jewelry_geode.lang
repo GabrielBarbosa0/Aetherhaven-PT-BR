@@ -161,7 +161,7 @@ aetherhaven.ui.jewelryCrafting.missingMats=Está faltando a barra, a gema ou a e
 aetherhaven.ui.jewelryCrafting.done=A peça esfria na sua mão, pronta para usar.
 aetherhaven.ui.jewelryCrafting.craftedToSlot=Forja concluída. Transfira para seus sacos quando estiver pronto.
 aetherhaven.ui.jewelryCrafting.taken=Guarde as joias em suas bolsas.
-aetherhaven.ui.jewelryCrafting.noSpace=Primeiro, libere espaço nas suas malas e depois use as joias da Collect.
+aetherhaven.ui.jewelryCrafting.noSpace=Primeiro, libere espaço nas suas bolsas e depois use Coletar Joias.
 aetherhaven.ui.jewelryCrafting.takeFirst=Use a ferramenta Colecionar joias na peça finalizada e, em seguida, você poderá forjar novamente.
 aetherhaven.ui.jewelryCrafting.noGemsDropdown=Sem pedras preciosas lapidadas em suas bolsas (encontre pedras preciosas no mundo primeiro)
 

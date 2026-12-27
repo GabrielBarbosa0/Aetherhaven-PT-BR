@@ -440,7 +440,7 @@ $C.@PageOverlay {
           }
           $C.@TextField #NameField {
             Anchor: (Left: 20, Top: 182, Right: 20, Height: 38);
-            PlaceholderText: "Workplace name";
+            PlaceholderText: "Nome do local de trabalho";
             Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
             PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
             Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));
@@ -511,14 +511,14 @@ $C.@PageOverlay {
             Anchor: (Left: 14, Top: 568, Right: 14, Height: 34);
             Visible: false;
             Padding: (Horizontal: 4);
-            Text: "Tarefas para o local de trabalho salvo";
+            Text: "Tarefas";
           }
           TextButton #Remove {
             Style: @TmLinkRed;
             Anchor: (Left: 20, Top: 610, Right: 20, Height: 30);
             Visible: false;
             Padding: (Horizontal: 10);
-            Text: "Remover o local de trabalho";
+            Text: "Remover";
           }
         }
         $C.@TextField #TypeSearch {
@@ -570,7 +570,7 @@ $C.@PageOverlay {
           Style: @WPrimary;
           Anchor: (Left: 666, Top: 642, Width: 230, Height: 40);
           Padding: (Horizontal: 10);
-          Text: "Salvar local de trabalho";
+          Text: "Salvar";
         }
       }
     }

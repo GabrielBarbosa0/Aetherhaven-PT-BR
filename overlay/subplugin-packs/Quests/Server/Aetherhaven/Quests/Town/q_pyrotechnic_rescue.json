@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "q_pyrotechnic_rescue",
+  "category": "town",
+  "title": "A Grande Fuga de Grubble",
+  "description": "Você libertou um duende pirotécnico de um casulo de aranha.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [],
+  "rewards": [],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_rescue.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_pyrotechnic_rescue.description"
+}

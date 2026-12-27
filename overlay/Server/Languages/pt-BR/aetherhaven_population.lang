@@ -5,3 +5,6 @@ maximum = O nível mais alto da cidade atingiu. Cada residente precisa de 2 pont
 next = Próximo nível em residentes {next}. Cada residente precisa de 2 pontos alimentares.
 notAvailable = Este aldeão precisa do Nível da Cidade {level} e seus pré-requisitos de construção.
 shortFood = Sua cidade precisa de mais pontos de comida {points} para receber outro residente.
+
+# Chaves finais revisadas manualmente
+summary=Nível da cidade: {level}   |   Moradores: {residents} / {capacity}   |   Comida: {food}

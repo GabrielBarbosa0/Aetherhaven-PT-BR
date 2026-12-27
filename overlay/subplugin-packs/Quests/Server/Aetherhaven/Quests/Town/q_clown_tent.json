@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_clown_tent",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_clown_tent",
+  "title": "Tenda do Palhaço do Bozo",
+  "description": "Bozo quer uma tenda onde possa contar suas piadas amargas e animar as pessoas de qualquer maneira.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha da trama da tenda do palhaço do Bozo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_tent.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_clown_tent",
+      "text": "Estaque e construa a tenda do palhaço.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_tent.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Fale com Bozo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_tent.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Clown",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_tent.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_clown_tent.description"
+}

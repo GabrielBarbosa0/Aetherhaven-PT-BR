@@ -1,0 +1,140 @@
+{
+  "id": "plot_miners_hut",
+  "displayName": "Miners hut",
+  "description": "Uma pequena cabana com bancada de trabalho, onde Gorruk leva pedras e minérios para a cidade.",
+  "prefabPath": "MinersHut.prefab.json",
+  "selfBuildGameDays": 1.0,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Miners_Hut",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "managementBlockLocalPos": [
+    5,
+    2,
+    4
+  ],
+  "productionStorageLocalPos": [
+    3,
+    2,
+    9
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 3.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 5.0,
+  "treasuryGoldCoinCost": 55,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 190
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 90
+    },
+    {
+      "itemId": "Bench_WorkBench",
+      "count": 1
+    }
+  ],
+  "pois": [
+    {
+      "localX": 5,
+      "localY": 0,
+      "localZ": 13,
+      "tags": [
+        "workActivity:mine",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Rock_Stone",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "miner",
+      "interactionTargetYawDegrees": -93.03183
+    },
+    {
+      "localX": 3,
+      "localY": 0,
+      "localZ": 11,
+      "tags": [
+        "workActivity:mine",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Rock_Stone",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "miner",
+      "interactionTargetYawDegrees": -30.638794
+    },
+    {
+      "localX": 3,
+      "localY": 0,
+      "localZ": 12,
+      "tags": [
+        "workActivity:mine",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Rock_Stone",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "miner",
+      "interactionTargetYawDegrees": 58.434814
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_miners_hut.displayName",
+  "styleId": "core",
+  "productionLayout": {
+    "modRules": "4.0",
+    "mode": "mining_nodes",
+    "nodes": [
+      {
+        "x": 2,
+        "y": 0,
+        "z": 13,
+        "expectedBlockId": "Rock_Stone"
+      },
+      {
+        "x": 6,
+        "y": 0,
+        "z": 12,
+        "expectedBlockId": "Rock_Stone"
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "z": 15,
+        "expectedBlockId": "Rock_Stone"
+      },
+      {
+        "x": 6,
+        "y": 0,
+        "z": 13,
+        "expectedBlockId": "Rock_Stone"
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "z": 11,
+        "expectedBlockId": "Rock_Stone"
+      }
+    ]
+  },
+  "frontFacing": "North",
+  "tags": [
+    "work"
+  ],
+  "boundsLocal": {
+    "min": [
+      1,
+      -1,
+      1
+    ],
+    "max": [
+      7,
+      9,
+      16
+    ]
+  }
+}

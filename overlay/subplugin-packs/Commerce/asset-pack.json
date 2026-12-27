@@ -1,0 +1,9 @@
+{
+  "Group": "Hexvane",
+  "Name": "Commerce",
+  "Version": "5.0.4",
+  "Description": "Pontos comerciais, sino da estalagem, banquetes e turistas do Aetherhaven (pacote opcional do subplugin).",
+  "ServerVersion": ">=0.8.0 <0.9.0",
+  "IncludesAssetPack": true,
+  "DisabledByDefault": false
+}

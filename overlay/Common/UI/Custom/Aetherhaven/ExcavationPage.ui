@@ -2,10 +2,10 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
  $C.@DecoratedContainer { Anchor: (Width: 920, Height: 820);
-  #Title { Label { Text: "MINESHAFT"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+  #Title { Label { Text: "MINA"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 24);
    Label #SiteName { Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontSize: 19, RenderBold: true, TextColor: #dec68d); }
-   Label { Text: "Use o modo MineShaft Plan da equipe de construção para escolher o solo em frente à rocha. Defina a direcção e o comprimento, depois reveja o túnel aqui. A escavação começa um quarteirão à frente daquele terreno. Você pode planejar através de rocha sólida sem chegar ao extremo."; Anchor: (Height: 72, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #b7c9bb); }
+   Label { Text: "Use o modo Planejar mina da equipe de construção para escolher o terreno diante da rocha. Defina a direção e o comprimento e depois revise o túnel aqui. A escavação começa um bloco à frente desse terreno. É possível planejar através de rocha sólida sem alcançar a extremidade."; Anchor: (Height: 72, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #b7c9bb); }
    Label #LayoutDescription { Anchor: (Height: 44, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
    Group { LayoutMode: Left; Anchor: (Height: 200, Bottom: 12);
     Group { LayoutMode: Top; Anchor: (Width: 410, Right: 18);
@@ -33,7 +33,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    }
    Label #Status { Anchor: (Height: 44, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true, TextColor: #dec68d); }
    Group { LayoutMode: Left; Anchor: (Height: 38, Bottom: 12);
-    $C.@TextButton #Start { Text: "Iniciar túnel revisado"; FlexWeight: 1; Anchor: (Right: 12); }
+    $C.@TextButton #Start { Text: "Iniciar túnel"; FlexWeight: 1; Anchor: (Right: 12); }
     $C.@SecondaryTextButton #Pause { Text: "Pausar o túnel salvo"; Anchor: (Width: 250); }
    }
    Label { Text: "Começando remove permanentemente a rocha revisada como os Aprendizes funcionam. Os andares ficam. Excluem-se terrenos de construção e mobiliário. Nenhum progresso de túnel acontece sem um trabalhador. O armazenamento total das minas pausa a escavação."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #b7c9bb); }

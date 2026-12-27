@@ -92,7 +92,7 @@ $C.@PageOverlay {
           HitTestVisible: false;
           Background: (TexturePath: "AetherWalk/ShopGlow.png");
         }
-        Label { Anchor: (Left: 0, Right: 0, Top: 12, Height: 18); Style: @PfEyebrow; Text: "Perfil aldeão"; }
+        Label { Anchor: (Left: 0, Right: 0, Top: 12, Height: 18); Style: @PfEyebrow; Text: "Perfil do morador"; }
 
         // ---------------------------------------------------------------- the card (left)
         Group #CmCard {
@@ -198,7 +198,7 @@ $C.@PageOverlay {
               Bar: PatchStyle(Color: #d6b46a);
               
             }
-            TextButton #Train { TextTooltipStyle: $C.@DefaultTextTooltipStyle; Style: @PfPrimary; Anchor: (Height: 38, Bottom: 8); Padding: (Full: 0); Text: "Comboio +1 Mastery"; }
+            TextButton #Train { TextTooltipStyle: $C.@DefaultTextTooltipStyle; Style: @PfPrimary; Anchor: (Height: 38, Bottom: 8); Padding: (Full: 0); Text: "Treinar +1 Maestria"; }
             Group { LayoutMode: Left; Anchor: (Height: 28);
               ItemIcon { ItemId: "Aetherhaven_Verdant_Catalyst"; Anchor: (Width: 24, Height: 24, Right: 8); }
               Label { Text: "Um Catalisador Verdant por nível"; FlexWeight: 1; Style: @CmNote; }
@@ -219,7 +219,7 @@ $C.@PageOverlay {
             Anchor: (Height: 38, Bottom: 20);
             TextButton #FriendshipTab { Style: @AfSel150x38; Anchor: (Width: 150, Height: 38, Right: 10); Padding: (Bottom: 8); Text: "Amigo"; }
             TextButton #EquipmentTab { Style: @AfSel150x38; Anchor: (Width: 150, Height: 38, Right: 10); Padding: (Bottom: 8); Text: "Equipamento"; }
-            TextButton #ReturnToJournal { Visible: false; Style: @PfLink; Anchor: (Width: 130, Height: 38); Padding: (Full: 0); Text: "Voltar ao Diário"; }
+            TextButton #ReturnToJournal { Visible: false; Style: @PfLink; Anchor: (Width: 130, Height: 38); Padding: (Full: 0); Text: "Voltar"; }
             Group { FlexWeight: 1; }
             TextButton #Refresh { Style: @PfLink; Anchor: (Width: 90, Height: 38); Padding: (Full: 0); Text: "Atualizar"; }
           }
@@ -228,10 +228,10 @@ $C.@PageOverlay {
             LayoutMode: Top;
             FlexWeight: 1;
             Label { Anchor: (Height: 20); Style: @CmHead; Text: "Recompensas de reputação"; }
-            Label { Anchor: (Height: 22, Bottom: 8); Style: @CmSub; Text: "Continua a aumentar a tua amizade. Reivindicar recompensas desbloqueadas através do diálogo."; }
+            Label { Anchor: (Height: 22, Bottom: 8); Style: @CmSub; Text: "Continue aumentando a amizade. Resgate pelo diálogo as recompensas desbloqueadas."; }
             Group #Rewards { LayoutMode: Left; Anchor: (Height: 262, Bottom: 6); }
             Label #NoRewards { Anchor: (Height: 44); Style: @CmEmpty; Text: "Nenhum marco de reputação está disponível."; }
-            Label { Anchor: (Top: 16, Height: 20); Style: @CmHead; Text: "Preferências do presente descobertas"; }
+            Label { Anchor: (Top: 16, Height: 20); Style: @CmHead; Text: "Preferências de presentes"; }
             Label { Anchor: (Height: 22, Bottom: 8); Style: @CmSub; Text: "Só os presentes que você deu pessoalmente aparecem aqui."; }
             Label #NoGifts { Anchor: (Height: 60); Style: @CmEmpty; Text: "Dê um presente para descobrir o que este aldeão gosta."; }
             Group #Gifts { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle; }

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_blacksmith_shop",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_blacksmith_shop",
+  "title": "Forja de Garren",
+  "description": "Garren quer uma forja de verdade e uma bancada de armas que possa reivindicar antes de perder a cabeça no chão da casa de Corin.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de construção da ferraria com Garren.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_blacksmith_shop.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_blacksmith_shop",
+      "text": "Estaqueie e construa a estrutura pré-fabricada da oficina do ferreiro.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_blacksmith_shop.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Garren na bancada de armas e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_blacksmith_shop.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Blacksmith",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_blacksmith_shop.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_blacksmith_shop.description"
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "q_house_priestess",
+  "category": "housing",
+  "grantPlotTokenConstructionId": "plot_house",
+  "title": "A casa de Serah",
+  "description": "Serah tem um trabalho público no altar. Ela ainda deseja um quarto tranquilo onde a única voz seja a dela.",
+  "assignNpcRoleId": "Aetherhaven_Priestess",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno da casa com Serah.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_priestess.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_house",
+      "text": "Estaqueie e construa a casa pré-fabricada.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_priestess.objective.build"
+    },
+    {
+      "id": "assign",
+      "kind": "assign_house_resident",
+      "npcRoleId": "Aetherhaven_Priestess",
+      "text": "Designe Serah como residente no bloco de administração do prédio.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_priestess.objective.assign"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Serah e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_priestess.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Priestess",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 16,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_priestess.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_priestess.description"
+}

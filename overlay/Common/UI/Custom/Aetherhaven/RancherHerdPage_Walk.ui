@@ -409,7 +409,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   }
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
- Label { Visible: false; Text: "ANIMAIS BARN"; Style: @TmTitle; } 
+Label { Visible: false; Text: "ANIMAIS DO CELEIRO"; Style: @TmTitle; }
   }
   Group { Anchor: (Left: 0, Right: 0, Top: $C.@TitleHeight, Bottom: 0); Padding: (Horizontal: 36, Top: 10, Bottom: 32);
   Group { LayoutMode: Top; Padding: (Full: 20);
@@ -417,27 +417,27 @@ $C.@PageOverlay { LayoutMode: Middle;
    Group #Slots { LayoutMode: Left; Anchor: (Height: 175, Bottom: 12); }
    Group { LayoutMode: Left; Anchor: (Height: 36, Bottom: 10);
     TextButton #Animals {
-  Style: @WGhost; Text: "Os meus animais."; Anchor: (Width: 135, Right: 8); }
+Style: @WGhost; Text: "Meus animais"; Anchor: (Width: 135, Right: 8); }
     TextButton #Food {
-  Style: @WGhost; Text: "Caixa de alimentos"; Anchor: (Width: 120, Right: 8); }
+Style: @WGhost; Text: "Alimentos"; Anchor: (Width: 120, Right: 8); }
     TextButton #Storage {
-  Style: @WGhost; Text: "Recursos"; Anchor: (Width: 130, Right: 8); }
+Style: @WGhost; Text: "Recursos"; Anchor: (Width: 130, Right: 8); }
     TextButton #Refresh {
-  Style: @WGhost; Text: "Atualizar"; Anchor: (Width: 105); }
+Style: @WGhost; Text: "Atualizar"; Anchor: (Width: 105); }
    }
    Group { LayoutMode: Left; Anchor: (Height: 30, Bottom: 8);
     Label #Page { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", TextColor: #beb08c); }
     TextButton #Previous {
-  Style: @WGhostS2; Text: "Anterior"; Anchor: (Width: 100, Right: 8); }
+Style: @WGhostS2; Text: "Anterior"; Anchor: (Width: 100, Right: 8); }
     TextButton #Next {
-  Style: @WGhostS2; Text: "Próxima"; Anchor: (Width: 100); }
+Style: @WGhostS2; Text: "Próxima"; Anchor: (Width: 100); }
    }
    Group #Rows { LayoutMode: Top; Anchor: (Height: 320); }
    Label #EmptyList { Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true); Visible: false; }
    Group { LayoutMode: Left; Anchor: (Height: 34, Top: 8, Bottom: 8);
     TextButton #Courier {
-  Style: @WGhost; Anchor: (Width: 255, Right: 14); Text: "Alimentos automáticos"; }
-    Label { FlexWeight: 1; Text: "Alimentar e acariciar cada contagem uma vez por dia. Mais corações aumentam a produção de recursos."; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
+Style: @WGhost; Anchor: (Width: 255, Right: 14); Text: "Alimento automático"; }
+Label { FlexWeight: 1; Text: "Alimentar e acariciar contam uma vez por dia. Mais corações aumentam a produção de recursos."; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
    }
    Label #FooterStatus { Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #d6b46a); }
   

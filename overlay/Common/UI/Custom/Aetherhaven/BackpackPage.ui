@@ -6,7 +6,7 @@ $C.@PageOverlay { LayoutMode: Middle;
     Label #Summary { Anchor: (Height: 32); Style: (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #e8c984, HorizontalAlignment: Center); }
     Group #Main { FlexWeight: 1; LayoutMode: Left;
       Group { Anchor: (Width: 230, Right: 14); Background: $T.@Inset; Padding: (Full: 10); LayoutMode: Top;
-        Label { Text: "OS SEUS CORPOS"; Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, RenderBold: true); }
+        Label { Text: "SUAS MOCHILAS"; Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, RenderBold: true); }
         Group { Anchor: (Height: 65); LayoutMode: Center; ItemIcon #BagIcon { Anchor: (Width: 60, Height: 60); } }
         Label #BagName { Anchor: (Height: 36); Style: (...$C.@DefaultLabelStyle, TextColor: #e8c984, FontSize: 16, HorizontalAlignment: Center, Wrap: true); }
         $C.@TextField #Rename { Anchor: (Height: 30, Bottom: 5); PlaceholderText: "Nome da mochila"; MaxLength: 30; }

@@ -6,3 +6,7 @@ aetherhaven.support.upload.started = Preparando seus arquivos de depuração. Is
 aetherhaven.support.upload.success = Arquivos de depuração enviados. ID de referência: {id}
 aetherhaven.support.upload.tooLarge = Os arquivos de depuração são muito grandes para serem carregados. Peça ajuda ao proprietário do servidor.
 commands.aetherhaven.support.upload.note.desc = Nota curta opcional sobre o problema
+
+# Chaves finais revisadas manualmente
+commands.aetherhaven.support.desc=Enviar dados de salvamento do mod para a equipe do Aetherhaven prestar suporte de depuração
+commands.aetherhaven.support.upload.desc=Enviar salvamentos de cidades, registros de auditoria dos moradores e logs recentes do servidor

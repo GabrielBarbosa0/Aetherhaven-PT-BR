@@ -218,9 +218,9 @@ $C.@PageOverlay {
 
         // ---------------------------------------------------------------- bottom
         Label #Hint { Anchor: (Left: 430, Top: 724, Width: 470, Height: 44); Style: @PfDimWrap; Text: ""; }
-        TextButton #ReturnToJournal { Visible: false; Style: @PfLink; Anchor: (Left: 430, Top: 782, Width: 150, Height: 34); Padding: (Full: 0); Text: "Voltar ao Diário"; }
+        TextButton #ReturnToJournal { Visible: false; Style: @PfLink; Anchor: (Left: 430, Top: 782, Width: 150, Height: 34); Padding: (Full: 0); Text: "Voltar"; }
         TextButton #Refresh { Style: @PfLink; Anchor: (Left: 930, Top: 782, Width: 90, Height: 34); Padding: (Full: 0); Text: "Atualizar"; }
-        TextButton #GuardDuty { TextTooltipStyle: $C.@DefaultTextTooltipStyle; Style: @PfPrimary; Anchor: (Left: 1030, Top: 780, Width: 140, Height: 38); Padding: (Full: 0); Text: "Serviço de guarda"; }
+        TextButton #GuardDuty { TextTooltipStyle: $C.@DefaultTextTooltipStyle; Style: @PfPrimary; Anchor: (Left: 1030, Top: 780, Width: 140, Height: 38); Padding: (Full: 0); Text: "Guarda"; }
       }
     }
   }

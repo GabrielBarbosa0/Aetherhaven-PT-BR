@@ -262,7 +262,7 @@ $C.@PageOverlay {
           Anchor: (Left: 48, Top: 306, Width: 330, Height: 18);
           Style: @ScEyebrowC;
           HitTestVisible: false;
-          Text: "MEDICINA CABINET";
+          Text: "ARMÁRIO DE REMÉDIOS";
         }
         Label #Supply {
           Anchor: (Left: 48, Top: 330, Width: 330, Height: 40);
@@ -504,7 +504,7 @@ $C.@PageOverlay {
         TextButton #Toggle {
           Style: @WLink;
           Anchor: (Left: 78, Top: 540, Width: 270, Height: 28);
-          Text: "Pausar o cuidado";
+          Text: "Pausar";
         }
         Group {
           Anchor: (Left: 418, Top: 80, Width: 1, Height: 560);

@@ -8,6 +8,7 @@ msg.damaged = Estás demasiado abalado para te concentrares. Tente novamente em 
 msg.dead = O anel não tem poder sobre os caídos.
 msg.noTown = O anel mantém-se frio. Ainda não pertences a uma cidade.
 msg.pageOpen = Feche a janela aberta primeiro.
+msg.busy = O anel já está aquecendo.
 msg.windUp = O anel aquece-te no dedo. Fica quieto...
 msg.wrongWorld = O anel não pode alcançar {town} deste mundo.
 toast.arrived = Bem- vindo ao {town}

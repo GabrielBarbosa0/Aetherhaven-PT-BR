@@ -350,7 +350,7 @@ $C.@PageOverlay {
                 Style: @AfSel340x40;
                 Anchor: (Right: 0);
                 FlexWeight: 1;
-                Text: "CONSTRUÇÃO DE PRODUTOS";
+                Text: "PRODUÇÃO";
   Padding: (Bottom: 8);
 }
             }
@@ -386,7 +386,7 @@ $C.@PageOverlay {
               TextButton #View {
                 Style: @WGhostS2;
                 Anchor: (Width: 112);
-                Text: "Visualização de lista";
+                Text: "Ver lista";
               }
             }
             Label #Description {
@@ -519,23 +519,23 @@ Group { FlexWeight: 1; }
               Style: @WGhostS2;
               Anchor: (Right: 8, Width: 210);
               Visible: false;
-              Text: "De volta ao planejador de minas";
+              Text: "Voltar";
             }
             TextButton #NoCubeDepositBags {
               Style: @WGhostS2;
               Anchor: (Right: 8, Width: 210);
               Visible: false;
-              Text: "Sacos de recursos vazios";
+              Text: "Sacos vazios";
             }
             TextButton #QuickStack {
               Style: @WPrimaryS2;
               Anchor: (Right: 8, Width: 230);
-              Text: "Armazene itens correspondentes";
+              Text: "Guardar iguais";
             }
             TextButton #Upgrade {
               Style: @WLink;
               Anchor: (Width: 170);
-              Text: "Expandir o armazenamento";
+              Text: "Expandir";
             }
           }
         }

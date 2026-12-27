@@ -1,0 +1,86 @@
+{
+  "id": "plot_town_hall",
+  "displayName": "Town hall",
+  "description": "Um salão cívico com estante de registros da cidade, mesa de planejamento e tesouraria.",
+  "touristDestination": true,
+  "prefabPath": "Townhall.prefab.json",
+  "selfBuildGameDays": 1.0,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Town_Hall",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "managementBlockLocalPos": [
+    -17,
+    2,
+    11
+  ],
+  "treasuryLocalPos": [
+    -3,
+    1,
+    10
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 1.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 5.0,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 400
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 240
+    },
+    {
+      "itemId": "Aetherhaven_Plot_Crafting_Bench",
+      "count": 1
+    },
+    {
+      "itemId": "Aetherhaven_Town_Planning_Desk",
+      "count": 1
+    }
+  ],
+  "pois": [
+    {
+      "localX": -12,
+      "localY": 1,
+      "localZ": 9,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Village_Bench",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": -8,
+      "localY": 1,
+      "localZ": 10,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Village_Bench",
+      "interactionKind": "SIT"
+    },
+    {
+      "localX": -15,
+      "localY": 1,
+      "localZ": 8,
+      "tags": [
+        "WORK",
+        "workActivity:read"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Furniture_Village_Chair",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "elder",
+      "interactionTargetYawDegrees": -53.003998
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_town_hall.displayName",
+  "styleId": "core"
+}

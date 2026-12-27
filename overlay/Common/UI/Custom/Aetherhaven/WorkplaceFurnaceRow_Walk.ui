@@ -388,7 +388,7 @@ Group {
   Label {
     Anchor: (Width: 38);
     Style: @TmEyebrow;
-    Text: "OUT";
+    Text: "SAÍDA";
   }
   Group #Out {
     LayoutMode: Left;

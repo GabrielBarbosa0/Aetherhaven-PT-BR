@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_builders_hut",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_builders_hut",
+  "title": "Cabana do Construtor de Rowan",
+  "description": "Dê a Rowan uma cabana adequada onde ele possa planejar construções e ajudar a cidade a crescer.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha do terreno da cabana do construtor com Rowan.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_builders_hut.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_builders_hut",
+      "text": "Estaqueie e construa a cabana pré-fabricada do construtor.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_builders_hut.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Rowan na cabana e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_builders_hut.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Builder",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_builders_hut.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_builders_hut.description"
+}

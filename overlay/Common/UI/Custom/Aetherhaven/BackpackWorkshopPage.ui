@@ -6,7 +6,7 @@ $C.@PageOverlay { LayoutMode: Middle;
     Label #Summary { Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, TextColor: #e8c984, HorizontalAlignment: Center); }
     Group { LayoutMode: Left; FlexWeight: 1;
       Group { Anchor: (Width: 230, Right: 12); Background: $T.@Inset; Padding: (Full: 12); LayoutMode: Top;
-        Label { Text: "OS SEUS CORPOS"; Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, RenderBold: true); }
+        Label { Text: "SUAS MOCHILAS"; Anchor: (Height: 28); Style: (...$C.@DefaultLabelStyle, RenderBold: true); }
         Group #Bags { FlexWeight: 1; LayoutMode: TopScrolling; ScrollbarStyle: $C.@DefaultScrollbarStyle; }
         ItemIcon { ItemId: "Aetherhaven_Backpack"; Anchor: (Width: 64, Height: 64, Left: 64); }
         Group { Anchor: (Height: 65); LayoutMode: Top;
@@ -14,7 +14,7 @@ $C.@PageOverlay { LayoutMode: Middle;
           Label { Text: "15 faixas horárias"; Anchor: (Height: 21); Style: (...$C.@DefaultLabelStyle, HorizontalAlignment: Center); }
           Label { Text: "10 Couro leve"; Anchor: (Height: 22); Style: (...$C.@DefaultLabelStyle, HorizontalAlignment: Center); }
         }
-        $C.@TextButton #Craft { Text: "Mochila de artesanato"; Anchor: (Height: 38, Bottom: 10); }
+        $C.@TextButton #Craft { Text: "Criar mochila"; Anchor: (Height: 38, Bottom: 10); }
         $C.@TextButton #Open { Text: "Mochila aberta"; Anchor: (Height: 38); }
       }
       Group { FlexWeight: 1; Background: $T.@Inset; Padding: (Full: 10); LayoutMode: Top;
@@ -29,7 +29,7 @@ $C.@PageOverlay { LayoutMode: Middle;
     }
     Group { Anchor: (Height: 95, Top: 10); Background: $T.@Inset; Padding: (Full: 10); LayoutMode: Left;
       Label #Details { FlexWeight: 1; Anchor: (Right: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
-      $C.@TextButton #Purchase { Text: "Actualização da Compra"; Anchor: (Width: 210, Height: 42, Top: 12); }
+      $C.@TextButton #Purchase { Text: "Comprar melhoria"; Anchor: (Width: 210, Height: 42, Top: 12); }
     }
     Label #Hint { Anchor: (Height: 32, Top: 6); Style: (...$C.@DefaultLabelStyle, FontSize: 12, Wrap: true); }
   }

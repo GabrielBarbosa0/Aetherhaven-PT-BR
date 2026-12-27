@@ -1,0 +1,15 @@
+{
+  "id": "aetherhaven_bridge",
+  "displayName": "Bridge",
+  "displayNameLangKey": "aetherhaven_bridge.building.displayName",
+  "description": "Uma ponte planejada com o Construtor de Pontes. Leve a madeira ou a pedra necessária e erga-a com o Bastão de Construção.",
+  "selfBuildGameDays": 0.5,
+  "rotationYaw": "None",
+  "consumesPlotToken": false,
+  "notPlaceable": true,
+  "excludeFromTownJournal": true,
+  "decorationPlot": true,
+  "generatedPrefab": true,
+  "preserveWater": false,
+  "materials": []
+}

@@ -478,11 +478,11 @@ $C.@PageOverlay { LayoutMode: Middle;
    Label { Text: "Este local de trabalho apoia os seus residentes. Não produz itens de inventário. O tempo longe de uma cidade descarregada não causa negligência."; Anchor: (Height: 48, Bottom: 4); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true, TextColor: #beb08c); }
    Group { LayoutMode: Left; Anchor: (Height: 40);
     TextButton #Back {
-  Style: @WGhostS1; Text: "Configurações do local de trabalho"; FlexWeight: 1; Anchor: (Right: 12); }
+  Style: @WGhostS1; Text: "Configurar"; FlexWeight: 1; Anchor: (Right: 12); }
     TextButton #Bench {
-  Style: @WGhostS1; Text: "Craft neste banco"; FlexWeight: 1; Anchor: (Right: 12); Visible: false; }
+  Style: @WGhostS1; Text: "Produzir"; FlexWeight: 1; Anchor: (Right: 12); Visible: false; }
     TextButton #Station {
-  Style: @WGhostS1; Text: "Atualizações da estação"; Anchor: (Width: 160, Right: 12); Visible: false; }
+  Style: @WGhostS1; Text: "Melhorias"; Anchor: (Width: 160, Right: 12); Visible: false; }
     TextButton #Refresh {
   Style: @WPrimaryS1; Text: "Atualizar"; Anchor: (Width: 104); }
    }

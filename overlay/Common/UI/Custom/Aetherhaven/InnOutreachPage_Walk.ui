@@ -410,7 +410,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   }
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
- Label { Visible: false; Text: "INN GUEST LIVRE"; Style: @TmTitle; } 
+ Label { Visible: false; Text: "VAGA PARA HÓSPEDE DA ESTALAGEM"; Style: @TmTitle; }
   }
   Group { Anchor: (Left: 0, Right: 0, Top: $C.@TitleHeight, Bottom: 0); Padding: (Horizontal: 36, Top: 10, Bottom: 32);
   Group { LayoutMode: Top; Padding: (Full: 22);
@@ -429,12 +429,12 @@ $C.@PageOverlay { LayoutMode: Middle;
      Label #SelectedName { Anchor: (Height: 50); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 17, VerticalAlignment: Center, RenderBold: true, HorizontalAlignment: Center, Wrap: true); }
      Label #SelectedStatus { Anchor: (Height: 22, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, HorizontalAlignment: Center, TextColor: #8fd18f); }
      Label #Description { FlexWeight: 1; Anchor: (Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, TextColor: #beb08c, Wrap: true); }
-     TextButton #Invite { Text: "Convidar para a Pousada"; Anchor: (Height: 36); Style: @WPrimary; }
+     TextButton #Invite { Text: "Convidar"; Anchor: (Height: 36); Style: @WPrimary; }
     }
    }
    Group { LayoutMode: Left; Anchor: (Height: 36, Top: 10);
     Label #Pending { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, TextColor: #d6b46a, VerticalAlignment: Center); }
-    TextButton #Cancel { Text: "Cancelar o convite"; Anchor: (Width: 190); Style: @WGhostS2; }
+    TextButton #Cancel { Text: "Cancelar"; Anchor: (Width: 190); Style: @WGhostS2; }
    }
    Label #Hint { Anchor: (Height: 48, Top: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, TextColor: #96896c, Wrap: true); }
   

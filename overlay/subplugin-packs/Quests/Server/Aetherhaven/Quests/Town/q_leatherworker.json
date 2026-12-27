@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_leatherworker",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_leatherworker",
+  "title": "Couros e trabalhos manuais",
+  "description": "Construa um curtume para Hazel preparar peles e artigos de couro.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue com Hazel a ficha de terreno do curtume.",
+      "textLangKey": "aetherhaven_leatherworker.quest.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_leatherworker",
+      "text": "Construa o curtume.",
+      "textLangKey": "aetherhaven_leatherworker.quest.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Volte até Hazel.",
+      "textLangKey": "aetherhaven_leatherworker.quest.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Leatherworker",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_leatherworker.quest.title",
+  "descriptionLangKey": "aetherhaven_leatherworker.quest.description"
+}

@@ -473,13 +473,13 @@ $C.@PageOverlay {
               Style: @WGhostS1;
               Anchor: (Left: 10, Top: 1, Width: 200, Height: 32);
               Visible: false;
-              Text: "Craft neste banco";
+              Text: "Produzir";
             }
             TextButton #Station {
               Style: @WGhostS1;
               Anchor: (Left: 10, Top: 1, Width: 180, Height: 32);
               Visible: false;
-              Text: "Atualizações da estação";
+              Text: "Melhorias";
             }
           }
           Label #Equipment {
@@ -520,7 +520,7 @@ $C.@PageOverlay {
               Label #CatalogHeading {
                 Anchor: (Bottom: 4, Height: 22);
                 Style: @TmEyebrow;
-                Text: "RECIPES";
+                Text: "RECEITAS";
               }
               Group #RecipeSearch {
                 Anchor: (Bottom: 8, Height: 38);
@@ -528,7 +528,7 @@ $C.@PageOverlay {
                 $C.@TextField #Search {
                   Anchor: (Right: 8);
                   FlexWeight: 1;
-                  PlaceholderText: "Search recipes";
+                  PlaceholderText: "Buscar receitas";
                   Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
                   PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
                   Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));
@@ -592,25 +592,25 @@ Group { FlexWeight: 1; }
                 Style: @WGhost;
                 Anchor: (Top: 8, Height: 32);
                 Visible: false;
-                Text: "Navegar por todas as culturas";
+                Text: "Ver cultivos";
               }
               TextButton #AlchemyBrowse {
                 Style: @WGhost;
                 Anchor: (Top: 8, Height: 32);
                 Visible: false;
-                Text: "Navegar em todas as receitas";
+                Text: "Ver receitas";
               }
               TextButton #ArmoryBrowse {
                 Style: @WGhost;
                 Anchor: (Top: 8, Height: 32);
                 Visible: false;
-                Text: "Navegar em todas as receitas";
+                Text: "Ver receitas";
               }
               TextButton #JewelryBrowse {
                 Style: @WGhost;
                 Anchor: (Top: 8, Height: 32);
                 Visible: false;
-                Text: "Navegar por todos os planos";
+                Text: "Ver projetos";
               }
             }
             Group {
@@ -627,7 +627,7 @@ Group { FlexWeight: 1; }
               Label {
                 Anchor: (Bottom: 4, Height: 22);
                 Style: @TmEyebrow;
-                Text: "ORDEM DE TAXA";
+                Text: "ORDEM DAS TAREFAS";
               }
               Label {
                 Anchor: (Height: 34);
@@ -664,7 +664,7 @@ Group { FlexWeight: 1; }
               Label {
                 Anchor: (Height: 22);
                 Style: @TmEyebrow;
-                Text: "MATERIAL POR LOTE";
+                Text: "MATERIAIS POR LOTE";
               }
               Group {
                 LayoutMode: TopScrolling;
@@ -682,7 +682,7 @@ Group { FlexWeight: 1; }
               Label {
                 Anchor: (Height: 22);
                 Style: @TmEyebrow;
-                Text: "OUTUBRO POR LOTE";
+                Text: "PRODUÇÃO POR LOTE";
               }
               Group {
                 LayoutMode: TopScrolling;
@@ -723,7 +723,7 @@ Group { FlexWeight: 1; }
               Style: @WGhost;
               Anchor: (Top: 3, Right: 10, Width: 230, Height: 36);
               Padding: (Horizontal: 8);
-              Text: "Quantidade de artesanato";
+              Text: "Quantidade";
             }
             $C.@TextField #OrderQuantity {
               Anchor: (Right: 10, Width: 84, Height: 38);

@@ -42,5 +42,5 @@ msg.tooLong = Essa lacuna é demasiado grande. Uma ponte pode se estender no má
 msg.tooShort = Essa lacuna é muito pequena. Uma ponte precisa de pelo menos {min} blocos abertos entre suas extremidades.
 msg.tooSteep = Um banco é muito alto. As extremidades podem diferir no máximo {max} blocos em altura.
 style.darkTimber = Madeira escura
-style.stone = Pedra Tijolo
+style.stone = Tijolos de pedra
 style.wood = Madeira macia

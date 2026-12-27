@@ -36,3 +36,6 @@ type.stone_cottage.desc = A casa de um pedreiro de pedra de campo, sozinho nas s
 type.stone_cottage.name = Casa de Pedra
 type.woodcutter_cabin.desc = Uma cabana com madeira, longe de qualquer estrada.
 type.woodcutter_cabin.name = Cabana do Carpinteiro
+
+# Diálogos revisados manualmente
+npc.name=Colono

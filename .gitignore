@@ -7,6 +7,7 @@
 
 # Cache das ferramentas de tradução
 /translation-cache-en-pt.json
+/guide-translation-cache-en-pt.json
 __pycache__/
 *.py[cod]
 

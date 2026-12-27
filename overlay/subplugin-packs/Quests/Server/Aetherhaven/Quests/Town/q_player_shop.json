@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "q_player_shop",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_player_shop",
+  "title": "Sua própria loja",
+  "description": "Construa uma loja onde você possa vender seus produtos aos moradores da cidade e aos visitantes.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_merchant_stall"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de enredo da loja do jogador com Vex.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_player_shop.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_player_shop",
+      "text": "Marque e construa a estrutura pré-fabricada da loja do jogador.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_player_shop.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Vex e finalize a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_player_shop.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Merchant",
+      "amount": 10,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 10,
+      "grantTo": "player"
+    }
+  ],
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_player_shop.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_player_shop.description"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "q_build_town_hall",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_town_hall",
+  "title": "Construa a Prefeitura",
+  "description": "Lyren quer um salão que pertença a todos: registros, plantas e o tesouro, tudo sob o mesmo teto.",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_build_inn"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue a ficha de trama da prefeitura com Lyren.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_town_hall.objective.token"
+    },
+    {
+      "id": "place_build",
+      "kind": "construction_built",
+      "constructionId": "plot_town_hall",
+      "text": "Estaqueie e construa a estrutura pré-fabricada da prefeitura.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_town_hall.objective.place_build"
+    },
+    {
+      "id": "tell_elder",
+      "kind": "dialogue_turn_in",
+      "text": "Avise Lyren pessoalmente quando a construção estiver concluída.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_town_hall.objective.tell_elder"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Elder_Lyren",
+      "amount": 20,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 20,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [
+      {
+        "effect": "refresh_inn_pool",
+        "params": {}
+      }
+    ],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_town_hall.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_build_town_hall.description"
+}

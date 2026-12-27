@@ -2,7 +2,7 @@ $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 $C.@PageOverlay { LayoutMode: Middle;
  $C.@DecoratedContainer { Anchor: (Width: 940, Height: 690);
-  #Title { Label { Text: "PESSOAL DA POP"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+  #Title { Label { Text: "EQUIPE DA LOJA"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 22);
    Label #ShopStatus { Anchor: (Height: 36, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 16, TextColor: #d2bc85); }
    Group { LayoutMode: Left; FlexWeight: 1;

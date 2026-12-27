@@ -25,7 +25,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    Label { Text: "Este local de trabalho apoia os seus residentes. Não produz itens de inventário. O tempo longe de uma cidade descarregada não causa negligência."; Anchor: (Height: 48, Bottom: 4); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true, TextColor: #b7c9bb); }
    Group { LayoutMode: Left; Anchor: (Height: 40);
     $C.@SecondaryTextButton #Back { Text: "Configurações do local de trabalho"; FlexWeight: 1; Anchor: (Right: 12); }
-    $C.@SecondaryTextButton #Bench { Text: "Craft neste banco"; Anchor: (Width: 200, Right: 12); Visible: false; }
+    $C.@SecondaryTextButton #Bench { Text: "Produzir neste banco"; Anchor: (Width: 200, Right: 12); Visible: false; }
     $C.@SecondaryTextButton #Station { Text: "Atualizações da estação"; Anchor: (Width: 180, Right: 12); Visible: false; }
     $C.@TextButton #Refresh { Text: "Atualizar"; Anchor: (Width: 120); }
    }

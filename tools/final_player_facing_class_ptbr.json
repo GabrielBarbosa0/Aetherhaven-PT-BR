@@ -1,0 +1,158 @@
+{
+  "com/hexvane/aetherhaven/alchemy/AlchemyFlask.class": {
+    "\nEmpty. Refill at the Alchemist's cauldron.": "\nVazio. Reabasteça no caldeirão do Alquimista."
+  },
+  "com/hexvane/aetherhaven/charterring/CharterRingUseInteraction.class": {
+    "Charter Ring: after a short wind-up, carries the holder to their town's charter.": "Anel da Fundação: após uma breve preparação, leva o portador até a carta de fundação da cidade."
+  },
+  "com/hexvane/aetherhaven/community/CommunityDownloadProgress$Snapshot.class": {
+    "Ready to use": "Pronto para usar"
+  },
+  "com/hexvane/aetherhaven/community/CommunityDownloadProgress.class": {
+    "No buildings need downloading.": "Nenhuma construção precisa ser baixada.",
+    "a required file is missing.": "falta um arquivo obrigatório.",
+    "could not download a required file. Try again.": "não foi possível baixar um arquivo obrigatório. Tente novamente.",
+    "required mods are missing.": "faltam mods obrigatórios.",
+    "the building file failed validation.": "o arquivo da construção não passou na validação.",
+    "the preview image could not be downloaded or loaded.": "não foi possível baixar ou carregar a imagem de prévia.",
+    "could not save the files. Check the server log.": "não foi possível salvar os arquivos. Consulte o registro do servidor."
+  },
+  "com/hexvane/aetherhaven/community/TownsfolkSubmissionService.class": {
+    "Submitted! Website admins can now download your character, appearance and portrait.": "Enviado! Os administradores do site já podem baixar seu personagem, aparência e retrato.",
+    "Character and appearance saved. Your portrait needs an admin retry on the website.": "Personagem e aparência salvos. Um administrador precisa tentar enviar seu retrato novamente pelo site.",
+    "The website did not confirm the upload. Your sheet is still here; please retry.": "O site não confirmou o envio. Sua ficha continua aqui; tente novamente.",
+    "Too many submissions. Please try again later; your sheet is still here.": "Muitos envios. Tente novamente mais tarde; sua ficha continua aqui.",
+    "This website has not enabled the townsfolk creator yet. Your sheet is still here.": "Este site ainda não ativou o criador de moradores. Sua ficha continua aqui.",
+    "Could not reach the website or save your submission. Your sheet is still here; please retry.": "Não foi possível acessar o site nem salvar o envio. Sua ficha continua aqui; tente novamente.",
+    "The website could not accept this sheet or appearance. Check your choices and try again.": "O site não aceitou esta ficha ou aparência. Confira suas escolhas e tente novamente."
+  },
+  "com/hexvane/aetherhaven/communitycenter/CommunityCenterCommand.class": {
+    "You are not in a town.": "Você não está em uma cidade.",
+    "Stations placed where their chunks are loaded.": "Estações posicionadas nas áreas carregadas."
+  },
+  "com/hexvane/aetherhaven/communitycenter/CommunityCenterRules.class": {
+    "This room opens at town level \u0001": "Esta sala é liberada no nível \u0001 da cidade"
+  },
+  "com/hexvane/aetherhaven/construction/OpenTownPlanningBenchInteraction.class": {
+    "Opens the town planning desk crafting window.": "Abre a janela de criação da mesa de planejamento urbano."
+  },
+  "com/hexvane/aetherhaven/construction/assembly/BuildingStaffFrontierTracerComponent.class": {
+    "Transient homing bolt from building staff primary toward a frontier preview cell.": "Projétil-guia temporário do bastão de construção até uma célula de prévia da fronteira."
+  },
+  "com/hexvane/aetherhaven/construction/assembly/BuildingStaffFrontierTracerInteraction.class": {
+    "Building staff primary: homing guide to in-range assembly work, preferring the player's current plot.": "Ação principal do bastão: guia até uma obra ao alcance, priorizando o lote atual do jogador."
+  },
+  "com/hexvane/aetherhaven/construction/assembly/BuildingStaffSecondaryInteraction.class": {
+    "Hold secondary for half a second. Aim locks until you release or the target becomes invalid. Red markers show blocks to break. Green markers show blocks to place.": "Segure a ação secundária por meio segundo. A mira fica travada até você soltar ou o alvo deixar de ser válido. Marcadores vermelhos indicam blocos a quebrar; verdes, blocos a colocar."
+  },
+  "com/hexvane/aetherhaven/crafter/PatternBook$Milestone.class": {
+    "A third commission on the bench": "Uma terceira encomenda na bancada",
+    "Salvaging returns three quarters of a prop's materials": "A reciclagem devolve três quartos dos materiais de um objeto",
+    "A fourth commission on the bench": "Uma quarta encomenda na bancada"
+  },
+  "com/hexvane/aetherhaven/crafter/PatternBook.class": {
+    "Tobin has not studied this prop yet. Show him one first.": "Tobin ainda não estudou este objeto. Mostre um a ele primeiro.",
+    "Tobin's bench is full. Wait for a commission to finish or cancel one.": "A bancada de Tobin está cheia. Aguarde uma encomenda terminar ou cancele uma.",
+    "Tobin's shelf is full. Collect your finished props first.": "A estante de Tobin está cheia. Recolha primeiro os objetos concluídos."
+  },
+  "com/hexvane/aetherhaven/critters/CritterNetInteraction.class": {
+    "Critter Net swing: catches a listed small creature within reach and gives its critter item.": "Rede de criaturas: captura uma pequena criatura válida ao alcance e entrega o item correspondente."
+  },
+  "com/hexvane/aetherhaven/critters/CritterReleaseInteraction.class": {
+    "Critter item: sets the caught creature free on top of the targeted block.": "Item de criatura: solta a criatura capturada sobre o bloco selecionado."
+  },
+  "com/hexvane/aetherhaven/dialogue/DialogueActionExecutor.class": {
+    "Build a barn before buying animals.": "Construa um celeiro antes de comprar animais.",
+    "Welcome to town. Assign them a home using its town records shelf, then talk to them to finish their house quest.": "Boas-vindas à cidade. Atribua uma casa usando a estante de registros urbanos e depois fale com o morador para concluir a missão da casa."
+  },
+  "com/hexvane/aetherhaven/diamondui/CharterPanel.class": {
+    "Town Level 3": "Cidade — Nível 3",
+    "Town Level 5": "Cidade — Nível 5",
+    "Town Level \u0001   ·   ": "Cidade — Nível \u0001   ·   "
+  },
+  "com/hexvane/aetherhaven/diamondui/DialogueKeys$Press.class": {
+    "Aetherfolk: left click picks the highlighted conversation choice, right click leaves the conversation.": "Aetherfolk: o botão esquerdo seleciona a opção destacada; o direito encerra a conversa."
+  },
+  "com/hexvane/aetherhaven/diamondui/DialogueKeys$Wheel.class": {
+    "Aetherfolk: the scroll wheel moves the highlighted conversation choice; the hotbar stays where it is.": "Aetherfolk: a roda do mouse muda a opção destacada; a barra rápida permanece no lugar."
+  },
+  "com/hexvane/aetherhaven/diamondui/ManagementStyle.class": {
+    "Choose a clerk": "Escolha um atendente",
+    "A gift for you!": "Um presente para você!"
+  },
+  "com/hexvane/aetherhaven/diamondui/RainShelter.class": {
+    "Time to get out of this rain.": "Hora de sair desta chuva."
+  },
+  "com/hexvane/aetherhaven/diamondui/TalkGroup.class": {
+    "Of course. What is on your mind?": "Claro. O que está pensando?"
+  },
+  "com/hexvane/aetherhaven/diamondui/TownScreens.class": {
+    "Day \u0001 of 28": "Dia \u0001 de 28"
+  },
+  "com/hexvane/aetherhaven/equipment/ProfessionKit.class": {
+    "\u0001% faster \u0001 work. Skill requirements stay the same.": "Trabalho de \u0001  \u0001% mais rápido. Os requisitos de habilidade não mudam."
+  },
+  "com/hexvane/aetherhaven/festival/firework/FireworkLaunchInteraction.class": {
+    "Launch a firework rocket from the targeted ground block.": "Lança um foguete de artifício a partir do bloco de chão selecionado."
+  },
+  "com/hexvane/aetherhaven/festival/snowball/SnowballPileUseInteraction.class": {
+    "Pick snowballs from a festival snowball pile.": "Pegue bolas de neve de uma pilha do festival."
+  },
+  "com/hexvane/aetherhaven/festival/snowball/SnowballProjectileHitInteraction.class": {
+    "Score a snowball fight hit when the thrower is still in the fight.": "Registra um acerto quando quem lançou ainda está na batalha de bolas de neve."
+  },
+  "com/hexvane/aetherhaven/floatinggift/OpenFloatingGiftChestInteraction.class": {
+    "Opens a floating gift reward chest; removes the block when emptied and closed.": "Abre um baú flutuante de recompensa; remove o bloco quando ele é esvaziado e fechado."
+  },
+  "com/hexvane/aetherhaven/heartberry/HeartberryUseInteraction.class": {
+    "Grants +10 reputation with a targeted befriendable villager, consuming one Heartberry.": "Concede +10 de reputação com o aldeão selecionado e consome uma Fruta-Coração."
+  },
+  "com/hexvane/aetherhaven/hunter/HuntFamily.class": {
+    "A lone skeleton drawn from a forgotten crypt.": "Um esqueleto solitário vindo de uma cripta esquecida.",
+    "A cave spider lured from its sheltered nest.": "Uma aranha das cavernas atraída para fora de seu ninho protegido.",
+    "A club swinging scrapper carrying the Scraps goblins prize.": "Um brigão de clava carregando os Sucates valorizados pelos goblins.",
+    "A chitinous scavenger from the desert tunnels.": "Um necrófago quitinoso dos túneis do deserto.",
+    "A burnt soldier carrying Cindercloth and Fire Essence.": "Um soldado chamuscado carregando Tecido de Cinzas e Essência de Fogo.",
+    "A spear wielding fire undead with Cindercloth and Fire Essence.": "Um morto-vivo flamejante de lança, com Tecido de Cinzas e Essência de Fogo.",
+    "A swift crawler carrying Void Essence and a rare Voidheart.": "Um rastejante veloz com Essência do Vazio e um raro Coração do Vazio.",
+    "A hulking Void Spawn carrying more Void Essence, with a chance of a Voidheart.": "Uma enorme Cria do Vazio com mais Essência do Vazio e chance de portar um Coração do Vazio."
+  },
+  "com/hexvane/aetherhaven/inn/InnBellUseInteraction.class": {
+    "Inn bell: call visitors back to guest spawn points.": "Sino da pousada: chama os visitantes de volta aos pontos de hóspedes."
+  },
+  "com/hexvane/aetherhaven/jewelry/JewelryBootstrap.class": {
+    "Jewelry is now made by Apprentices. Unlock a jewelry workplace through the Merchant.": "As joias agora são feitas por Aprendizes. Libere um local de trabalho de joalheria com o Mercador."
+  },
+  "com/hexvane/aetherhaven/landmark/homestead/HomesteadCommand$ListSub.class": {
+    "No homestead is known in this world yet.": "Nenhuma propriedade rural é conhecida neste mundo ainda."
+  },
+  "com/hexvane/aetherhaven/landmark/homestead/HomesteadCommand$TalkSub.class": {
+    "The homesteader dialogue is not loaded.": "O diálogo do colono não foi carregado."
+  },
+  "com/hexvane/aetherhaven/landmark/recognise/LandmarkSocketUseInteraction.class": {
+    "Landmark socket: raise a Town Standard here once the ruin is cleared.": "Marco: erga aqui o Estandarte da Cidade após limpar as ruínas."
+  },
+  "com/hexvane/aetherhaven/lots/LotsOpenCommand.class": {
+    "Place a Lot Sign beside you and open its page": "Coloca uma Placa de Lote ao seu lado e abre a página correspondente",
+    "Could not place a Lot Sign at \u0001 \u0001 \u0001.": "Não foi possível colocar uma Placa de Lote em \u0001 \u0001 \u0001."
+  },
+  "com/hexvane/aetherhaven/mail/MailOpenCommand.class": {
+    "Put two sample letters in your mailbox and open it, without a mailbox block": "Coloca duas cartas de exemplo na sua caixa postal e a abre sem precisar do bloco",
+    "You are not a member of a town in this world.": "Você não faz parte de uma cidade neste mundo."
+  },
+  "com/hexvane/aetherhaven/museum/MuseumBlockUse$Display.class": {
+    "Museum display: place the exhibit that belongs here, or read about it.": "Expositor do museu: coloque aqui a peça correspondente ou leia sobre ela."
+  },
+  "com/hexvane/aetherhaven/museum/MuseumBlockUse$Door.class": {
+    "Museum door: enter the town's galleries, or leave them.": "Porta do museu: entre nas galerias da cidade ou saia delas."
+  },
+  "com/hexvane/aetherhaven/museum/MuseumPatronsBox$Use.class": {
+    "Museum Patrons' Box: collect the gold coins the patrons left.": "Caixa dos Patronos do Museu: recolha as moedas de ouro deixadas pelos visitantes."
+  },
+  "com/hexvane/aetherhaven/museum/MuseumScreenUse$Directory.class": {
+    "Museum Directory Stand: read the floor plan of the galleries.": "Mapa do Museu: consulte a planta das galerias."
+  },
+  "com/hexvane/aetherhaven/museum/MuseumScreenUse$LedgerItem.class": {
+    "Collector's Ledger: open the museum ledger of the holder's town.": "Livro do Colecionador: abre o registro do museu da cidade do portador."
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "com/hexvane/aetherhaven/production/NativeTimberHarvest.class": {
+    "This tree is gone. A new one will grow here.": "Esta árvore desapareceu. Uma nova crescerá aqui."
+  },
+  "com/hexvane/aetherhaven/production/NativeTimberPlanting.class": {
+    "This sapling is no longer available.": "Esta muda não está mais disponível.",
+    "This tree's growth has changed. Prepare its growing space again.": "O crescimento desta árvore mudou. Prepare novamente o espaço de cultivo."
+  },
+  "com/hexvane/aetherhaven/production/NativeTimberUprooting.class": {
+    "This Rootstone is no longer bound to a tree.": "Esta Pedra-Raiz não está mais vinculada a uma árvore."
+  },
+  "com/hexvane/aetherhaven/production/PhysicalProductionOutputPolicy.class": {
+    "This material slot is locked.": "Este espaço de material está bloqueado.",
+    "This production setup cannot produce this material yet. Existing stock can still be collected.": "Esta configuração ainda não produz este material. O estoque existente ainda pode ser recolhido."
+  },
+  "com/hexvane/aetherhaven/production/ProductionBootstrap.class": {
+    "A Rootstone only wakes inside your town's borders.": "Uma Pedra-Raiz só desperta dentro dos limites da sua cidade.",
+    "You need permission to manage this town's buildings to tend its grove.": "Você precisa de permissão para administrar as construções da cidade e cuidar do bosque.",
+    "Place this storage inside a completed production building or Hunter's Lodge.": "Coloque este armazenamento dentro de um edifício de produção concluído ou da Cabana do Caçador."
+  },
+  "com/hexvane/aetherhaven/production/TimberFellingPlan.class": {
+    "This tree's planting record needs review.": "O registro de plantio desta árvore precisa ser revisto.",
+    "This tree's original ground needs review.": "O terreno original desta árvore precisa ser revisto.",
+    "This tree's growing space has changed.": "O espaço de crescimento desta árvore mudou.",
+    "This tree's mature shape has changed.": "A forma adulta desta árvore mudou.",
+    "The whole tree must be in the active area.": "A árvore inteira precisa estar na área ativa.",
+    "This tree is gone. A new one will grow here.": "Esta árvore desapareceu. Uma nova crescerá aqui."
+  },
+  "com/hexvane/aetherhaven/production/TimberHarvestPlan.class": {
+    "This tree has no supported harvest plan.": "Esta árvore não possui um plano de colheita compatível.",
+    "This tree has an invalid harvest plan.": "O plano de colheita desta árvore é inválido.",
+    "This tree has no supported timber yield.": "Esta árvore não possui rendimento de madeira compatível.",
+    "Make room in timber storage before harvesting this tree.": "Libere espaço no armazenamento de madeira antes de colher esta árvore.",
+    "Part of this tree is outside the active area.": "Parte desta árvore está fora da área ativa.",
+    "A protected block occupies part of this tree.": "Um bloco protegido ocupa parte desta árvore."
+  },
+  "com/hexvane/aetherhaven/production/TimberPlantingReceipt.class": {
+    "This planting has an invalid tree record.": "Este plantio possui um registro de árvore inválido.",
+    "This tree needs too much growing space.": "Esta árvore precisa de espaço demais para crescer.",
+    "This planting has an invalid growth stage.": "Este plantio possui um estágio de crescimento inválido.",
+    "This planting has an invalid tree cell.": "Este plantio possui uma célula de árvore inválida.",
+    "The planted sapling needs its original root.": "A muda plantada precisa de sua raiz original.",
+    "This tree has no supported timber yield.": "Esta árvore não possui rendimento de madeira compatível."
+  },
+  "com/hexvane/aetherhaven/production/TimberRootstoneRestoration.class": {
+    "Move closer so the Rootstone can be restored before uprooting.": "Aproxime-se para restaurar a Pedra-Raiz antes de arrancá-la.",
+    "A block is covering this tree's Rootstone. Clear the block beneath the tree before uprooting.": "Um bloco cobre a Pedra-Raiz desta árvore. Remova o bloco sob a árvore antes de arrancá-la.",
+    "The Rootstone could not be restored. Try uprooting again.": "Não foi possível restaurar a Pedra-Raiz. Tente arrancá-la novamente."
+  },
+  "com/hexvane/aetherhaven/production/TimberVegetation.class": {
+    "A grass clump or bush reaches outside your town. Clear that plant first.": "Uma touceira ou arbusto ultrapassa os limites da cidade. Remova essa planta primeiro.",
+    "Move closer so the whole grass clump or bush is loaded.": "Aproxime-se para carregar toda a touceira ou arbusto.",
+    "Something important is mixed into this grass clump or bush. Clear the plant first.": "Há algo importante misturado nesta touceira ou arbusto. Remova a planta primeiro."
+  },
+  "com/hexvane/aetherhaven/projects/TownProjectRules.class": {
+    "Opens at town level \u0001": "Liberado no nível \u0001 da cidade"
+  },
+  "com/hexvane/aetherhaven/prop/AetherhavenPackagePropInteraction.class": {
+    "Packaging wand: turn the looked-at prop back into a held item.": "Varinha de empacotamento: transforma o objeto selecionado novamente em um item carregável."
+  },
+  "com/hexvane/aetherhaven/purification/PurificationPowderUseInteraction.class": {
+    "Removes a nearby Hytale spawn beacon or spawn marker entity, consuming one powder from the hand.": "Remove um sinalizador ou marcador de surgimento próximo e consome um pó da mão."
+  },
+  "com/hexvane/aetherhaven/quest/CoreVillagerHousing.class": {
+    "With a place in town, \u0001 needs a home. Build a house or assign a room in an existing one, then return to them.": "Agora que tem lugar na cidade, \u0001 precisa de um lar. Construa uma casa ou atribua um quarto existente e depois volte para falar com o morador."
+  },
+  "com/hexvane/aetherhaven/quest/data/QuestDefinition.class": {
+    "No description for this quest yet.": "Esta missão ainda não possui descrição."
+  },
+  "com/hexvane/aetherhaven/reputation/VillagerReputationService.class": {
+    "This reward does not match this villager's role.": "Esta recompensa não corresponde à função deste aldeão."
+  },
+  "com/hexvane/aetherhaven/rescue/HalloweenRescueEncounters.class": {
+    "Jack is already waiting at \u0001, \u0001, \u0001 in \u0001. Visit him to finish the rescue.": "Jack já está esperando em \u0001, \u0001, \u0001, no mundo \u0001. Encontre-o para concluir o resgate."
+  },
+  "com/hexvane/aetherhaven/rootremover/RootRemoverUseInteraction.class": {
+    "Clears underground trunk and root wood from a clicked tree, consuming one root remover.": "Remove o tronco e as raízes subterrâneas da árvore selecionada, consumindo um removedor de raízes."
+  },
+  "com/hexvane/aetherhaven/rts/RtsCommandService.class": {
+    "RTS command mode not active": "Modo de comando RTS inativo"
+  },
+  "com/hexvane/aetherhaven/rts/RtsStanceCycleInteraction.class": {
+    "RTS stance banner: cycle combat stance and apply to selected guards.": "Estandarte de postura RTS: alterna a postura de combate dos guardas selecionados."
+  },
+  "com/hexvane/aetherhaven/scaffold/ScaffoldStackPlaceInteraction.class": {
+    "Places a block; scaffold stacks extend toward the top column cell.": "Coloca um bloco; pilhas de andaimes se estendem até o topo da coluna."
+  },
+  "com/hexvane/aetherhaven/shop/ShopSafeUseInteraction.class": {
+    "Player shop safe: collect stored sale earnings.": "Cofre da loja do jogador: recolha os ganhos armazenados das vendas."
+  },
+  "com/hexvane/aetherhaven/shopspot/ShopSpotUseInteraction.class": {
+    "Shop spot: use opens the buy UI, or lists on player spots when holding an item.": "Ponto de loja: abre a tela de compra ou anuncia o item segurado em lojas de jogadores."
+  },
+  "com/hexvane/aetherhaven/stables/mount/MountWhistleInteraction.class": {
+    "Calls the player's owned mount of the type whose whistle is held.": "Chama a montaria do jogador correspondente ao apito segurado."
+  },
+  "com/hexvane/aetherhaven/tenancy/StockChestUseInteraction.class": {
+    "Shops for rent: the tenant's Stock Chest.": "Lojas para alugar: baú de estoque do inquilino."
+  },
+  "com/hexvane/aetherhaven/tenancy/TenancyHooks.class": {
+    "Your goods from a shop in a town that is gone": "Seus produtos de uma loja em uma cidade que não existe mais"
+  },
+  "com/hexvane/aetherhaven/tenancy/TenancyReturns.class": {
+    "your shop": "sua loja",
+    "Your goods from \u0001": "Seus produtos de \u0001"
+  },
+  "com/hexvane/aetherhaven/town/TownManager.class": {
+    "That town name is already used in this world.": "Esse nome de cidade já está em uso neste mundo."
+  },
+  "com/hexvane/aetherhaven/town/WorkplacePlotAssignment.class": {
+    "Plot is not ready.": "O lote não está pronto.",
+    "This building is not a workplace.": "Esta construção não é um local de trabalho.",
+    "This villager must stay assigned to the building.": "Este aldeão precisa permanecer atribuído à construção.",
+    "Assign another worker before removing this one.": "Atribua outro trabalhador antes de remover este.",
+    "Villager not found.": "Aldeão não encontrado.",
+    "No job role maps to this workplace.": "Nenhuma profissão corresponde a este local de trabalho.",
+    "That villager does not work at this building type.": "Esse aldeão não trabalha neste tipo de construção.",
+    "That villager is not in this town.": "Esse aldeão não pertence a esta cidade.",
+    "This villager's town level or building requirements are not met.": "O nível da cidade ou os requisitos da construção para este aldeão não foram atendidos.",
+    "No bard work station found on this plot.": "Nenhuma estação de trabalho de bardo foi encontrada neste lote.",
+    "No work station found on this plot.": "Nenhuma estação de trabalho foi encontrada neste lote.",
+    "Your town needs \u0001 more food points.": "Sua cidade precisa de mais \u0001 pontos de alimento."
+  },
+  "com/hexvane/aetherhaven/townsfolk/TownsfolkCreatorDraft.class": {
+    "Choose a gender and race.": "Escolha gênero e raça.",
+    "Choose a voice.": "Escolha uma voz.",
+    "You have spent too many attribute points. Lower an attribute to refund points.": "Você gastou pontos de atributo demais. Reduza um atributo para recuperar pontos.",
+    "You have spent too many skill points. Lower a skill to refund points.": "Você gastou pontos de habilidade demais. Reduza uma habilidade para recuperar pontos.",
+    "A starting score is outside its allowed range.": "Um valor inicial está fora do intervalo permitido.",
+    "Choose available items in amounts from 1 to 64.": "Escolha itens disponíveis em quantidades de 1 a 64."
+  },
+  "com/hexvane/aetherhaven/transfer/SaveContentTransfer.class": {
+    "Choose another local save": "Escolha outro mundo local"
+  },
+  "com/hexvane/aetherhaven/villagercosmetic/VillagerCosmeticUnlockUseInteraction.class": {
+    "Unlocks a villager cosmetic for the player's town, consuming the item on success.": "Libera um cosmético de aldeão para a cidade do jogador e consome o item ao concluir."
+  },
+  "com/hexvane/aetherhaven/warehouse/WarehouseBootstrap.class": {
+    "Use this ledger inside a town where you can access a resident Warehouse Manager's storage.": "Use este livro em uma cidade onde você tenha acesso ao armazenamento de um Gerente de Armazém residente.",
+    "Place this block inside your town's borders.": "Coloque este bloco dentro dos limites da sua cidade.",
+    "You need permission to open this town's storage.": "Você precisa de permissão para abrir o armazenamento desta cidade.",
+    "Create a Jewelry Crafting workplace around this bench to plan tasks.": "Crie um local de trabalho de Joalheria ao redor desta bancada para planejar tarefas."
+  },
+  "com/hexvane/aetherhaven/workplace/BuildingUpgradeTree.class": {
+    "Workplace slot \u0001": "Espaço de trabalho \u0001",
+    "Each harvest gives \u0001 plants, with more petals to match.": "Cada colheita rende \u0001 plantas, com mais pétalas na mesma proporção.",
+    "The Conservatory holds \u0001 times as much of every plant and petal.": "O Conservatório armazena \u0001 vezes mais de cada planta e pétala.",
+    "Irienne tends \u0001 Scarecrow fields beside the farm's own field. She shares her day between all her fields.": "Irienne cuida de \u0001 campos de Espantalho além do campo da fazenda, dividindo o dia entre todos eles.",
+    "Every Scarecrow field reaches \u0001 blocks from its Scarecrow in each direction, up from \u0001.": "Cada campo de Espantalho alcança \u0001 blocos em cada direção, em vez de \u0001.",
+    "Each watering wets every planned cell within \u0001 blocks of Irienne.": "Cada rega molha todas as células planejadas em um raio de \u0001 blocos de Irienne.",
+    "A harvest gives its seed back \u0001 times in 100, up from \u0001.": "Uma colheita devolve a semente \u0001 vezes a cada 100, em vez de \u0001.",
+    "The Almanac favours \u0001 crops each week, up from \u0001.": "O Almanaque favorece \u0001 cultivos por semana, em vez de \u0001.",
+    "The Almanac shows \u0001 weeks of favoured crops, a whole season, so you can plan ahead.": "O Almanaque mostra \u0001 semanas de cultivos favorecidos — uma estação inteira — para você planejar com antecedência."
+  },
+  "com/hexvane/aetherhaven/workplace/ExcavationFittings.class": {
+    "General storage at the Warehouse Ledger Desk": "Armazenamento geral na Mesa de Registros do Armazém",
+    "Not used. Town storage has \u0001.": "Não utilizado. O armazenamento da cidade possui \u0001.",
+    "Needs \u0001. Town storage has \u0001.": "Precisa de \u0001. O armazenamento da cidade possui \u0001.",
+    "Digging is done. Waiting for \u0001 \u0001: town storage has \u0001.\u0001 Put them in General storage at the Warehouse Ledger Desk.": "A escavação terminou. Aguardando \u0001 \u0001; o armazenamento da cidade possui \u0001.\u0001 Coloque-os no armazenamento geral da Mesa de Registros do Armazém.",
+    "Digging is done. Still to fit: \u0001. Miners take them from General storage at the Warehouse Ledger Desk.": "A escavação terminou. Ainda falta instalar: \u0001. Os mineiros retiram os materiais do armazenamento geral da Mesa de Registros do Armazém.",
+    "\u0001 at \u0001, \u0001, \u0001 is in the way\u0001. Miners dig the rest of the tunnel and finish here once it is gone.": "\u0001 em \u0001, \u0001, \u0001 está bloqueando o caminho\u0001. Os mineiros escavam o restante do túnel e terminam aqui quando o obstáculo for removido."
+  },
+  "com/hexvane/aetherhaven/workplace/ExcavationPlan$Layout.class": {
+    "A level passage three blocks wide and three high.": "Uma passagem plana com três blocos de largura e três de altura.",
+    "A level main passage with two side passages. The wider workplace is set for you.": "Uma passagem principal plana com duas passagens laterais. O local de trabalho mais amplo é configurado automaticamente.",
+    "Rise one block every four rows, up to two blocks above the entrance.": "Sobe um bloco a cada quatro fileiras, até dois blocos acima da entrada.",
+    "Descend one block every four rows, up to two blocks below the entrance.": "Desce um bloco a cada quatro fileiras, até dois blocos abaixo da entrada.",
+    "Rise seven blocks to a separate floor. At least nine blocks long.": "Sobe sete blocos até um andar separado. Comprimento mínimo de nove blocos.",
+    "Descend seven blocks to a separate floor. At least nine blocks long.": "Desce sete blocos até um andar separado. Comprimento mínimo de nove blocos.",
+    "A room nine blocks wide, nine long and five high. The entrance is centered on its near wall.": "Uma sala com nove blocos de largura, nove de comprimento e cinco de altura. A entrada fica centralizada na parede mais próxima."
+  },
+  "com/hexvane/aetherhaven/workplace/ExcavationPlan.class": {
+    "A miner worked on this tunnel while the page was open. Choose the same button again.": "Um mineiro trabalhou neste túnel enquanto a página estava aberta. Selecione o mesmo botão novamente.",
+    "Let the Apprentice deliver the collected material first.": "Deixe o Aprendiz entregar primeiro o material coletado.",
+    "Choose a tunnel with blocks left to excavate.": "Escolha um túnel que ainda tenha blocos para escavar.",
+    "This tunnel could not be read. Choose its start on the map again.": "Não foi possível ler este túnel. Escolha novamente o início dele no mapa."
+  },
+  "com/hexvane/aetherhaven/workplace/MineshaftMap.class": {
+    "Another passage is in the way": "Outra passagem está no caminho",
+    "Start a branch here": "Iniciar uma ramificação aqui",
+    "Choose a passage or the square just beyond its end.": "Escolha uma passagem ou o quadrado logo após o fim dela.",
+    "\u0001. Choose a square beside or beyond \u0001": "\u0001. Escolha um quadrado ao lado ou depois de \u0001"
+  },
+  "com/hexvane/aetherhaven/workplace/MineshaftSelection.class": {
+    "Choose a tunnel layout.": "Escolha o formato do túnel.",
+    "Choose a digging direction.": "Escolha a direção da escavação.",
+    "Choose a tunnel entrance.": "Escolha a entrada do túnel.",
+    "Choose a valid workplace.": "Escolha um local de trabalho válido.",
+    "This workplace has no clear mineshaft entrance.": "Este local de trabalho não possui uma entrada livre para a mina.",
+    "This tunnel is too high or too low in the world.": "Este túnel está alto ou baixo demais no mundo.",
+    "This tunnel would extend beyond the world coordinates.": "Este túnel ultrapassaria os limites do mundo.",
+    "Choose a tunnel length from 3 to \u0001 blocks.": "Escolha um comprimento de túnel entre 3 e \u0001 blocos."
+  },
+  "com/hexvane/aetherhaven/workplace/WorkplaceEquipment$Snapshot.class": {
+    "Needs \u0001 tier \u0001 inside the workplace.": "Precisa de \u0001 de nível \u0001 dentro do local de trabalho."
+  },
+  "com/hexvane/aetherhaven/workplace/WorkplaceNativeBench$Outcome.class": {
+    "You need permission to manage buildings in this town.": "Você precisa de permissão para administrar construções nesta cidade.",
+    "You are too far from the bench. Stand next to it and try again.": "Você está longe demais da bancada. Aproxime-se e tente novamente.",
+    "That bench is no longer part of this workplace.": "Essa bancada não faz mais parte deste local de trabalho.",
+    "That bench has no screen of its own.": "Essa bancada não possui uma tela própria.",
+    "Close the bench screen you have open, then try again.": "Feche a tela de bancada aberta e tente novamente.",
+    "The bench could not be opened. Stand next to it and try again.": "Não foi possível abrir a bancada. Aproxime-se e tente novamente."
+  }
+}

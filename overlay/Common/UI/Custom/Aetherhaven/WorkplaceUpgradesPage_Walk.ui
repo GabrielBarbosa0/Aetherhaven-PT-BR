@@ -270,7 +270,7 @@ $C.@PageOverlay {
           Anchor: (Left: 0, Top: 30, Right: 0, Height: 22);
           Style: @TmTitle;
           HitTestVisible: false;
-          Text: "CONSTRUÇÃO DE UPGRADES";
+          Text: "MELHORIAS DA CONSTRUÇÃO";
         }
         Label #Summary {
           Anchor: (Left: 100, Top: 92, Width: 1060, Height: 20);
@@ -282,7 +282,7 @@ $C.@PageOverlay {
           TextButton #Workplaces {
             Style: @AfSel132x30;
             Anchor: (Right: 10, Width: 132, Height: 30);
-            Text: "Locais de trabalho";
+            Text: "Locais";
   Padding: (Bottom: 6);
 }
           TextButton #Production {
@@ -464,7 +464,7 @@ $C.@PageOverlay {
           TextButton #Purchase {
             Style: @WPrimary;
             Anchor: (Height: 44);
-            Text: "UNLOCK";
+            Text: "DESBLOQUEAR";
           }
         }
         Group {

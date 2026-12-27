@@ -5,7 +5,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   #Title { Label { Text: "LIVRO DE PADRÃO DO TOBIN"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 24);
    Group { LayoutMode: Left; Anchor: (Height: 26);
-    Label #Summary { Text: "PATTERNS"; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 16, RenderBold: true, TextColor: #dec68d); }
+    Label #Summary { Text: "MOLDES"; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 16, RenderBold: true, TextColor: #dec68d); }
     Label #Goal { Anchor: (Width: 560); Style: (...$C.@DefaultLabelStyle, FontSize: 13, HorizontalAlignment: End, TextColor: #b7c9bb); }
    }
    Label #Intro { Text: "Mostra ao Tobin um adereço uma vez e ele mantém o padrão para toda a cidade. Ele pode então construir mais a partir de materiais simples. Não é necessário ouro."; Anchor: (Height: 44, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true); }
@@ -29,12 +29,12 @@ $C.@PageOverlay { LayoutMode: Middle;
      Group #Costs { LayoutMode: Top; Anchor: (Height: 100); }
      Label #PropTime { Anchor: (Height: 40); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, TextColor: #b7c9bb); }
      $C.@TextButton #Commission { Text: "Comissão"; Anchor: (Height: 40, Bottom: 8); }
-     $C.@SecondaryTextButton #Salvage { Text: "Salvage um para materiais"; Anchor: (Height: 36); }
+     $C.@SecondaryTextButton #Salvage { Text: "Reciclar um para obter materiais"; Anchor: (Height: 36); }
     }
    }
    Group { LayoutMode: Left; Anchor: (Height: 22);
-    Label #BenchTitle { Text: "NO BENCH"; Anchor: (Width: 290); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); }
-    Label #ShelfTitle { Text: "FINAL E À ESPERANÇA"; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); }
+    Label #BenchTitle { Text: "NA BANCADA"; Anchor: (Width: 290); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); }
+    Label #ShelfTitle { Text: "PRONTOS E AGUARDANDO"; FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #dec68d); }
    }
    Group { LayoutMode: Left; Anchor: (Height: 82, Bottom: 6); Background: $T.@Panel; Padding: (Full: 10);
     Group #Bench { LayoutMode: Left; Anchor: (Width: 280); }
@@ -45,7 +45,7 @@ $C.@PageOverlay { LayoutMode: Middle;
    }
    $C.@ProgressBar #BenchProgress { Anchor: (Height: 12, Bottom: 10); Value: 0.0; }
    Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 8);
-    $C.@TextButton #Learn { Text: "Mostrar Tobin os adereços que carrega"; FlexWeight: 1; Anchor: (Right: 10); }
+    $C.@TextButton #Learn { Text: "Mostrar itens"; FlexWeight: 1; Anchor: (Right: 10); }
     $C.@SecondaryTextButton #Refresh { Text: "Atualizar"; Anchor: (Width: 120); }
    }
    Label #BookNote { Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #dec68d, Wrap: true); }

@@ -1,0 +1,18 @@
+{
+  "\u0001\nVocê carrega um. Mostre-o a Tobin para adicionar seu padrão.": "\u0001\nVocê possui uma. Mostre-a a Tobin para adicionar o padrão.",
+  "ESCOLHA UMA MENDA QUE VOCÊ CARREGA": "ESCOLHA UMA MUDA DO INVENTÁRIO",
+  "Requer o upgrade de compressão anterior.": "Requer a melhoria de compressão anterior.",
+  "Usa primeiro a tua mala, depois as acções da cidade.": "Usa primeiro sua mochila e depois o estoque não reservado da cidade.",
+  "Não vais levar esse adereço.": "Você não está carregando esse objeto.",
+  "Já não tens cadeados. A caixa mantém a fechadura até voltares com mais.": "Você ficou sem gazuas. A caixa permanecerá trancada até você voltar com mais.",
+  "Não tens cadeados. Craft três de uma barra de ferro e restos de linho no Town Planning Desk, ou comprá-los do Merchant.": "Você não tem gazuas. Fabrique três usando uma barra de ferro e retalhos de linho na Mesa de Planejamento Urbano, ou compre-as com o Mercador.",
+  "Não podes tirar das lojas da cidade.": "Você não pode retirar itens do estoque da cidade.",
+  "A tua aparência ainda não está pronta. Por favor, tente novamente daqui a pouco.": "Sua aparência ainda não está pronta. Tente novamente em instantes.",
+  "O teu inventário não está disponível.": "Seu inventário não está disponível.",
+  "A tua mochila está cheia. O resto fica na prateleira do Tobin.": "Sua mochila está cheia. O restante ficará na prateleira de Tobin.",
+  "aetherhaven diálogo jogador aniversário.aetherhaven.diálogo.jogador.aniversário.ingresso.\u0001": "aetherhaven_dialogue_player_birthday.aetherhaven.dialogue.player.birthday.incoming.\u0001",
+  "Éterhaven shop. aetherhaven.shop.sell.\u0001": "aetherhaven_shop.aetherhaven.shop.sell.\u0001",
+  "Aetherhaven town style.aetherhaven.townStyle.botton.\u0001": "aetherhaven_town_style.aetherhaven.townStyle.button.\u0001",
+  "Aetherhaven villager cosmetics. aetherhaven.ui.villager Wardrobe.slot.\u0001": "aetherhaven_villager_cosmetics.aetherhaven.ui.villagerWardrobe.slot.\u0001",
+  "Eterhaven local de trabalho.\u0001": "aetherhaven_workplace.aetherhaven.workplace.\u0001"
+}

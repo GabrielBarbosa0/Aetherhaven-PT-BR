@@ -732,7 +732,7 @@ $C.@PageOverlay {
               Anchor: (Height: 36);
               FlexWeight: 1;
               Padding: (Left: 12, Right: 10);
-              PlaceholderText: "Search";
+              PlaceholderText: "Buscar";
               Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
               PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
               Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));

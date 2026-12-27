@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "q_festival_square",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_festival_square",
+  "title": "Um lugar para comemorar",
+  "description": "O parque deu à cidade um lugar para sentar. Corin quer uma praça adequada em seguida, para que toda a cidade tenha um lugar para se reunir quando um festival acontecer.",
+  "assignNpcRoleId": "Aetherhaven_Innkeeper",
+  "prerequisites": {
+    "completedQuestIds": [
+      "q_park_plot"
+    ],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue o token de terreno quadrado do festival de Corin.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_festival_square.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_festival_square",
+      "text": "Estaque e construa a praça do festival.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_festival_square.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Corin e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_festival_square.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Innkeeper",
+      "amount": 16,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 18,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_festival_square.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_festival_square.description"
+}

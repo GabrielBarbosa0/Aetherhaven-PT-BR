@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "q_crystal_keeper_rescue",
+  "category": "town",
+  "title": "O Despertar de Vaelith",
+  "description": "Você libertou um antigo guardião de cristal de uma prisão de pedra.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [],
+  "rewards": [],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_crystal_keeper_rescue.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_crystal_keeper_rescue.description"
+}

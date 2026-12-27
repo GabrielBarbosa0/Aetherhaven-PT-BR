@@ -1,7 +1,7 @@
 $C = "../Common.ui";
 $T = "TownUiTheme.ui";
 Group { LayoutMode: Top; FlexWeight: 1;
-  Label { Text: "ESCOLHA UMA GEMSTONA"; Anchor: (Height: 24); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #d2bc85); }
+  Label { Text: "ESCOLHA UMA GEMA"; Anchor: (Height: 24); Style: (...$C.@DefaultLabelStyle, FontSize: 12, TextColor: #d2bc85); }
   Group #Gems { LayoutMode: Left; Anchor: (Height: 64, Bottom: 10); }
   Group { LayoutMode: Left; Anchor: (Height: 38, Bottom: 10);
     $C.@SecondaryTextButton #Silver { Text: "Prata"; FlexWeight: 1; Anchor: (Right: 5); Padding: (Horizontal: 5); }

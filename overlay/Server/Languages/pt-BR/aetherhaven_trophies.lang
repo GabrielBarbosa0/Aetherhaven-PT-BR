@@ -24,3 +24,7 @@ museum.hint.treeClimbing = Esteja em sua cidade durante o Festival de Escalada d
 museum.hint.wintertide = Esteja em sua cidade durante Wintertide no inverno.
 toast.awarded = Uma lembrança do {festival}: {item}
 toast.waiting = O teu troféu do festival está à tua espera. Arranje espaço na sua mochila e ela vai encontrá-lo.
+
+# Chaves finais revisadas manualmente
+museum.wing.name=Troféus de Festivais
+museum.wing.description=Uma lembrança de cada festival do ano, conquistada ao participar com a sua cidade.

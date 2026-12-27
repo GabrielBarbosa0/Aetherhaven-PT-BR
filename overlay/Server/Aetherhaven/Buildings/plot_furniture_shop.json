@@ -1,0 +1,162 @@
+{
+  "id": "plot_furniture_shop",
+  "displayName": "Furniture Shop",
+  "description": "Uma loja para vender adereços de decoração.",
+  "prefabPath": "Furniture_Shop.prefab.json",
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Furniture_Shop",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "rotationYaw": "None",
+  "selfBuildGameDays": 1.0,
+  "treasuryGoldCoinCost": 45,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 500
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 150
+    }
+  ],
+  "pois": [
+    {
+      "localX": 3,
+      "localY": 0,
+      "localZ": -3,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 13.340096
+    },
+    {
+      "localX": 6,
+      "localY": 0,
+      "localZ": -2,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -103.56948
+    },
+    {
+      "localX": 4,
+      "localY": 0,
+      "localZ": 0,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -152.09903
+    },
+    {
+      "localX": -2,
+      "localY": 0,
+      "localZ": -1,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 120.267105
+    },
+    {
+      "localX": 2,
+      "localY": 0,
+      "localZ": -3,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -7.7671356
+    },
+    {
+      "localX": 5,
+      "localY": 0,
+      "localZ": -1,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -110.2873
+    },
+    {
+      "localX": 2,
+      "localY": 0,
+      "localZ": 0,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 165.18715
+    },
+    {
+      "localX": -2,
+      "localY": 0,
+      "localZ": -3,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Cloth_Block_Wool_Green",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 140.61378
+    },
+    {
+      "localX": -5,
+      "localY": 1,
+      "localZ": -2,
+      "tags": [
+        "workActivity:read",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "furniture_merchant",
+      "interactionTargetYawDegrees": -92.6091
+    }
+  ],
+  "managementBlockLocalPos": [
+    -6,
+    2,
+    -3
+  ],
+  "touristDestination": true,
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_furniture_shop.displayName",
+  "styleId": "core",
+  "frontFacing": "South",
+  "tags": [
+    "shop",
+    "work"
+  ],
+  "boundsLocal": {
+    "min": [
+      -8,
+      0,
+      -6
+    ],
+    "max": [
+      9,
+      10,
+      7
+    ]
+  }
+}

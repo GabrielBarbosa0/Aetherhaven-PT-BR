@@ -497,7 +497,7 @@ $C.@PageOverlay {
           TextButton #Unequip {
             Style: @WGhost;
             Anchor: (Left: 24, Top: 474, Right: 24, Height: 34);
-            Text: "Kit de devoluções";
+            Text: "Devolver kit";
           }
         }
         Group {

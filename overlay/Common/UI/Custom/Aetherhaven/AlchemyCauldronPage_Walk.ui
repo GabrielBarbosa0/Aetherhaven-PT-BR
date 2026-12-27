@@ -295,7 +295,7 @@ $C.@PageOverlay {
           Anchor: (Left: 0, Top: 31, Right: 0, Height: 22);
           Style: @TmTitle;
           HitTestVisible: false;
-          Text: "CAULDRON DO ALQUEMISTA";
+          Text: "CALDEIRÃO DO ALQUIMISTA";
         }
         Group #Draft {
           Anchor: (Left: 18, Top: 18, Width: 1220, Height: 820);
@@ -303,7 +303,7 @@ $C.@PageOverlay {
             Anchor: (Left: 32, Top: 50, Width: 96, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2.5, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "LABORATORY";
+            Text: "LABORATÓRIO";
           }
           Label #SumLab {
             Anchor: (Left: 32, Top: 62, Width: 110, Height: 28);
@@ -315,7 +315,7 @@ $C.@PageOverlay {
             Anchor: (Left: 150, Top: 50, Width: 70, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2.5, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "MASTERY";
+            Text: "MAESTRIA";
           }
           Label #SumMastery {
             Anchor: (Left: 150, Top: 62, Width: 30, Height: 28);
@@ -333,7 +333,7 @@ $C.@PageOverlay {
             Anchor: (Left: 250, Top: 50, Width: 144, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2.5, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "SLOTS INGREDIENTES";
+            Text: "ESPAÇOS DE INGREDIENTES";
           }
           Label #SumSlots {
             Anchor: (Left: 250, Top: 62, Width: 30, Height: 28);
@@ -356,7 +356,7 @@ $C.@PageOverlay {
           TextButton #Refresh {
             Style: TextButtonStyle(Default: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #beb08c, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Hovered: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Pressed: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #d6b46a, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Disabled: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #6d6658, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Sounds: $Sounds.@ButtonsLight);
             Anchor: (Left: 1129, Top: 56, Width: 59, Height: 24);
-            Text: "REFRESH";
+            Text: "ATUALIZAR";
             TextTooltipStyle: $C.@DefaultTextTooltipStyle;
           }
           Group {
@@ -367,7 +367,7 @@ $C.@PageOverlay {
           TextButton #Upgrades {
             Style: TextButtonStyle(Default: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #beb08c, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Hovered: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Pressed: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #d6b46a, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Disabled: (Background: #000000(0), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #6d6658, HorizontalAlignment: End, VerticalAlignment: Center, LetterSpacing: 1.8)), Sounds: $Sounds.@ButtonsLight);
             Anchor: (Left: 950, Top: 56, Width: 138, Height: 24);
-            Text: "CONSTRUÇÃO DE UPGRADES";
+            Text: "MELHORIAS";
             TextTooltipStyle: $C.@DefaultTextTooltipStyle;
           }
           Group {
@@ -427,7 +427,7 @@ $C.@PageOverlay {
             Anchor: (Left: 80, Top: 128, Width: 200, Height: 21);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 11, RenderBold: true, TextColor: #96896c, LetterSpacing: 3, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "INGREDIENTS";
+            Text: "INGREDIENTES";
           }
           Group {
             Anchor: (Left: 44, Top: 159, Width: 224, Height: 3);
@@ -479,7 +479,7 @@ $C.@PageOverlay {
             Anchor: (Left: 368, Top: 128, Width: 200, Height: 21);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 11, RenderBold: true, TextColor: #96896c, LetterSpacing: 3, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "BREW";
+            Text: "PREPARAR";
           }
           Group {
             Anchor: (Left: 332, Top: 159, Width: 588, Height: 3);
@@ -499,7 +499,7 @@ $C.@PageOverlay {
               Anchor: (Left: 15, Top: 6, Width: 90, Height: 17);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #d98a4e, LetterSpacing: 2, HorizontalAlignment: Center, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "HOTTER";
+              Text: "MAIS QUENTE";
             }
           }
           Group #HotterOff {
@@ -514,7 +514,7 @@ $C.@PageOverlay {
               Anchor: (Left: 15, Top: 6, Width: 90, Height: 17);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2, HorizontalAlignment: Center, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "HOTTER";
+              Text: "MAIS QUENTE";
             }
           }
           Group #CoolerOn {
@@ -530,7 +530,7 @@ $C.@PageOverlay {
               Anchor: (Left: 15, Top: 6, Width: 90, Height: 17);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2, HorizontalAlignment: Center, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "COOLER";
+              Text: "MAIS FRIO";
             }
           }
           Group #CoolerOff {
@@ -545,20 +545,20 @@ $C.@PageOverlay {
               Anchor: (Left: 15, Top: 6, Width: 90, Height: 17);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2, HorizontalAlignment: Center, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "COOLER";
+              Text: "MAIS FRIO";
             }
           }
           Label {
             Anchor: (Left: 378, Top: 194, Width: 60, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #d98a4e, LetterSpacing: 2, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "HOT";
+            Text: "QUENTE";
           }
           Label {
             Anchor: (Left: 378, Top: 534, Width: 60, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "COLD";
+            Text: "FRIO";
           }
           Group #Gauge {
             Anchor: (Left: 360, Top: 214, Width: 96, Height: 316);
@@ -876,7 +876,7 @@ $C.@PageOverlay {
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 8, RenderBold: true, TextColor: #96896c(0.55), LetterSpacing: 1.5, HorizontalAlignment: End, VerticalAlignment: Center);
               HitTestVisible: false;
               Visible: false;
-              Text: "WAS";
+              Text: "ERA";
             }
             Label #TagNext {
               Anchor: (Left: 0, Bottom: 100, Width: 42, Height: 16);
@@ -890,7 +890,7 @@ $C.@PageOverlay {
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 8, RenderBold: true, TextColor: #f3e5c5, LetterSpacing: 1.5, HorizontalAlignment: End, VerticalAlignment: Center);
               HitTestVisible: false;
               Visible: false;
-              Text: "YOU";
+              Text: "VOCÊ";
             }
             Group #TagWasTick {
               Anchor: (Left: 45, Bottom: 100, Width: 19, Height: 1);
@@ -950,7 +950,7 @@ $C.@PageOverlay {
             Anchor: (Left: 600, Top: 228, Width: 76, Height: 28);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #96896c, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "Stoke";
+            Text: "Avivar";
           }
           Label #SleepStokeNote {
             Anchor: (Left: 600, Top: 254, Width: 76, Height: 23);
@@ -1061,7 +1061,7 @@ $C.@PageOverlay {
               Anchor: (Left: 100, Top: 38, Width: 76, Height: 28);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: Start, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "Stoke";
+              Text: "Avivar";
             }
             Label #StokeNote {
               Anchor: (Left: 100, Top: 64, Width: 76, Height: 23);
@@ -1326,7 +1326,7 @@ $C.@PageOverlay {
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 10, RenderBold: true, TextColor: #d6b46a, LetterSpacing: 3, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
             Visible: false;
-            Text: "BREWING";
+            Text: "PREPARANDO";
           }
           Label #StageEyeQ {
             Anchor: (Left: 700, Top: 420, Width: 220, Height: 23);
@@ -1674,7 +1674,7 @@ $C.@PageOverlay {
               Anchor: (Left: 0, Top: 5, Width: 68, Height: 12);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 7, RenderBold: true, TextColor: #8fd18f, LetterSpacing: 1, HorizontalAlignment: Center, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "GREAT";
+              Text: "ÓTIMO";
             }
           }
           Group #TickPerfect {
@@ -1690,7 +1690,7 @@ $C.@PageOverlay {
               Anchor: (Left: 0, Top: 5, Width: 68, Height: 12);
               Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 7, RenderBold: true, TextColor: #d6b46a, LetterSpacing: 1, HorizontalAlignment: Center, VerticalAlignment: Center);
               HitTestVisible: false;
-              Text: "PERFECT";
+              Text: "PERFEITO";
             }
           }
           Label #BrewCount {
@@ -1704,7 +1704,7 @@ $C.@PageOverlay {
             TextButton #Start {
               Style: TextButtonStyle(Default: (Background: PatchStyle(TexturePath: "AetherWalk/ShopBtn.png", Border: 8, Color: #e8d39a), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: Center, VerticalAlignment: Center)), Hovered: (Background: PatchStyle(TexturePath: "AetherWalk/ShopBtn.png", Border: 8, Color: #ffffff), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center)), Pressed: (Background: PatchStyle(TexturePath: "AetherWalk/ShopBtn.png", Border: 8, Color: #ffffff), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: Center, VerticalAlignment: Center)), Disabled: (Background: PatchStyle(TexturePath: "AetherWalk/ShopBtn.png", Border: 8, Color: #8a7f6a), LabelStyle: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #6d6658, HorizontalAlignment: Center, VerticalAlignment: Center)), Sounds: $Sounds.@ButtonsLight);
               Anchor: (Full: 0);
-              Text: "Comece a preparar";
+              Text: "Preparar";
             }
           }
           Group {
@@ -1772,7 +1772,7 @@ $C.@PageOverlay {
             Anchor: (Left: 1012, Top: 128, Width: 200, Height: 21);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 11, RenderBold: true, TextColor: #96896c, LetterSpacing: 3, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "BOTTLE";
+            Text: "FRASCO";
           }
           Group {
             Anchor: (Left: 976, Top: 159, Width: 204, Height: 3);
@@ -1865,7 +1865,7 @@ $C.@PageOverlay {
             Anchor: (Left: 1064, Top: 187, Width: 80, Height: 23);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 12, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "Flask 1 de 1";
+            Text: "Frasco 1 de 1";
           }
           Label #FlaskCharges {
             Anchor: (Left: 1064, Top: 226, Width: 80, Height: 17);
@@ -2107,7 +2107,7 @@ $C.@PageOverlay {
             Anchor: (Left: 980, Top: 280, Width: 69, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #96896c, LetterSpacing: 2.5, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "QUALITY";
+            Text: "QUALIDADE";
           }
           Group {
             Anchor: (Left: 1002, Top: 325, Width: 156, Height: 2);
@@ -2147,7 +2147,7 @@ $C.@PageOverlay {
             Anchor: (Left: 962, Top: 340, Width: 80, Height: 15);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 8, RenderBold: true, TextColor: #beb08c, LetterSpacing: 1.5, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "GOOD";
+            Text: "BOM";
           }
           Group #LadGreatOff {
             Anchor: (Left: 1072, Top: 318, Width: 16, Height: 16);
@@ -2170,7 +2170,7 @@ $C.@PageOverlay {
             Anchor: (Left: 1040, Top: 340, Width: 80, Height: 15);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 8, RenderBold: true, TextColor: #96896c, LetterSpacing: 1.5, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "GREAT";
+            Text: "ÓTIMO";
           }
           Label #LadGreatSub {
             Anchor: (Left: 1040, Top: 352, Width: 80, Height: 15);
@@ -2199,7 +2199,7 @@ $C.@PageOverlay {
             Anchor: (Left: 1118, Top: 340, Width: 80, Height: 15);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 8, RenderBold: true, TextColor: #96896c, LetterSpacing: 1.5, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "PERFECT";
+            Text: "PERFEITO";
           }
           Label #LadPerfectSub {
             Anchor: (Left: 1118, Top: 352, Width: 80, Height: 15);
@@ -2261,7 +2261,7 @@ $C.@PageOverlay {
             Anchor: (Left: 985, Top: 446, Width: 190, Height: 28);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 15, RenderBold: true, TextColor: #f3e5c5, HorizontalAlignment: Center, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "Frasco de enchimento";
+            Text: "Encher frasco";
           }
           TextButton #Brew {
             Style: TextButtonStyle(Default: (Background: #000000(0), LabelStyle: (FontSize: 6, TextColor: #ffffff(0.01))), Hovered: (Background: #ffffff(0.06), LabelStyle: (FontSize: 6, TextColor: #ffffff(0.01))), Pressed: (Background: #ffffff(0.1), LabelStyle: (FontSize: 6, TextColor: #ffffff(0.01))), Disabled: (Background: #000000(0), LabelStyle: (FontSize: 6, TextColor: #ffffff(0.01))), Sounds: $Sounds.@ButtonsLight);
@@ -2306,7 +2306,7 @@ $C.@PageOverlay {
             Anchor: (Left: 1000, Top: 624, Width: 127, Height: 17);
             Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 9, RenderBold: true, TextColor: #beb08c, LetterSpacing: 2.5, HorizontalAlignment: Start, VerticalAlignment: Center);
             HitTestVisible: false;
-            Text: "FLASK UPGRADES";
+            Text: "MELHORIAS DO FRASCO";
           }
           ItemIcon #LeatherIcon {
             Anchor: (Left: 980, Top: 651, Width: 34, Height: 34);

@@ -412,12 +412,12 @@ $C.@PageOverlay { LayoutMode: Middle;
   }
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
- Label { Visible: false; Text: "MINESHAFT"; Style: @TmTitle; } 
+ Label { Visible: false; Text: "MINA"; Style: @TmTitle; }
   }
   Group { Anchor: (Left: 0, Right: 0, Top: $C.@TitleHeight, Bottom: 0); Padding: (Horizontal: 36, Top: 10, Bottom: 32);
   Group { LayoutMode: Top; Padding: (Full: 24);
    Label #SiteName { Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 19, RenderBold: true, TextColor: #d6b46a); }
-   Label { Text: "Use o modo MineShaft Plan da equipe de construção para escolher o solo em frente à rocha. Defina a direcção e o comprimento, depois reveja o túnel aqui. A escavação começa um quarteirão à frente daquele terreno. Você pode planejar através de rocha sólida sem chegar ao extremo."; Anchor: (Height: 72, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
+   Label { Text: "Use o modo Planejar mina da equipe de construção para escolher o terreno diante da rocha. Defina a direção e o comprimento e depois revise o túnel aqui. A escavação começa um bloco à frente desse terreno. É possível planejar através de rocha sólida sem alcançar a extremidade."; Anchor: (Height: 72, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
    Label #LayoutDescription { Anchor: (Height: 44, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true); }
    Group { LayoutMode: Left; Anchor: (Height: 200, Bottom: 12);
     Group { LayoutMode: Top; Anchor: (Width: 410, Right: 18);
@@ -434,27 +434,27 @@ $C.@PageOverlay { LayoutMode: Middle;
    }
    Group { LayoutMode: Left; Anchor: (Height: 38, Bottom: 10);
     TextButton #Entrance {
-  Style: @WGhostS2; Text: "Direcção e comprimento"; FlexWeight: 1; Anchor: (Right: 10); }
+  Style: @WGhostS2; Text: "Definir trajeto"; FlexWeight: 1; Anchor: (Right: 10); }
     TextButton #Layout {
   Style: @WGhostS2; Text: "Reto"; Anchor: (Width: 140, Right: 10); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Mude a forma, direção ou comprimento do mesmo chão de entrada."; }
     TextButton #Refresh {
-  Style: @WGhostS2; Text: "Reveja o terreno"; Anchor: (Width: 170, Right: 10); }
+  Style: @WGhostS2; Text: "Revisar"; Anchor: (Width: 170, Right: 10); }
     TextButton #Station {
-  Style: @WGhostS2; Text: "Estação de atualização"; Anchor: (Width: 170); }
+  Style: @WGhostS2; Text: "Melhorias"; Anchor: (Width: 170); }
    }
    Group { LayoutMode: Left; Anchor: (Height: 44, Bottom: 8);
     TextButton #Fittings {
   Style: @WGhost; Text: "Sem acessórios"; Anchor: (Width: 230, Right: 14); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Escolha suportes opcionais e tochas. A alteração desta revisão não altera a ordem de execução."; }
     TextButton #SetStart {
-  Style: @WGhost; Text: "Escolher novo início"; Anchor: (Width: 210, Right: 14); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Segure uma equipe de construção e, em seguida, escolha novo terreno de entrada. Seu plano salvo permanece inalterado até que você salve."; }
+  Style: @WGhost; Text: "Novo início"; Anchor: (Width: 210, Right: 14); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Segure uma equipe de construção e, em seguida, escolha novo terreno de entrada. Seu plano salvo permanece inalterado até que você salve."; }
     Label #FittingsCost { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
    }
    Label #Status { Anchor: (Height: 44, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true, TextColor: #d6b46a); }
    Group { LayoutMode: Left; Anchor: (Height: 38, Bottom: 12);
     TextButton #Start {
-  Style: @WPrimary; Text: "Iniciar túnel revisado"; FlexWeight: 1; Anchor: (Right: 12); }
+  Style: @WPrimary; Text: "Iniciar túnel"; FlexWeight: 1; Anchor: (Right: 12); }
     TextButton #Pause {
-  Style: @WGhost; Text: "Pausar o túnel salvo"; Anchor: (Width: 250); }
+  Style: @WGhost; Text: "Pausar túnel"; Anchor: (Width: 250); }
    }
    Label { Text: "Começando remove permanentemente a rocha revisada como os Aprendizes funcionam. Os andares ficam. Excluem-se terrenos de construção e mobiliário. Nenhum progresso de túnel acontece sem um trabalhador. O armazenamento total das minas pausa a escavação."; Anchor: (Height: 44); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #beb08c); }
   

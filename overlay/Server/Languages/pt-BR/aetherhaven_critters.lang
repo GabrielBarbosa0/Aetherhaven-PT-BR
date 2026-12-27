@@ -45,3 +45,7 @@ museum.hint.rabbit = Prados abertos e prados.
 museum.hint.snailFrost = Terra fria e nevada no norte congelado.
 museum.hint.sparrow = Campos e prados, muitas vezes perto das cidades.
 museum.hint.squirrel = Debaixo das árvores de florestas temperadas.
+
+# Chaves finais revisadas manualmente
+museum.wing.name=Viveiro
+museum.wing.description=Pequenas criaturas capturadas com a Rede de Criaturas.

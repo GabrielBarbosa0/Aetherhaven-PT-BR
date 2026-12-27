@@ -20,12 +20,12 @@ $T = "TownUiTheme.ui";
 };
 $C.@PageOverlay { LayoutMode: Middle;
  $C.@DecoratedContainer { Anchor: (Width: 1220, Height: 820);
-  #Title { Label { Text: "CAULDRON DO ALQUEMISTA"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
+  #Title { Label { Text: "CALDEIRÃO DO ALQUIMISTA"; Style: (...$C.@TitleStyle, HorizontalAlignment: Center); } }
   #Content { LayoutMode: Top; Padding: (Full: 22);
    Label #Summary { Anchor: (Height: 28, Bottom: 10); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #e4c987); }
    Group { LayoutMode: Left; FlexWeight: 1;
     Group { LayoutMode: Top; Anchor: (Width: 380, Right: 16);
-     Label { Text: "INGREDIENTES & DIVULGAÇÕES"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #91b7a5); }
+     Label { Text: "INGREDIENTES E REVELAÇÕES"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #91b7a5); }
      Label #EmptyIngredients { Anchor: (Height: 58); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #9ba9aa, Wrap: true); Visible: false; }
      Group #Ingredients { LayoutMode: TopScrolling; FlexWeight: 1; ScrollbarStyle: $C.@DefaultScrollbarStyle; }
     }
@@ -68,7 +68,7 @@ $C.@PageOverlay { LayoutMode: Middle;
        Group { LayoutMode: Left; Anchor: (Height: 52);
         $C.@SecondaryTextButton #Stir { Text: "Mexa"; FlexWeight: 1; Anchor: (Right: 8, Height: 52); }
         $C.@SecondaryTextButton #Wait { Text: "Deixa-o subir"; FlexWeight: 1; Anchor: (Right: 8, Height: 52); }
-        $C.@SecondaryTextButton #Stoke { Text: "Stoke"; FlexWeight: 1; Anchor: (Height: 52); }
+        $C.@SecondaryTextButton #Stoke { Text: "Avivar"; FlexWeight: 1; Anchor: (Height: 52); }
        }
        Group { LayoutMode: Left; Anchor: (Height: 22);
         Label #StirNote { FlexWeight: 1; Anchor: (Right: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 12, HorizontalAlignment: Center, VerticalAlignment: Center, TextColor: #8fd0ff); }
@@ -77,27 +77,27 @@ $C.@PageOverlay { LayoutMode: Middle;
        }
       }
       Group #StartRow { LayoutMode: Left; Anchor: (Height: 52, Bottom: 26);
-       $C.@TextButton #Start { Text: "Comece a preparar"; FlexWeight: 1; Anchor: (Height: 52); }
+       $C.@TextButton #Start { Text: "Preparar"; FlexWeight: 1; Anchor: (Height: 52); }
       }
       Label #BrewRule { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 12, Wrap: true, HorizontalAlignment: Center, TextColor: #91b7a5); }
      }
     }
     Group { LayoutMode: Top; Anchor: (Width: 300, Left: 14);
-     Label { Text: "A SUA FLASCA"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #91b7a5); }
+     Label { Text: "SEU FRASCO"; Anchor: (Height: 26); Style: (...$C.@DefaultLabelStyle, FontSize: 13, TextColor: #91b7a5); }
      Group { LayoutMode: Left; Anchor: (Height: 64, Bottom: 6); Background: $T.@Inset; Padding: (Full: 8);
       ItemIcon #FlaskIcon { Anchor: (Width: 44, Height: 44, Top: 2, Right: 10); }
       Label #FlaskState { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 14, Wrap: true, VerticalAlignment: Center); }
      }
      $C.@SecondaryTextButton #NextFlask { Text: "Frasco seguinte"; Anchor: (Height: 34, Bottom: 10); }
-     $C.@TextButton #Brew { Text: "Frasco de enchimento"; Anchor: (Height: 52, Bottom: 4); }
+     $C.@TextButton #Brew { Text: "Encher frasco"; Anchor: (Height: 52, Bottom: 4); }
      Label #FillNote { Anchor: (Height: 52, Bottom: 6); Style: (...$C.@DefaultLabelStyle, FontSize: 12, Wrap: true, HorizontalAlignment: Center, TextColor: #e4c987); }
      $C.@SecondaryTextButton #Empty { Text: "Frasco vazio"; Anchor: (Height: 34, Bottom: 12); }
      Group { LayoutMode: Left; Anchor: (Height: 52, Bottom: 4);
       ItemIcon #LeatherIcon { Anchor: (Width: 40, Height: 40, Top: 6, Right: 8); }
       Label #UpgradeInfo { FlexWeight: 1; Style: (...$C.@DefaultLabelStyle, FontSize: 12, Wrap: true, VerticalAlignment: Center, TextColor: #91b7a5); }
      }
-     $C.@SecondaryTextButton #Upgrade { Text: "Frasco de actualização"; Anchor: (Height: 34, Bottom: 12); }
-     $C.@SecondaryTextButton #Craft { Text: "Frasco de artesanato"; Anchor: (Height: 34, Bottom: 4); }
+     $C.@SecondaryTextButton #Upgrade { Text: "Melhorar frasco"; Anchor: (Height: 34, Bottom: 12); }
+     $C.@SecondaryTextButton #Craft { Text: "Fabricar frasco"; Anchor: (Height: 34, Bottom: 4); }
      Label #CraftCost { Anchor: (Height: 36); Style: (...$C.@DefaultLabelStyle, FontSize: 12, Wrap: true, HorizontalAlignment: Center, TextColor: #91b7a5); }
      Group { FlexWeight: 1; }
      Label #Cost { Anchor: (Height: 64); Style: (...$C.@DefaultLabelStyle, FontSize: 12, Wrap: true, TextColor: #b7c9bb); }

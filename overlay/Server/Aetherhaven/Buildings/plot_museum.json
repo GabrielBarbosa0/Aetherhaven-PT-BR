@@ -1,0 +1,72 @@
+{
+  "id": "plot_museum",
+  "displayName": "Museum",
+  "description": "Um amplo museu de mármore sob um telhado de terracota, com pórtico de colunas e uma grande entrada para as galerias da cidade. O Professor Quillfeather mantém seu posto no pátio frontal.",
+  "touristDestination": true,
+  "prefabPath": "Museum.prefab.json",
+  "selfBuildGameDays": 1.0,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Museum",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "managementBlockLocalPos": [
+    4,
+    0,
+    1
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 2.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 3.0,
+  "treasuryGoldCoinCost": 80,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 118
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 665
+    },
+    {
+      "itemId": "Aetherhaven_Museum_Door",
+      "count": 1
+    }
+  ],
+  "pois": [
+    {
+      "localX": 7,
+      "localY": 0,
+      "localZ": 0,
+      "tags": [
+        "workActivity:leisure",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Darkwood_Planks",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "curator",
+      "interactionTargetYawDegrees": 180.0
+    }
+  ],
+  "styleId": "core",
+  "tags": [
+    "work"
+  ],
+  "displayNameLangKey": "aetherhaven_curator.building.name",
+  "frontFacing": "South",
+  "boundsLocal": {
+    "min": [
+      -14,
+      -1,
+      -18
+    ],
+    "max": [
+      13,
+      10,
+      4
+    ]
+  }
+}

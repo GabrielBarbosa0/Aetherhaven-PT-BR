@@ -33,5 +33,6 @@ Com o jogo fechado, copie o JAR gerado para a pasta de mods do perfil do Hytale 
 - `translate_missing_lang.py`: compara `en-US` e `pt-BR`, preserva placeholders e detecta chaves ausentes;
 - `translate_ui_literals.py`: localiza e traduz textos escritos diretamente nas interfaces `.ui`;
 - `patch_calendar_locale.py`: aplica a localização do calendário nas classes Java extraídas.
+- `patch_workplace_ui.py`: traduz textos do cajado de construção gravados diretamente no bytecode Java.
 
 Este é um projeto comunitário e não é afiliado aos autores do Aetherhaven ou do Hytale.

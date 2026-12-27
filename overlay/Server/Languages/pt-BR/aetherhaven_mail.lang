@@ -175,3 +175,6 @@ write.toAmbiguous = Dois jogadores usaram este nome. Este foi visto pela última
 write.toHint = Digite o nome de um jogador que jogou aqui.
 write.toSeenDays = {name}, visto pela última vez{days}dias atrás
 write.toSeenToday = {name}, visto hoje
+
+# Chaves finais revisadas manualmente
+page.title=Caixa de Correio

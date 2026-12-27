@@ -1,0 +1,49 @@
+{
+  "id": "plot_house",
+  "displayName": "House",
+  "description": "Uma casa compacta com cama e estante de registros da cidade. Defina o morador pelo bloco de gerenciamento.",
+  "prefabPath": "House.prefab.json",
+  "selfBuildGameDays": 0.5,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_House",
+  "plotAnchorOffset": [
+    4,
+    0,
+    4
+  ],
+  "managementBlockLocalPos": [
+    1,
+    2,
+    2
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1,
+  "autonomyNavMaxStandYSpanAboveMinY": 2,
+  "autonomyNavRoofExclusionYBelowMaxY": 5,
+  "treasuryGoldCoinCost": 48,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 235
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 75
+    }
+  ],
+  "pois": [
+    {
+      "localX": -1,
+      "localY": 1,
+      "localZ": 2,
+      "blockTypeId": "Furniture_Village_Bed",
+      "interactionKind": "SLEEP",
+      "tags": [
+        "SLEEP",
+        "ENERGY"
+      ],
+      "capacity": 1
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_house.displayName",
+  "styleId": "core"
+}

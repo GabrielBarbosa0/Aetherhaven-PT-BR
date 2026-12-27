@@ -101,3 +101,16 @@ safe.makeRoom = Dê espaço na sua bolsa para as moedas primeiro.
 safe.notTenant = Este cofre pertence ao inquilino da loja.
 sign.placement = Coloque um Rent Sign dentro de um terreno de construção completo que você gerenciar.
 spot.notTenant = Só o inquilino da loja pode colocar mercadorias em suas telas.
+
+# Chaves finais revisadas manualmente
+sign.hint=Pressione [{key}] para ler a Placa de Aluguel
+page.title=PLACA DE ALUGUEL
+page.state.private=Este edifício ainda não foi oferecido a ninguém.
+page.offer.private=Não oferecido
+page.offer.rent=Para alugar
+page.priceStep=Ajustes de 5 moedas de ouro
+page.save=Salvar oferta
+page.giveBack=Devolver o edifício
+page.note.unsaved=Ainda não foi salvo.
+page.note.savedPrivate=Salvo. O edifício não está sendo oferecido.
+page.note.rented=Você alugou este edifício.

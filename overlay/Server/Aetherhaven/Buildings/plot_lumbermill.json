@@ -1,0 +1,88 @@
+{
+  "id": "plot_lumbermill",
+  "displayName": "Lumbermill",
+  "description": "Uma serraria onde Seren corta e empilha madeira para a cidade.",
+  "prefabPath": "Lumbermill.prefab.json",
+  "selfBuildGameDays": 1.0,
+  "plotTokenItemId": "Aetherhaven_Plot_Token_Lumbermill",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "managementBlockLocalPos": [
+    7,
+    0,
+    4
+  ],
+  "productionStorageLocalPos": [
+    9,
+    0,
+    7
+  ],
+  "rotationYaw": "None",
+  "autonomyNavFloorYAboveMinY": 1.0,
+  "autonomyNavMaxStandYSpanAboveMinY": 3.0,
+  "autonomyNavRoofExclusionYBelowMaxY": 6.0,
+  "treasuryGoldCoinCost": 60,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 270
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 60
+    },
+    {
+      "itemId": "Bench_Lumbermill",
+      "count": 1
+    }
+  ],
+  "pois": [
+    {
+      "localX": 9,
+      "localY": 0,
+      "localZ": 13,
+      "tags": [
+        "WORK",
+        "workActivity:chop"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Beech_Trunk",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "logger",
+      "interactionTargetYawDegrees": -135.48157
+    },
+    {
+      "localX": 13,
+      "localY": 0,
+      "localZ": 13,
+      "tags": [
+        "WORK",
+        "workActivity:chop"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Beech_Trunk",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "logger",
+      "interactionTargetYawDegrees": 104.5206
+    },
+    {
+      "localX": 11,
+      "localY": 0,
+      "localZ": 6,
+      "tags": [
+        "WORK",
+        "workActivity:chop"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Bench_Lumbermill",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "logger",
+      "interactionTargetYawDegrees": -18.847551
+    }
+  ],
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_lumbermill.displayName",
+  "styleId": "core"
+}

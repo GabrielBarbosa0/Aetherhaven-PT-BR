@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "q_florist_shop",
+  "category": "town",
+  "grantPlotTokenConstructionId": "plot_flower_shop",
+  "title": "Floricultura da Ivy",
+  "description": "Ivy quer uma loja adequada onde possa compartilhar suas plantas com a cidade.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "token",
+      "kind": "plot_token_received",
+      "text": "Pegue o token do terreno da floricultura de Ivy.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_florist_shop.objective.token"
+    },
+    {
+      "id": "build",
+      "kind": "construction_built",
+      "constructionId": "plot_flower_shop",
+      "text": "Crie um marcador de terreno comercial e construa a estrutura pré-fabricada da floricultura.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_florist_shop.objective.build"
+    },
+    {
+      "id": "talk",
+      "kind": "dialogue_turn_in",
+      "text": "Encontre Ivy na loja e conclua a missão por meio de diálogo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_florist_shop.objective.talk"
+    }
+  ],
+  "rewards": [
+    {
+      "kind": "reputation",
+      "npcRoleId": "Aetherhaven_Florist",
+      "amount": 14,
+      "grantTo": "quest_beneficiary_npc"
+    },
+    {
+      "kind": "item",
+      "itemId": "Aetherhaven_Gold_Coin",
+      "count": 14,
+      "grantTo": "player"
+    }
+  ],
+  "lifecycle": {
+    "onStart": [
+      {
+        "effect": "lock_inn_visitor_for_npc",
+        "params": {}
+      }
+    ],
+    "onComplete": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ],
+    "onAbandon": [
+      {
+        "effect": "clear_inn_visitor_locks",
+        "params": {}
+      }
+    ]
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_florist_shop.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_florist_shop.description"
+}

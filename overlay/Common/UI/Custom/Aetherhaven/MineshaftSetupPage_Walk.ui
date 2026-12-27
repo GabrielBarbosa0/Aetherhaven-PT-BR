@@ -417,31 +417,31 @@ $C.@PageOverlay {
   }
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
- Label { Visible: false; Text: "MINESHAFT ENTRADA"; Style: @TmTitle; } 
+ Label { Visible: false; Text: "ENTRADA DA MINA"; Style: @TmTitle; }
   }
   Group { Anchor: (Left: 0, Right: 0, Top: $C.@TitleHeight, Bottom: 0); Padding: (Horizontal: 36, Top: 10, Bottom: 32);
   Group {
       LayoutMode: Top;
       Padding: (Full: 24);
-      Label { Text: "ESCOLHA O QUE DIGAR"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 20, RenderBold: true, TextColor: #d6b46a); }
+      Label { Text: "ESCOLHA O QUE ESCAVAR"; Anchor: (Height: 30); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 20, RenderBold: true, TextColor: #d6b46a); }
       Label { Text: "O chão que clicaste marca a entrada. A primeira fila de escavação é um bloco à frente. Mantenha a linha clicada e duas fileiras atrás dela limpas para o trabalhador. Isto cria o local de trabalho da Mineração. Não é necessário um banco ou local de trabalho separados."; Anchor: (Height: 58, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true, TextColor: #beb08c); }
       Label { Text: "NOME DO LOCAL DE TRABALHO"; Anchor: (Height: 24); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 12, TextColor: #beb08c); }
       $C.@TextField #Name {
         Anchor: (Height: 40, Bottom: 16);
-        PlaceholderText: "Mineshaft name";
+        PlaceholderText: "Nome da mina";
         Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
         PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
         Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));
       }
       Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 12);
         TextButton #Direction {
-  Style: @WGhost; Text: "Escavar em direção ao Norte"; FlexWeight: 1; Anchor: (Right: 12); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Vire o túnel para Norte, Leste, Sul ou Oeste. O terreno selecionado permanece na entrada."; }
+  Style: @WGhost; Text: "Escavar norte"; FlexWeight: 1; Anchor: (Right: 12); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Vire o túnel para Norte, Leste, Sul ou Oeste. O terreno selecionado permanece na entrada."; }
         TextButton #Layout {
   Style: @WGhost; Text: "Reto"; FlexWeight: 1; TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Escolha um túnel reto, ramos laterais ou escadas."; }
       }
       Label #LayoutDescription { Anchor: (Height: 42, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true); }
       Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 16);
-        Label { Text: "TUNNEL LENGTH"; Anchor: (Width: 145); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, VerticalAlignment: Center, TextColor: #beb08c); }
+        Label { Text: "COMPRIMENTO DO TÚNEL"; Anchor: (Width: 145); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, VerticalAlignment: Center, TextColor: #beb08c); }
         TextButton #Shorter {
   Style: @WGhostSm; Text: "-"; Anchor: (Width: 76, Right: 8); TextTooltipStyle: $C.@DefaultTextTooltipStyle; TooltipText: "Encurte o túnel por um quarteirão."; }
         $C.@TextField #Length {
@@ -466,7 +466,7 @@ $C.@PageOverlay {
       Label #Hint { Anchor: (Height: 58, Bottom: 14); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 14, Wrap: true, TextColor: #d6b46a); }
       Group { LayoutMode: Left; Anchor: (Height: 42);
         TextButton #Save {
-  Style: @WPrimary; Text: "Salvar e revisar"; FlexWeight: 1; Anchor: (Right: 12); }
+  Style: @WPrimary; Text: "Salvar"; FlexWeight: 1; Anchor: (Right: 12); }
         TextButton #Cancel {
   Style: @WGhost; Text: "Cancelar"; Anchor: (Width: 150); }
       }

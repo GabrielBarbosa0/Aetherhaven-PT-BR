@@ -12,7 +12,7 @@ $C.@PageOverlay {
     #Content {
       LayoutMode: Top; Padding: (Full: 20);
       Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 12);
-        $C.@TextField #NameField { FlexWeight: 1; Anchor: (Right: 14); PlaceholderText: "Workplace name"; }
+        $C.@TextField #NameField { FlexWeight: 1; Anchor: (Right: 14); PlaceholderText: "Nome do local de trabalho"; }
         Label #Area { Anchor: (Width: 330); Style: (...$C.@DefaultLabelStyle, FontSize: 14, TextColor: #a5cabc, HorizontalAlignment: End, VerticalAlignment: Center); }
       }
       Group { LayoutMode: Left; Anchor: (Height: 40, Bottom: 10);
@@ -39,7 +39,7 @@ $C.@PageOverlay {
         $C.@SecondaryTextButton #Remove { Text: "Remover o local de trabalho"; Visible: false; Padding: (Horizontal: 10); Anchor: (Width: 220, Right: 10); }
         $C.@SecondaryTextButton #Tasks { Text: "Tarefas para o local de trabalho salvo"; Visible: false; Padding: (Horizontal: 10); Anchor: (Width: 300, Right: 10); }
         Group { FlexWeight: 1; }
-        $C.@TextButton #Save { Text: "Salvar local de trabalho"; Padding: (Horizontal: 10); Anchor: (Width: 260, Right: 10); }
+        $C.@TextButton #Save { Text: "Salvar"; Padding: (Horizontal: 10); Anchor: (Width: 260, Right: 10); }
         $C.@SecondaryTextButton #Cancel { Text: "Cancelar"; Anchor: (Width: 150); }
       }
     }

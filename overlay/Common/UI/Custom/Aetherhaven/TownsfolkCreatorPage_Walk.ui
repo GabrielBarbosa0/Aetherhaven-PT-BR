@@ -477,7 +477,7 @@ $C.@PageOverlay { LayoutMode: Middle;
               $C.@TextField #CharacterName {
                 Anchor: (Height: 32, Bottom: 8);
                 MaxLength: 48;
-                PlaceholderText: "Your townsfolk's name";
+                PlaceholderText: "Nome do seu morador";
                 Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
                 PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
                 Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));
@@ -516,7 +516,7 @@ $C.@PageOverlay { LayoutMode: Middle;
                 Anchor: (Width: 244, Height: 32, Bottom: 8);
                 Style: @SwDd;
               }
-              Label { Text: "A SUA APENAS AINDA"; Anchor: (Height: 24); Style: (...@Caption, TextColor: #e0c891, RenderBold: true); }
+              Label { Text: "SEU NOVO MORADOR"; Anchor: (Height: 24); Style: (...@Caption, TextColor: #e0c891, RenderBold: true); }
               Label { Text: "Nós copiamos o seu avatar atual quando você enviar. A corrida descreve o seu carácter; não altera o modelo."; Anchor: (Height: 58); Style: @Caption; }
             }
             Group { LayoutMode: TopScrolling; ScrollbarStyle: @TnScroll; Anchor: (Width: 220, Right: 16);
@@ -553,7 +553,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   Style: @WGhost; Text: "Fechar"; Anchor: (Width: 100); }
           Label { Text: "Apenas os administradores do site podem visualizar ou baixar sua folha e modelo."; FlexWeight: 1; Anchor: (Left: 14, Right: 14); Style: (...@Caption, VerticalAlignment: Center); }
           TextButton #Submit {
-  Style: @WPrimary; Text: "Enviar aos administradores"; Anchor: (Width: 200); }
+  Style: @WPrimary; Text: "Enviar"; Anchor: (Width: 200); }
         }
       
 }
@@ -600,7 +600,7 @@ $C.@PageOverlay { LayoutMode: Middle;
   }
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
- Label { Visible: false; Text: "ESCOLHA UM DOM MOVE-IN"; Style: @TmTitle; } 
+ Label { Visible: false; Text: "ESCOLHA UM PRESENTE DE BOAS-VINDAS"; Style: @TmTitle; }
   }
   Group { Anchor: (Left: 0, Right: 0, Top: $C.@TitleHeight, Bottom: 0); Padding: (Horizontal: 36, Top: 10, Bottom: 32);
   Group { LayoutMode: Top; Padding: (Full: 20);
@@ -608,7 +608,7 @@ $C.@PageOverlay { LayoutMode: Middle;
           $C.@TextField #Search {
             Anchor: (Height: 36, Bottom: 12);
             MaxLength: 80;
-            PlaceholderText: "Search items...";
+            PlaceholderText: "Buscar itens...";
             Style: (FontName: "Secondary", FontSize: 14, TextColor: #f3e5c5);
             PlaceholderStyle: (FontName: "Secondary", FontSize: 14, TextColor: #786e58);
             Decoration: (Default: (Background: PatchStyle(Color: #1b1915)), Focused: (Background: PatchStyle(Color: #29231a)));
@@ -626,7 +626,7 @@ Group { LayoutMode: Full; Anchor: (Width: 270, Height: 30);
 Group { FlexWeight: 1; }
           }
           TextButton #ClosePicker {
-  Style: @WGhost; Text: "Voltar à folha de caracteres"; Anchor: (Height: 36); }
+  Style: @WGhost; Text: "Voltar"; Anchor: (Height: 36); }
         
 }
 }

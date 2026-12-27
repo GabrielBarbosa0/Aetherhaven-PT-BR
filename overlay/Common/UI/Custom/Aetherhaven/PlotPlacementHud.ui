@@ -15,7 +15,7 @@ Group #PlacementHudRoot {
       Label #PlacementHudTitle {
         Style: (...$C.@TitleStyle, HorizontalAlignment: Center);
         Padding: (Horizontal: 12);
-        Text: "LUGAR UM CONSTRUMENTO";
+        Text: "POSICIONAR UMA CONSTRUÇÃO";
       }
     }
 

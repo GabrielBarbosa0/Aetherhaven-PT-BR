@@ -482,7 +482,7 @@ $C.@PageOverlay {
             Anchor: (Left: 22, Top: 330, Right: 22, Height: 110);
             Style: @WkDescC;
             HitTestVisible: false;
-            Text: "Town Rank desbloqueia mais lugares de guarda. Os residentes mantêm sua casa e aprendem habilidades ao mudar de serviço.";
+            Text: "O nível da cidade desbloqueia mais postos de guarda. Os moradores mantêm sua casa e aprendem habilidades ao mudar de função.";
           }
         }
         Group {
@@ -529,7 +529,7 @@ $C.@PageOverlay {
                 Label {
                   Style: @WkKnight;
                   FlexWeight: 1;
-                  Text: "KNIGHT";
+                  Text: "CAVALEIRO";
                 }
               }
               Label {
@@ -572,7 +572,7 @@ $C.@PageOverlay {
                 Label {
                   Style: @WkArcher;
                   FlexWeight: 1;
-                  Text: "ARCHER";
+                  Text: "ARQUEIRO";
                 }
               }
               Label {
@@ -693,12 +693,12 @@ $C.@PageOverlay {
             TextButton #Assign {
               Style: @WPrimaryS1;
               Anchor: (Right: 12, Width: 230, Height: 40);
-              Text: "Atribuir serviço de guarda";
+              Text: "Designar guarda";
             }
             TextButton #Return {
               Style: @WGhostS1;
               Anchor: (Top: 2, Width: 250, Height: 36);
-              Text: "Regressar à vida civil";
+              Text: "Dispensar guarda";
             }
             Group {
               FlexWeight: 1;

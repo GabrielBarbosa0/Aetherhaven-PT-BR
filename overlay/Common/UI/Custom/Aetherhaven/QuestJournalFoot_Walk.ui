@@ -34,7 +34,7 @@ Group #AFFoot {
           Hovered: (Background: #ffffff(0.10)),
           Pressed: (Background: #ffffff(0.16))
         );
-        Label { Anchor: (Full: 0); HitTestVisible: false; Style: @JFSmall; Text: "Unpin"; }
+        Label { Anchor: (Full: 0); HitTestVisible: false; Style: @JFSmall; Text: "Desafixar"; }
       }
     }
 
@@ -54,7 +54,7 @@ Group #AFFoot {
           Hovered: (Background: #ffffff(0.10)),
           Pressed: (Background: #ffffff(0.16))
         );
-        Label { Anchor: (Full: 0); HitTestVisible: false; Style: @JFSmall; Text: "Unpin"; }
+        Label { Anchor: (Full: 0); HitTestVisible: false; Style: @JFSmall; Text: "Desafixar"; }
       }
     }
 
@@ -74,7 +74,7 @@ Group #AFFoot {
           Hovered: (Background: #ffffff(0.10)),
           Pressed: (Background: #ffffff(0.16))
         );
-        Label { Anchor: (Full: 0); HitTestVisible: false; Style: @JFSmall; Text: "Unpin"; }
+        Label { Anchor: (Full: 0); HitTestVisible: false; Style: @JFSmall; Text: "Desafixar"; }
       }
     }
   }

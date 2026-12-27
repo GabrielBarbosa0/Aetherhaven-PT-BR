@@ -464,7 +464,7 @@ $C.@PageOverlay { LayoutMode: Middle;
     TextButton #Refresh {
   Style: @WGhostS2; Text: "Atualizar"; Anchor: (Width: 100); }
     TextButton #Return {
-  Style: @WGhostS2; Text: "De volta ao celeiro"; Anchor: (Width: 145, Left: 8); Visible: false; }
+  Style: @WGhostS2; Text: "Voltar"; Anchor: (Width: 145, Left: 8); Visible: false; }
    }
    Label #FooterStatus { Anchor: (Height: 42); Style: (...$C.@DefaultLabelStyle, FontName: "Secondary", FontSize: 13, Wrap: true, TextColor: #d6b46a); }
   

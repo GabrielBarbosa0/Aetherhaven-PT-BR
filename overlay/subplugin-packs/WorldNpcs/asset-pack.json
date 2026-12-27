@@ -1,0 +1,9 @@
+{
+  "Group": "Hexvane",
+  "Name": "WorldNpcs",
+  "Version": "5.0.4",
+  "Description": "NPCs independentes e quadros centrais de missões do Aetherhaven (pacote opcional do subplugin).",
+  "ServerVersion": ">=0.8.0 <0.9.0",
+  "IncludesAssetPack": true,
+  "DisabledByDefault": false
+}

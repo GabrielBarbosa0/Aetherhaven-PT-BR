@@ -1,0 +1,13 @@
+resourceType.Fish.name=Qualquer peixe
+resourceType.Flowers.name=Quaisquer flores
+resourceType.Metal_Bars.name=Qualquer barra de metal
+resourceType.Rock.name=Qualquer pedra
+resourceType.Rubble.name=Qualquer entulho
+resourceType.Soils.name=Qualquer solo
+resourceType.Vegetables.name=Quaisquer vegetais
+resourceType.Wood_All.name=Qualquer madeira
+resourceType.Wood_Planks.name=Quaisquer tábuas
+resourceType.Wood_Trunk.name=Qualquer tronco
+
+# Chaves finais revisadas manualmente
+memories.categories.Aetherhaven.title=Moradores

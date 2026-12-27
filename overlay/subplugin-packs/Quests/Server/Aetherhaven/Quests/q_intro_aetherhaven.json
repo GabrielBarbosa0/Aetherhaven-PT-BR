@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "q_intro_aetherhaven",
+  "category": "player",
+  "title": "Bem-vindo a Aetherhaven",
+  "description": "Aprenda os primeiros passos para fundar sua própria cidade.",
+  "prerequisites": {
+    "completedQuestIds": [],
+    "anyCompletedQuestIds": []
+  },
+  "objectives": [
+    {
+      "id": "craft_desk",
+      "kind": "item_crafted",
+      "itemId": "Aetherhaven_Town_Planning_Desk",
+      "text": "Crie uma bancada de planejamento urbano em uma bancada de trabalho.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_intro_aetherhaven.objective.craft_desk"
+    },
+    {
+      "id": "craft_charter",
+      "kind": "item_crafted",
+      "itemId": "Aetherhaven_Charter",
+      "text": "Crie uma carta da cidade na bancada de planejamento urbano.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_intro_aetherhaven.objective.craft_charter"
+    },
+    {
+      "id": "place_charter",
+      "kind": "charter_placed",
+      "text": "Coloque sua carta da cidade no mundo.",
+      "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_intro_aetherhaven.objective.place_charter"
+    }
+  ],
+  "rewards": [],
+  "lifecycle": {
+    "onStart": [],
+    "onComplete": [],
+    "onAbandon": []
+  },
+  "repeat": {
+    "mode": "none"
+  },
+  "titleLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_intro_aetherhaven.title",
+  "descriptionLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_intro_aetherhaven.description"
+}

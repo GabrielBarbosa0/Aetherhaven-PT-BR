@@ -1,0 +1,130 @@
+{
+  "id": "plot_bomb_shop",
+  "displayName": "Bomb Shop",
+  "description": "Uma loja especializada em explosivos.",
+  "prefabPath": "plot_bomb_shop.prefab.json",
+  "plotTokenItemId": "Aetherhaven_Plot_Token",
+  "plotAnchorOffset": [
+    0,
+    1,
+    0
+  ],
+  "rotationYaw": "None",
+  "selfBuildGameDays": 1.0,
+  "treasuryGoldCoinCost": 50,
+  "materials": [
+    {
+      "resourceTypeId": "Wood_All",
+      "count": 360
+    },
+    {
+      "resourceTypeId": "Rock",
+      "count": 100
+    },
+    {
+      "itemId": "Cloth_Block_Wool_Black",
+      "count": 20
+    }
+  ],
+  "pois": [
+    {
+      "localX": 7,
+      "localY": 0,
+      "localZ": -7,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 2.99388
+    },
+    {
+      "localX": 5,
+      "localY": 0,
+      "localZ": -4,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 35.31128
+    },
+    {
+      "localX": 10,
+      "localY": 0,
+      "localZ": -4,
+      "tags": [
+        "TOURIST_VISIT"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -39.236725
+    },
+    {
+      "localX": 6,
+      "localY": 0,
+      "localZ": -4,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": 29.312424
+    },
+    {
+      "localX": 9,
+      "localY": 0,
+      "localZ": -4,
+      "tags": [
+        "SHOP"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "SIT",
+      "interactionTargetYawDegrees": -15.163978
+    },
+    {
+      "localX": 7,
+      "localY": 1,
+      "localZ": -6,
+      "tags": [
+        "workActivity:read",
+        "WORK"
+      ],
+      "capacity": 1,
+      "blockTypeId": "Wood_Softwood_Planks",
+      "interactionKind": "WORK_SURFACE",
+      "workResidentKind": "pyrotechnic",
+      "interactionTargetYawDegrees": 155.21356
+    }
+  ],
+  "managementBlockLocalPos": [
+    8,
+    2,
+    -7
+  ],
+  "touristDestination": true,
+  "displayNameLangKey": "aetherhaven_buildings.aetherhaven.buildings.plot_bomb_shop.displayName",
+  "styleId": "core",
+  "frontFacing": "South",
+  "tags": [
+    "shop",
+    "work"
+  ],
+  "boundsLocal": {
+    "min": [
+      1,
+      0,
+      -9
+    ],
+    "max": [
+      15,
+      15,
+      -1
+    ]
+  }
+}
