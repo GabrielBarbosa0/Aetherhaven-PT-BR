@@ -12,7 +12,7 @@ public sealed class InstallerForm : Form
     private readonly Button browse = new() { Text = "Selecionar pasta…", AutoSize = true };
     private readonly Button scan = new() { Text = "Verificar pasta", AutoSize = true };
     private readonly Button install = new() { Text = "Instalar tradução", AutoSize = true };
-    private readonly Button restore = new() { Text = "Restaurar backup…", AutoSize = true };
+    private readonly Button restore = new() { Text = "Ver backups e restaurar", AutoSize = false, Width = 210, Height = 30 };
     private readonly Button cancel = new() { Text = "Cancelar", AutoSize = true, Enabled = false };
     private readonly ProgressBar progress = new() { Dock = DockStyle.Fill, Height = 18 };
     private CancellationTokenSource? operation;
@@ -145,17 +145,48 @@ public sealed class InstallerForm : Form
 
     private async Task Restore()
     {
-        if (!Ready()) return;
-        using var dialog = new OpenFileDialog { Title = "Selecione o backup.json gerado pelo instalador", Filter = "Registro de backup|backup.json", CheckFileExists = true };
-        if (lastBackup != null) dialog.InitialDirectory = Path.GetDirectoryName(lastBackup);
-        else if (targets.SelectedItem is ModTarget target) dialog.InitialDirectory = PackageInstaller.BackupRoot(target.Path);
-        if (dialog.ShowDialog(this) != DialogResult.OK) return;
+        var selected = targets.SelectedItem as ModTarget;
+        if (selected == null && targets.CheckedItems.Count == 1) selected = (ModTarget)targets.CheckedItems[0]!;
+        if (selected == null)
+        { MessageBox.Show(this, "Selecione uma cópia do mod na lista para ver seus backups.", "Selecione o mod"); return; }
+        var target = selected;
         await Run(async token =>
         {
-            var record = await Task.Run(() => PackageInstaller.ReadBackup(dialog.FileName), token);
-            if (MessageBox.Show(this, $"Restaurar o JAR anterior?\n\n{record.Target}\n\nA versão atual também será salva em um novo backup.",
+            var choices = await Task.Run(() => PackageInstaller.ListBackups(target.Path), token);
+            if (choices.Count == 0)
+            { MessageBox.Show(this, "Nenhum backup encontrado para esta cópia do mod.", "Backups"); return; }
+            using var dialog = new Form { Text = "Backups do Aetherhaven", Font = Font, StartPosition = FormStartPosition.CenterParent,
+                ClientSize = new Size(780, 390), MinimumSize = new Size(620, 330) };
+            var panel = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(14), RowCount = 4, ColumnCount = 1 };
+            panel.RowStyles.Add(new RowStyle(SizeType.Absolute, 62));
+            panel.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+            panel.RowStyles.Add(new RowStyle(SizeType.Absolute, 55));
+            panel.RowStyles.Add(new RowStyle(SizeType.Absolute, 46));
+            panel.Controls.Add(new Label { Dock = DockStyle.Fill, Text = $"JAR instalado: {target.Path}\nSelecione um backup. Arquivos guardados manualmente podem conter a versão original." }, 0, 0);
+            var list = new ListBox { Dock = DockStyle.Fill, DisplayMember = nameof(BackupChoice.Label), HorizontalScrollbar = true };
+            foreach (var choice in choices) list.Items.Add(choice);
+            panel.Controls.Add(list, 0, 1);
+            var details = new Label { Dock = DockStyle.Fill, AutoEllipsis = true, Text = "Selecione uma entrada para ver o caminho do backup." };
+            panel.Controls.Add(details, 0, 2);
+            var apply = new Button { Text = "Restaurar selecionado", AutoSize = true, Enabled = false, DialogResult = DialogResult.OK };
+            var close = new Button { Text = "Fechar", AutoSize = true, DialogResult = DialogResult.Cancel };
+            list.SelectedIndexChanged += (_, _) =>
+            {
+                var choice = list.SelectedItem as BackupChoice;
+                details.Text = choice?.Path ?? "";
+                apply.Enabled = choice?.Available == true;
+            };
+            panel.Controls.Add(Buttons(apply, close), 0, 3);
+            dialog.Controls.Add(panel);
+            dialog.AcceptButton = apply;
+            dialog.CancelButton = close;
+            if (dialog.ShowDialog(this) != DialogResult.OK || list.SelectedItem is not BackupChoice selectedBackup) return;
+            if (!Ready()) return;
+            if (MessageBox.Show(this, $"Restaurar este arquivo?\n\n{selectedBackup.Path}\n\nDestino: {target.Path}\n\nO JAR atual também será salvo em um novo backup.",
                 "Confirmar restauração", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
-            var result = await Task.Run(() => PackageInstaller.Restore(dialog.FileName, token), token);
+            var result = await Task.Run(() => selectedBackup.Managed
+                ? PackageInstaller.Restore(selectedBackup.Path, token)
+                : PackageInstaller.RestoreSavedJar(target.Path, selectedBackup.Path, token), token);
             lastBackup = result.BackupRecordPath;
             Log("Restauração concluída. Backup da versão substituída: " + lastBackup);
         });

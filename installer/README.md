@@ -1,10 +1,10 @@
-# Instalador Windows — versão 0.1.1
+# Instalador Windows — versão 0.1.2
 
 Interface em C# / Windows Forms para aplicar a tradução ao **Aetherhaven 5.0.4** já instalado. O executável contém o overlay, mas não contém o mod original. Não requer Python, Java ou instalação separada do .NET quando publicado conforme abaixo.
 
 ## Uso
 
-Baixe `Aetherhaven-PTBR-Instalador.exe` nos arquivos da [release v0.1.1](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1.1). Não é preciso baixar o ZIP de código-fonte nem compilar para usar essa versão publicada. Se usou a v0.1, restaure o backup anterior primeiro: essa versão pode gerar um JAR corrompido.
+Baixe `Aetherhaven-PTBR-Instalador.exe` nos arquivos da [release v0.1.2](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1.2). Não é preciso baixar o ZIP de código-fonte nem compilar para usar essa versão publicada. Se usou a v0.1, restaure o backup anterior primeiro: essa versão pode gerar um JAR corrompido.
 
 1. Feche o Hytale e o servidor. Faça também seu backup habitual dos mundos.
 2. Abra `Aetherhaven-PTBR-Instalador.exe`.
@@ -22,7 +22,8 @@ O instalador substitui somente os JARs selecionados, mantendo seus nomes. Não r
 - Recusa cópias duplicadas do mod na mesma pasta, JARs assinados e entradas ZIP duplicadas.
 - Monta e verifica um arquivo temporário antes da substituição atômica.
 - Guarda o JAR anterior e `backup.json` em `Aetherhaven-ptBR-backups`, ao lado da pasta que contém o mod (fora de Mods).
-- **Restaurar backup** pede o `backup.json`. A restauração confere a integridade e recusa sobrescrever um JAR alterado desde a instalação. A versão substituída também é guardada.
+- **Ver backups / restaurar** lista os backups relacionados ao JAR selecionado, incluindo JARs guardados manualmente na pasta de backups. Mostra data e caminho antes da confirmação. Os backups automáticos conferem a integridade e recusam sobrescrever um JAR alterado desde a instalação. A versão substituída também é guardada.
+- Para voltar ao mod original, selecione uma cópia original que esteja na pasta de backups. O instalador não cria uma cópia original a partir de uma versão já traduzida; confira o caminho do arquivo antes de restaurar.
 - Cada destino é uma operação independente. Se houver falha/cancelamento, destinos anteriores já concluídos permanecem traduzidos e têm seus próprios backups.
 - O cancelamento é observado entre etapas; aguarde terminar antes de fechar.
 

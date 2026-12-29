@@ -28,6 +28,14 @@ internal static class Program
         }
         PackageInstaller.Restore(result.BackupRecordPath);
         Check(PackageInstaller.Hash(target) == before, "restore is byte-identical");
+        var savedFolder = Path.Combine(PackageInstaller.BackupRoot(target), "original-guardado");
+        Directory.CreateDirectory(savedFolder);
+        var savedJar = Path.Combine(savedFolder, "Aetherhaven-5.0.4.jar");
+        File.Copy(target, savedJar);
+        Check(PackageInstaller.ListBackups(target).Any(c => c.Path == savedJar && c.Available), "saved original appears in backup list");
+        PackageInstaller.Install(target, payload);
+        PackageInstaller.RestoreSavedJar(target, savedJar);
+        Check(PackageInstaller.Hash(target) == before, "saved original restores byte-identically");
         Reject(() => PackageInstaller.Install(target, [Entry("../bad", "bad")]), "invalid payload rejected");
         Reject(() => PackageInstaller.Install(target, payload, token: new CancellationToken(true)), "cancellation leaves original");
         Check(PackageInstaller.Hash(target) == before, "failed operations preserve original");

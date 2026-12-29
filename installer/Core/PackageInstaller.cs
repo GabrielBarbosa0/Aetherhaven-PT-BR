@@ -7,6 +7,7 @@ namespace Aetherhaven.Installer;
 public sealed record PayloadEntry(string Name, Func<Stream> Open);
 public sealed record BackupRecord(int Format, string Target, string BackupFile, string BeforeHash, string AfterHash);
 public sealed record InstallResult(string Target, string BackupRecordPath);
+public sealed record BackupChoice(string Path, string Label, bool Managed, bool Available);
 
 public static class PackageInstaller
 {
@@ -170,6 +171,73 @@ public static class PackageInstaller
         if (Hash(backup) != record.BeforeHash) throw new InvalidDataException("O backup está corrompido ou foi modificado.");
         if (Discovery.Inspect(backup)?.Supported != true) throw new InvalidDataException("Backup incompatível.");
         return record;
+    }
+
+    public static IReadOnlyList<BackupChoice> ListBackups(string target)
+    {
+        target = Path.GetFullPath(target);
+        var root = BackupRoot(target);
+        if (!Directory.Exists(root)) return [];
+        var choices = new List<BackupChoice>();
+        foreach (var folder in Directory.EnumerateDirectories(root))
+        {
+            if (Discovery.IsLink(folder)) continue;
+            var recordPath = Path.Combine(folder, "backup.json");
+            if (File.Exists(recordPath))
+            {
+                try
+                {
+                    var record = ReadBackup(recordPath);
+                    if (Path.GetFullPath(record.Target).Equals(target, StringComparison.OrdinalIgnoreCase))
+                    {
+                        var available = File.Exists(target) && Hash(target) == record.AfterHash;
+                        choices.Add(new BackupChoice(recordPath,
+                            $"{Directory.GetCreationTime(folder):dd/MM/yyyy HH:mm}  •  Backup automático  •  {(available ? "pronto para restaurar" : "JAR atual diferente")}", true, available));
+                    }
+                }
+                catch (Exception ex) when (ex is IOException or InvalidDataException or JsonException or UnauthorizedAccessException)
+                { choices.Add(new BackupChoice(recordPath, $"{Path.GetFileName(folder)}  •  backup inválido: {ex.Message}", true, false)); }
+            }
+            foreach (var jar in Directory.EnumerateFiles(folder, "*.jar", SearchOption.TopDirectoryOnly))
+            {
+                if (Discovery.IsLink(jar)) continue;
+                try
+                {
+                    if (Discovery.Inspect(jar)?.Supported == true)
+                        choices.Add(new BackupChoice(jar, $"{File.GetLastWriteTime(jar):dd/MM/yyyy HH:mm}  •  Arquivo guardado: {Path.GetFileName(jar)}", false, true));
+                }
+                catch (Exception ex) when (ex is IOException or InvalidDataException or JsonException) { /* Unrelated or damaged JAR. */ }
+            }
+        }
+        return choices.OrderByDescending(c => c.Label).ToArray();
+    }
+
+    public static InstallResult RestoreSavedJar(string target, string savedJar, CancellationToken token = default)
+    {
+        target = Path.GetFullPath(target);
+        savedJar = Path.GetFullPath(savedJar);
+        var root = Path.GetFullPath(BackupRoot(target)).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
+        if (!savedJar.StartsWith(root, StringComparison.OrdinalIgnoreCase) || Discovery.IsLink(savedJar))
+            throw new InvalidDataException("Selecione um JAR guardado na pasta de backups deste mod.");
+        ValidateTarget(target);
+        if (Discovery.Inspect(savedJar)?.Supported != true) throw new InvalidDataException("JAR de backup incompatível.");
+        using (var zip = ZipFile.OpenRead(savedJar))
+            foreach (var entry in zip.Entries)
+            {
+                token.ThrowIfCancellationRequested();
+                using var input = entry.Open();
+                _ = SHA256.HashData(input);
+            }
+        var before = Hash(target);
+        var stage = Path.Combine(Path.GetDirectoryName(target)!, $".aetherhaven-{Guid.NewGuid():N}.tmp");
+        try
+        {
+            File.Copy(savedJar, stage);
+            if (Hash(savedJar) != Hash(stage)) throw new InvalidDataException("Falha ao copiar o JAR guardado.");
+            token.ThrowIfCancellationRequested();
+            return Commit(target, stage, before);
+        }
+        finally { if (File.Exists(stage)) File.Delete(stage); }
     }
 
     public static InstallResult Restore(string recordPath, CancellationToken token = default)

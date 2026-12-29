@@ -1,5 +1,10 @@
 # Histórico
 
+## 2026-12-29 — Instalador v0.1.2
+
+- Lista visual dos backups do JAR selecionado, com data, caminho e estado de restauração.
+- Permite restaurar também um JAR original guardado manualmente na pasta de backups, preservando a versão atual em novo backup.
+
 ## 2026-12-29 — Correção do instalador v0.1.1
 
 - Corrige a montagem do JAR: a v0.1 podia deixar cabeçalhos ZIP inválidos e impedir o carregamento dos recursos do mod.
