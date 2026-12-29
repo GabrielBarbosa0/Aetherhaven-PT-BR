@@ -1,5 +1,13 @@
 # Histórico
 
+## 2026-12-29 — Instalador Windows 0.1.0
+
+- Interface C# / Windows Forms, com publicação autocontida para Windows x64.
+- Detecção limitada a pastas conhecidas, seleção manual e escolha das cópias do mod nos mundos.
+- Validação de Aetherhaven 5.0.4, backup, substituição atômica e restauração com conferência de integridade.
+- Testes automatizados com arquivos isolados; sem modificar os arquivos reais do jogo.
+- Guia de uso e compilação em `installer/README.md`. Validação em jogo e em outras máquinas permanece necessária.
+
 ## 2026-12-29 — Revisão da tradução para Aetherhaven 5.0.4
 
 Estado funcional registrado no commit [6cfb188](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/commit/6cfb188).

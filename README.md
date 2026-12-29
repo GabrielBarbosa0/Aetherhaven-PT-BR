@@ -54,6 +54,10 @@ O script empacota as classes já presentes no overlay; ele **não recompila os f
 
 ## Instalar ou atualizar
 
+**Interface gráfica (Windows x64):** baixe o executável na [release v0.1](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1). O [instalador em C#](installer/README.md), em versão inicial, oferece busca em diretórios conhecidos, seleção manual de pasta, backup e restauração. Ele aplica o overlay ao JAR instalado sem exigir Python/JDK ou instalação separada do .NET. Compatível com Aetherhaven **5.0.4**.
+
+Para instalação manual:
+
 1. Feche o jogo e o servidor, se houver.
 2. Faça backup do mundo e do JAR que está em uso.
 3. Copie o JAR gerado para a pasta de mods usada pelo seu perfil ou mundo.

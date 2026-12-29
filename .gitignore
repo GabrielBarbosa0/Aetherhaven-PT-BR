@@ -1,5 +1,7 @@
 # Artefatos locais e pacotes gerados
 /build/
+installer/**/bin/
+installer/**/obj/
 /backup-old-versions/
 /original/
 /extracted/
