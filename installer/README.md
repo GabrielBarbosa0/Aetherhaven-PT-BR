@@ -1,10 +1,10 @@
-# Instalador Windows — versão inicial 0.1.0
+# Instalador Windows — versão 0.1.1
 
 Interface em C# / Windows Forms para aplicar a tradução ao **Aetherhaven 5.0.4** já instalado. O executável contém o overlay, mas não contém o mod original. Não requer Python, Java ou instalação separada do .NET quando publicado conforme abaixo.
 
 ## Uso
 
-Baixe `Aetherhaven-PTBR-Instalador.exe` nos arquivos da [release v0.1](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1). Não é preciso baixar o ZIP de código-fonte nem compilar para usar essa versão publicada.
+Baixe `Aetherhaven-PTBR-Instalador.exe` nos arquivos da [release v0.1.1](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1.1). Não é preciso baixar o ZIP de código-fonte nem compilar para usar essa versão publicada. Se usou a v0.1, restaure o backup anterior primeiro: essa versão pode gerar um JAR corrompido.
 
 1. Feche o Hytale e o servidor. Faça também seu backup habitual dos mundos.
 2. Abra `Aetherhaven-PTBR-Instalador.exe`.

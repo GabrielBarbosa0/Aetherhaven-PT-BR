@@ -36,30 +36,41 @@ public static class PackageInstaller
         {
             progress?.Report("Preparando cópia temporária...");
             string before;
-            // Reject a writer holding the source while taking a consistent snapshot.
+            // Build a fresh ZIP: Update mode can leave stale local headers in large JARs.
             using (var source = new FileStream(target, FileMode.Open, FileAccess.Read, FileShare.Read))
             {
                 before = Convert.ToHexString(SHA256.HashData(source));
                 source.Position = 0;
-                using var output = new FileStream(stage, FileMode.CreateNew, FileAccess.Write, FileShare.None);
-                source.CopyTo(output);
-            }
-            token.ThrowIfCancellationRequested();
-            progress?.Report("Aplicando arquivos da tradução...");
-            using (var zip = ZipFile.Open(stage, ZipArchiveMode.Update))
-            {
-                if (zip.Entries.GroupBy(e => e.FullName).Any(g => g.Count() > 1))
+                using var original = new ZipArchive(source, ZipArchiveMode.Read, leaveOpen: true);
+                if (original.Entries.GroupBy(e => e.FullName).Any(g => g.Count() > 1))
                     throw new InvalidDataException("O JAR contém entradas duplicadas.");
-                if (zip.Entries.Any(e => e.FullName.StartsWith("META-INF/", StringComparison.OrdinalIgnoreCase) &&
+                if (original.Entries.Any(e => e.FullName.StartsWith("META-INF/", StringComparison.OrdinalIgnoreCase) &&
                     (e.FullName.EndsWith(".SF", StringComparison.OrdinalIgnoreCase) ||
                      e.FullName.EndsWith(".RSA", StringComparison.OrdinalIgnoreCase) ||
                      e.FullName.EndsWith(".DSA", StringComparison.OrdinalIgnoreCase))))
                     throw new InvalidDataException("JAR assinado não suportado por este instalador.");
+                var replacements = new HashSet<string>(names, StringComparer.Ordinal);
+                const string pt = "Server/Languages/pt-BR/";
+                foreach (var item in payload.Where(p => p.Name.StartsWith(pt, StringComparison.Ordinal) && p.Name.EndsWith(".lang")))
+                    replacements.Add("Server/Languages/en-US/" + item.Name[pt.Length..]);
+                progress?.Report("Aplicando arquivos da tradução...");
+                using var output = new FileStream(stage, FileMode.CreateNew, FileAccess.ReadWrite, FileShare.None);
+                using var zip = new ZipArchive(output, ZipArchiveMode.Create, leaveOpen: true);
+                foreach (var entry in original.Entries)
+                {
+                    token.ThrowIfCancellationRequested();
+                    if (replacements.Contains(entry.FullName)) continue;
+                    var copy = zip.CreateEntry(entry.FullName, CompressionLevel.Optimal);
+                    copy.LastWriteTime = entry.LastWriteTime;
+                    copy.ExternalAttributes = entry.ExternalAttributes;
+                    using var input = entry.Open();
+                    using var destination = copy.Open();
+                    input.CopyTo(destination);
+                }
                 foreach (var item in payload)
                 {
                     token.ThrowIfCancellationRequested();
                     Write(zip, item.Name, item.Open);
-                    const string pt = "Server/Languages/pt-BR/";
                     if (item.Name.StartsWith(pt, StringComparison.Ordinal) && item.Name.EndsWith(".lang"))
                         Write(zip, "Server/Languages/en-US/" + item.Name[pt.Length..], item.Open);
                 }
@@ -67,6 +78,12 @@ public static class PackageInstaller
             progress?.Report("Verificando o pacote montado...");
             using (var zip = ZipFile.OpenRead(stage))
             {
+                foreach (var entry in zip.Entries)
+                {
+                    token.ThrowIfCancellationRequested();
+                    using var input = entry.Open();
+                    _ = SHA256.HashData(input);
+                }
                 foreach (var item in payload)
                 {
                     token.ThrowIfCancellationRequested();
@@ -86,7 +103,6 @@ public static class PackageInstaller
 
     private static void Write(ZipArchive zip, string name, Func<Stream> open)
     {
-        zip.GetEntry(name)?.Delete();
         using var source = open();
         using var destination = zip.CreateEntry(name, CompressionLevel.Optimal).Open();
         source.CopyTo(destination);

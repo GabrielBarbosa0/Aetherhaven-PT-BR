@@ -65,6 +65,13 @@ internal static class Program
             using (var source = ZipFile.OpenRead(original))
             using (var patched = ZipFile.OpenRead(realCopy))
                 Check(source.Entries.All(e => patched.GetEntry(e.FullName) != null), "real JAR retains every original entry");
+            using (var patched = ZipFile.OpenRead(realCopy))
+                foreach (var entry in patched.Entries)
+                {
+                    using var input = entry.Open();
+                    _ = System.Security.Cryptography.SHA256.HashData(input);
+                }
+            Check(true, "every entry in real patched JAR is readable");
             PackageInstaller.Restore(installed.BackupRecordPath);
             Check(PackageInstaller.Hash(original) == PackageInstaller.Hash(realCopy), "real JAR install and restore");
         }

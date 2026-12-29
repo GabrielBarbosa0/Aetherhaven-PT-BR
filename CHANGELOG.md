@@ -1,5 +1,11 @@
 # Histórico
 
+## 2026-12-29 — Correção do instalador v0.1.1
+
+- Corrige a montagem do JAR: a v0.1 podia deixar cabeçalhos ZIP inválidos e impedir o carregamento dos recursos do mod.
+- Reconstrói o arquivo em vez de atualizá-lo no lugar e lê todas as entradas antes de substituir o JAR instalado.
+- Para quem usou a v0.1, restaure o backup original antes de instalar a v0.1.1.
+
 ## 2026-12-29 — Instalador Windows 0.1.0
 
 - Interface C# / Windows Forms, com publicação autocontida para Windows x64.
