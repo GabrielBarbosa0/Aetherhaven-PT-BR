@@ -1,38 +1,89 @@
 # Aetherhaven 5.0.4 — Tradução pt-BR
 
-Tradução comunitária do mod **Aetherhaven 5.0.4** para português do Brasil.
+Tradução comunitária do **Aetherhaven 5.0.4**, de **Hexvane**, para português do Brasil. Mantida por [GabrielBarbosa0](https://github.com/GabrielBarbosa0).
 
-O projeto contém somente os arquivos alterados em relação ao mod original. O JAR original, cópias extraídas, builds, backups e caches de tradução não são versionados.
+O projeto está em revisão contínua, com ajustes a partir de testes em jogo. Os nomes próprios dos NPCs são preservados, como **Pepper Ashford**, **Gorruk Stonevein** e **Garren Vale**; cargos, diálogos e textos de interface são traduzidos.
 
-## O que foi traduzido
+[English overview](#english-overview) · [Histórico](CHANGELOG.md) · [Como contribuir](CONTRIBUTING.md)
 
-- todas as chaves presentes nos arquivos de idioma `en-US`;
-- nomes e descrições de itens, missões, diálogos e interfaces;
-- textos literais gravados diretamente nos arquivos `.ui`;
-- calendário: ano, estações e horário no formato de 24 horas;
-- padronização dos nomes de materiais e itens conforme o português do jogo.
+## Escopo e estado atual
 
-O diretório `overlay/` reproduz a estrutura interna do JAR e contém apenas os arquivos modificados.
+- Diálogos, missões, itens, guias, edifícios, mensagens e interfaces.
+- Textos fixos em arquivos `.ui` e em classes Java modificadas.
+- Calendário localizado e horário no formato de 24 horas.
+- Botões mais curtos, como **COLETAR**, **PREENCHER**, **ADICIONAR** e **DESBLOQUEAR**.
+- Correções de seletores e eventos de interface afetados pela tradução, incluindo telas de necessidades e perfil.
 
-## Gerar o mod
+Na auditoria de **29/12/2026**, todas as **11.065 chaves** das tabelas originais `en-US` tinham correspondência em pt-BR, incluindo **1.833 entradas referenciadas pelos diálogos**. Isso mede presença de chaves, não comprova qualidade de cada tradução nem ausência de inglês ou falhas em todas as situações do jogo.
 
-É necessário ter o Java/JDK com o comando `jar.exe` disponível e possuir legalmente o arquivo original `Aetherhaven-5.0.4.jar`.
+A versão de referência é **5.0.4**. A compatibilidade com outras versões do mod não foi validada. Veja as mudanças recentes no [histórico](CHANGELOG.md).
+
+## O que este repositório contém
+
+`overlay/` reproduz os caminhos internos do JAR e reúne os arquivos alterados ou acrescentados: tabelas de idioma, interfaces, dados JSON, guias e classes `.class` modificadas. Portanto, este projeto inclui mais do que um pacote de idioma.
+
+O JAR original e o JAR final não são versionados. O pacote traduzido é montado localmente usando sua cópia do original.
+
+| Caminho | Finalidade |
+| --- | --- |
+| `overlay/` | Arquivos aplicados sobre o mod original |
+| `patch_src/` | Código-fonte dos adaptadores Java de localização |
+| `tools/` | Mapeamentos e ferramentas auxiliares |
+| `build_mod.ps1` | Monta o JAR usando o original e o overlay |
+| `audit_*.py` | Auditorias de cobertura e possíveis textos em inglês |
+| `sync_*.py` | Sincronização de nomes de edifícios |
+
+## Gerar o pacote
+
+Requisitos: Windows com PowerShell, JDK com `jar.exe` no PATH e sua cópia de **Aetherhaven-5.0.4.jar**. Python não é necessário para montar o pacote; é usado pelas ferramentas auxiliares.
+
+Na pasta do projeto:
 
 ```powershell
+jar.exe --version
 .\build_mod.ps1 -OriginalJar "C:\caminho\Aetherhaven-5.0.4.jar"
 ```
 
-O resultado será criado em `build/Aetherhaven-5.0.4-pt-BR.jar`.
+Saída padrão: `build/Aetherhaven-5.0.4-pt-BR.jar`. O script informa o SHA-256 ao terminar. Para escolher o destino:
 
-## Instalação
+```powershell
+.\build_mod.ps1 -OriginalJar "C:\caminho\Aetherhaven-5.0.4.jar" -OutputJar ".\build\Aetherhaven-5.0.4-pt-BR.jar"
+```
 
-Com o jogo fechado, copie o JAR gerado para a pasta de mods do perfil do Hytale e remova outras versões do Aetherhaven desse mesmo perfil para evitar carregamento duplicado.
+O script empacota as classes já presentes no overlay; ele **não recompila os fontes Java**. Mudanças em `patch_src/` precisam ser compiladas e refletidas no overlay antes de gerar um novo pacote.
 
-## Ferramentas auxiliares
+## Instalar ou atualizar
 
-- `translate_missing_lang.py`: compara `en-US` e `pt-BR`, preserva placeholders e detecta chaves ausentes;
-- `translate_ui_literals.py`: localiza e traduz textos escritos diretamente nas interfaces `.ui`;
-- `patch_calendar_locale.py`: aplica a localização do calendário nas classes Java extraídas.
-- `patch_workplace_ui.py`: traduz textos do cajado de construção gravados diretamente no bytecode Java.
+1. Feche o jogo e o servidor, se houver.
+2. Faça backup do mundo e do JAR que está em uso.
+3. Copie o JAR gerado para a pasta de mods usada pelo seu perfil ou mundo.
+4. Mova versões anteriores do Aetherhaven para uma pasta de backup fora da pasta de mods carregada, evitando duas cópias ativas.
+5. Reabra o jogo e teste as telas e os diálogos.
 
-Este é um projeto comunitário e não é afiliado aos autores do Aetherhaven ou do Hytale.
+A pasta exata depende da instalação. Atualizar o JAR não exige substituir ou recriar o mundo.
+
+**Comportamento do idioma:** a montagem também copia as tabelas pt-BR para `en-US` dentro do JAR final, pois alguns fluxos consultam esse idioma diretamente. Este pacote é voltado a pt-BR; ele não preserva a alternância normal para inglês nesses textos.
+
+**Mundos existentes:** nomes de construções comunitárias já importadas podem estar gravados no save e continuar em inglês após trocar o JAR. A ferramenta de sincronização para esses casos é descrita em [CONTRIBUTING.md](CONTRIBUTING.md). Ela não é executada automaticamente na instalação.
+
+## Encontrou um problema?
+
+Abra uma [issue](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/issues) com a versão do mod, o texto ou a tela afetada, o caminho para reproduzir e uma captura de tela. Para desconexões, inclua a mensagem de erro e o trecho relevante do log, removendo dados pessoais.
+
+Relatos de inglês residual, nomes próprios alterados, botões cortados ou problemas de interface ajudam a revisão. Não há garantia de tradução perfeita ou de ausência de crashes.
+
+## Créditos e licença
+
+Aetherhaven é um mod de Hexvane. Esta tradução é comunitária e não é afiliada oficialmente ao autor do mod ou ao Hytale.
+
+A [licença MIT](LICENSE) cobre as contribuições originais deste projeto, na medida dos direitos de seus contribuidores. Arquivos derivados do mod, incluindo classes e recursos modificados, continuam sujeitos aos direitos e condições dos respectivos autores; a licença deste repositório não concede direitos sobre o mod original.
+
+## English overview
+
+This is an unofficial **Brazilian Portuguese localization of Aetherhaven 5.0.4**, maintained by GabrielBarbosa0. It covers dialogue, quests, UI, guides, items and building text, while preserving NPC proper names.
+
+The repository contains an overlay, localization tools and modified Java classes. It does not include the original or assembled mod JAR. Building requires your own original 5.0.4 JAR, PowerShell and a JDK providing `jar.exe`.
+
+The build also mirrors pt-BR tables into en-US to handle hardcoded language fallbacks. It packages the existing overlay classes rather than compiling the Java helper sources.
+
+Translation review and gameplay testing are ongoing. Full language-key coverage does not guarantee that every gameplay path is translated or free of bugs. Other mod versions have not been validated. Feedback and discussion about upstream integration are welcome.

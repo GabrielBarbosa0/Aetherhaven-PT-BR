@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import struct
@@ -12,10 +13,6 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 JAR = ROOT / "original" / "Aetherhaven-5.0.4.jar"
 OVERLAY = ROOT / "overlay"
-WORLD_ROOTS = [
-    Path(r"D:\Games\Hytale\UserData\Saves\Novo mundo 3\mods\Hexvane_Aetherhaven"),
-    Path(r"D:\Games\Hytale\UserData\Saves\CAVALEIROS CLT\mods\Hexvane_Aetherhaven"),
-]
 
 MARKERS = {
     "a", "about", "active", "after", "all", "and", "animal", "animals", "are",
@@ -154,6 +151,14 @@ def scan_file(name: str, data: bytes) -> list[tuple[str, str]]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Audit possible English text in the mod and optional world data.")
+    parser.add_argument("kinds", nargs="*", help="Optional output filters, such as lang, ui, json or class.")
+    parser.add_argument("--world-root", type=Path, action="append", default=[],
+                        help="World mod-data directory to scan; may be repeated. Read-only.")
+    args = parser.parse_args()
+    for world_root in args.world_root:
+        if not world_root.is_dir():
+            parser.error(f"World directory not found: {world_root}")
     sys.stdout.reconfigure(errors="replace")
     files = effective_files()
     findings: list[tuple[str, str, str]] = []
@@ -164,7 +169,7 @@ def main() -> None:
             continue
         for kind, value in scan_file(name, data):
             findings.append((kind, name, value))
-    for world_root in WORLD_ROOTS:
+    for world_root in args.world_root:
         if not world_root.exists():
             continue
         for path in world_root.rglob("*.json"):
@@ -173,7 +178,7 @@ def main() -> None:
     print(f"TOTAL={len(findings)}")
     print("POR_TIPO=" + json.dumps(Counter(kind for kind, _, _ in findings), ensure_ascii=False))
     print("POR_ARQUIVO=" + json.dumps(Counter(name for _, name, _ in findings).most_common(40), ensure_ascii=False))
-    selected = set(sys.argv[1:])
+    selected = set(args.kinds)
     for kind, name, value in findings:
         if selected and kind not in selected:
             continue
