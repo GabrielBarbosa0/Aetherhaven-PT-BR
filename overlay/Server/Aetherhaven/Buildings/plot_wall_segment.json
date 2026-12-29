@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_segment",
-  "displayName": "Wall segment",
+  "displayName": "Segmento da Muralha",
   "description": "Uma seção reta de muralha de pedra para delimitar a cidade.",
   "prefabPath": "Wall_NS.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall",

@@ -11,7 +11,7 @@ O Centro Comunitário é um antigo salão público que sua cidade reconstruirá 
 ## Primeiros passos
 
 1. Construa a **Câmara Municipal** e expanda sua cidade para **Nível da cidade 2**.
-2. Pergunte a **Ancião Lyren** sobre o antigo salão e pegue a ficha do terreno do **Centro Comunitário**.
+2. Pergunte a **Elder Lyren** sobre o antigo salão e pegue a ficha do terreno do **Centro Comunitário**.
 3. Coloque o terreno e construa-o como qualquer outro edifício.
 4. Diga a Lyren que o corredor está de pé.
 

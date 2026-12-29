@@ -1,5 +1,5 @@
 board.hint = Pressione [{key}] para ler a placa antiga
-board.retired = Este conselho está aposentado. Os projetos da cidade agora acontecem no Centro Comunitário: pergunte ao Élder Lyren sobre isso.
+board.retired = Este conselho está aposentado. Os projetos da cidade agora acontecem no Centro Comunitário: pergunte ao Elder Lyren sobre isso.
 commands.projects.desc = Inspecione os projetos antigos da sua cidade (admin)
 commands.projects.noTown = Junte-se a uma cidade primeiro para ajudar com seus projetos.
 commands.projects.off = Os projetos da cidade estão desligados neste servidor.

@@ -1,6 +1,6 @@
 {
   "id": "plot_market_stall",
-  "displayName": "Merchant Shop",
+  "displayName": "Banca de Mercado",
   "description": "Uma loja onde Vex pode vender suas mercadorias.",
   "touristDestination": true,
   "prefabPath": "plot_merchant_shop.prefab.json",

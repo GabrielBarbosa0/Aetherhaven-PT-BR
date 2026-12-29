@@ -29,7 +29,7 @@ Locais de trabalho são áreas que você marca para civis empregados Moradores. 
 
 ## Configure seu primeiro local de trabalho
 
-1. Recrute o supervisor e termine a construção necessária. Pergunte sobre **locais de trabalho de aprendizes** e desbloqueie o tipo desejado. A missão **Um Lugar para Trabalhar**, do Ancião Lyren, ajuda você a começar.
+1. Recrute o supervisor e termine a construção necessária. Pergunte sobre **locais de trabalho de aprendizes** e desbloqueie o tipo desejado. A missão **Um Lugar para Trabalhar**, do Elder Lyren, ajuda você a começar.
 2. Crie uma **Equipe de Construção** no Departamento de Planejamento Urbano. Qualquer camada pode gerenciar locais de trabalho.
 3. Escolha **Criar local de trabalho** no menu do modo da pauta e marque dois cantos opostos do solo. Escolha um nome e tipo e salve.
 4. Coloque a estação desejada do tipo dentro da área marcada e deixe um percurso pedestre até ela. Estações e espaços de cultivo até **dois quarteirões abaixo** do piso marcado também contam, para que você possa marcar cantos em uma cerca ou borda elevada. A tela local de trabalho mostra as alturas que verifica.

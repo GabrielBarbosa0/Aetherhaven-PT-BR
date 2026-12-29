@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_palisade_segment",
-  "displayName": "Timber Palisade",
+  "displayName": "Paliçada de madeira",
   "description": "Uma seção de troncos afiados, erguidos e presos a uma travessa.",
   "prefabPath": "Wall_Palisade_Segment.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall",

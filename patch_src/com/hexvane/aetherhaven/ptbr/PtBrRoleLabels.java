@@ -8,6 +8,10 @@ public final class PtBrRoleLabels {
     private PtBrRoleLabels() {
     }
 
+    public static String professionTranslationKey(String roleId, String kind) {
+        return AetherhavenRoleLabels.professionTranslationKey(roleId, kind);
+    }
+
     public static String kindDisplayTitle(String kind) {
         if (kind == null || kind.isBlank()) {
             return "Residente";

@@ -1,6 +1,6 @@
 {
   "id": "plot_warehouse",
-  "displayName": "Warehouse",
+  "displayName": "Armazém",
   "description": "Um galpão de carga com escritório de registros para Mara e a equipe de entregas da cidade.",
   "touristDestination": true,
   "prefabPath": "Warehouse.prefab.json",

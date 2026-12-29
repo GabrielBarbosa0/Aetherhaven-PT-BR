@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_palisade_gate",
-  "displayName": "Palisade lookout gate",
+  "displayName": "Portão de vigia da paliçada",
   "description": "Uma passagem pela paliçada com uma torre de vigia coberta acima.",
   "prefabPath": "Wall_Palisade_Gate.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Gate",

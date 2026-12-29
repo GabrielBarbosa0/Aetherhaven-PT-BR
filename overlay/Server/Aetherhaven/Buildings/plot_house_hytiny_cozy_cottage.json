@@ -1,6 +1,6 @@
 {
   "id": "plot_house_hytiny_cozy_cottage",
-  "displayName": "Hytiny's Cozy Cottage",
+  "displayName": "Chalé aconchegante de Hytiny",
   "description": "Uma casa de campo aconchegante. Conta como casa padrão para atribuição de moradores e missões. Construção criada por HytinyBuilds.",
   "prefabPath": "Hytinys_Cozy_Cottage.prefab.json",
   "countsAsConstructionId": "plot_house",

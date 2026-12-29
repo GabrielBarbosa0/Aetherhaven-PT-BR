@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_palisade_tower_straight",
-  "displayName": "Palisade tower",
+  "displayName": "Torre paliçada",
   "description": "Uma torre de vigia de madeira com paliçada em dois lados.",
   "prefabPath": "Wall_Palisade_Tower_Straight.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",

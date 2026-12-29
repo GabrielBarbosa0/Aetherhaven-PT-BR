@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_rampart_segment",
-  "displayName": "Mossy Rampart",
+  "displayName": "Muralha coberta de musgo",
   "description": "Uma antiga muralha de pedra com passagem no topo, coberta de musgo e hera.",
   "prefabPath": "Wall_Rampart_Segment.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall",

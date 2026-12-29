@@ -1,6 +1,6 @@
 {
   "id": "plot_builders_hut",
-  "displayName": "Builder's Hut",
+  "displayName": "Cabana do Construtor",
   "description": "Um lugar onde o construtor projeta e planeja suas construções.",
   "prefabPath": "plot_builders_hut.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token_Builders_Hut",

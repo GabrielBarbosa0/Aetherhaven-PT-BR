@@ -1,6 +1,6 @@
 {
   "id": "outpost_forgotten_temple_drylands",
-  "displayName": "Drylands Forgotten Temple",
+  "displayName": "Templo Esquecido das Terras Secas",
   "displayNameLangKey": "aetherhaven_outpostbuildings.buildings.outpost_forgotten_temple_drylands.displayName",
   "description": "Restaure a alvenaria de arenito, remova os escombros e consagre novamente o santuário a Gaia.",
   "prefabPath": "Aetherhaven/Temples/Forgotten_Temple_Drylands_Restored.prefab.json",

@@ -2,7 +2,7 @@
   "id": "plot_park_orchard",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Orchard Corner",
+  "displayName": "Canto do Pomar",
   "description": "Macieiras, uma mesa de piquenique e um antigo poço de pedra atrás da cerca do jardim.",
   "prefabPath": "Park_Orchard.prefab.json",
   "selfBuildGameDays": 1,

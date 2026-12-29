@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_tower_outercorner_se",
-  "displayName": "Wall corner tower",
+  "displayName": "Torre de canto da muralha",
   "description": "Uma torre de parede para um canto exterior com duas conexões.",
   "prefabPath": "Wall_Tower_OuterCorner_SE.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",

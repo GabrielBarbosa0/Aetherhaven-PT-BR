@@ -1,6 +1,6 @@
 {
   "id": "outpost_house_quartzite",
-  "displayName": "Outpost House",
+  "displayName": "Casa do Posto Avançado",
   "description": "Uma casa de quartzito com estrutura de madeira, duas camas e lareira. Só pode ser construída dentro do perímetro de um posto avançado quando ele se torna um Bastião. A própria equipe do posto a constrói, e as camas pertencem aos moradores do local.",
   "prefabPath": "Aetherhaven/Outposts/Quartzite_Outpost_House.prefab.json",
   "plotAnchorOffset": [

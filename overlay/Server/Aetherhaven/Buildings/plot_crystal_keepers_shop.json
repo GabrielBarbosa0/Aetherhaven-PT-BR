@@ -1,6 +1,6 @@
 {
   "id": "plot_crystal_keepers_shop",
-  "displayName": "Crystal Keeper's Shop",
+  "displayName": "Loja do Guardião dos Cristais",
   "description": "Uma loja para vender pedras preciosas e cristais.",
   "prefabPath": "plot_crystal_keepers_shop.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token",

@@ -1,6 +1,6 @@
 {
   "id": "outpost_quartzite_001_stronghold",
-  "displayName": "Outpost Stronghold",
+  "displayName": "Fortaleza do Posto Avançado",
   "description": "O Salão do posto avançado evoluiu para Fortaleza: uma grande torre se ergue acima das muralhas com mais quatro camas, ao lado do pátio externo.",
   "prefabPath": "Aetherhaven/Outposts/Quartzite_Outpost_001_Stronghold.prefab.json",
   "plotAnchorOffset": [

@@ -1,6 +1,6 @@
 {
   "id": "plot_doctor",
-  "displayName": "Clinic",
+  "displayName": "Clínica",
   "description": "Construa uma clínica para Elara cuidar de moradores e guardas feridos.",
   "touristDestination": true,
   "prefabPath": "Clinic.prefab.json",

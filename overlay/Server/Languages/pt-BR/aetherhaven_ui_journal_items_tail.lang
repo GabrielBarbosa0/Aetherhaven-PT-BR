@@ -181,13 +181,13 @@ items.Aetherhaven_Wood_Scaffold.description=Suba como uma escada. Clique com o b
 items.Aetherhaven_Wood_Scaffold.legendUse=Usar (F): estender a torre/ramo a partir do topo enquanto mira no andaime. Clique com o botão direito: colocação normal de blocos.
 
 # === NPC role display names (npcRoles.*) ===
-npcRoles.Aetherhaven_Elder_Lyren.name=Ancião Lyren
+npcRoles.Aetherhaven_Elder_Lyren.name=Elder Lyren
 npcRoles.Aetherhaven_Innkeeper.name=Corin Mosscup
 npcRoles.Aetherhaven_Merchant.name=Vex Sunderlane
-npcRoles.Aetherhaven_Blacksmith.name=Vale Garren
+npcRoles.Aetherhaven_Blacksmith.name=Garren Vale
 npcRoles.Aetherhaven_Farmer.name=Irienne Mossmark
 npcRoles.Aetherhaven_Priestess.name=Serah Thornwell
-npcRoles.Aetherhaven_Miner.name=Veia de pedra Gorruk
+npcRoles.Aetherhaven_Miner.name=Gorruk Stonevein
 npcRoles.Aetherhaven_Logger.name=Seren Fairhollow
 npcRoles.Aetherhaven_Rancher.name=Thalen Meadowrun
 npcRoles.Aetherhaven_Townsfolk.name=moradores da cidade
@@ -195,7 +195,7 @@ npcRoles.Aetherhaven_Guild_Master.name=Lyra Fairhollow
 npcRoles.Aetherhaven_Bard.name=Elias Thornwood
 npcRoles.Aetherhaven_Crystal_Keeper.name=Vaelith Prismshade
 npcRoles.Aetherhaven_Pyrotechnic.name=Grubble Sparkmatch
-npcRoles.Aetherhaven_Florist.name=Hera Bloomwell
+npcRoles.Aetherhaven_Florist.name=Ivy Bloomwell
 npcRoles.Aetherhaven_Builder.name=Rowan Ridgecraft
 npcRoles.Aetherhaven_Guard.name=Guarda da cidade
 
@@ -311,6 +311,6 @@ aetherhaven.ui.townJournal.scheduleGoingToRest = Indo descansar
 aetherhaven.ui.townJournal.scheduleGoingToRestaurant = Indo ao restaurante
 aetherhaven.ui.townJournal.scheduleResting = Descansando
 aetherhaven.ui.townJournal.unpinQuest = Desafixar missão
-npcRoles.Aetherhaven_Chef.name = Pimenta Ashford
-npcRoles.Aetherhaven_Clown.name = Bozo Desolado
-npcRoles.Aetherhaven_Furniture_Merchant.name = Capitão Clive
+npcRoles.Aetherhaven_Chef.name = Pepper Ashford
+npcRoles.Aetherhaven_Clown.name = Bozo Bleak
+npcRoles.Aetherhaven_Furniture_Merchant.name = Cap'n Clive

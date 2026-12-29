@@ -1,6 +1,6 @@
 {
   "id": "outpost_forgotten_temple_grasslands",
-  "displayName": "Grasslands Forgotten Temple",
+  "displayName": "Templo Esquecido das Pastagens",
   "displayNameLangKey": "aetherhaven_outpostbuildings.buildings.outpost_forgotten_temple_grasslands.displayName",
   "description": "Restaure a alvenaria de mármore, remova os escombros e consagre novamente o santuário a Gaia.",
   "prefabPath": "Aetherhaven/Temples/Forgotten_Temple_Grasslands_Restored.prefab.json",

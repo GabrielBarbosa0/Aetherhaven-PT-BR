@@ -1,6 +1,6 @@
 ---
 name: Cap'n Clive
-description: "Missões, amizade, programação e presentes para o Capitão Clive."
+description: "Missões, amizade, programação e presentes para o Cap'n Clive."
 author: Hexvane
 npcRoleId: Aetherhaven_Furniture_Merchant
 ---
@@ -11,7 +11,7 @@ npcRoleId: Aetherhaven_Furniture_Merchant
 ### Missões
 
 #### Loja de móveis de Clive
-O capitão Clive quer uma loja adequada onde as pessoas possam ver seus acessórios de decoração.
+O Cap'n Clive quer uma loja adequada onde as pessoas possam ver seus acessórios de decoração.
 
 1. Fale com Clive na pousada e aceite a missão.
 2. Pegue o **projeto** da loja de Clive.

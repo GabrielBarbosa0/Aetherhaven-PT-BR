@@ -1,6 +1,6 @@
 {
   "id": "outpost_mage_tower_shale_tier3_001",
-  "displayName": "Shale Mage Tower",
+  "displayName": "Torre do Mago de Xisto",
   "displayNameLangKey": "aetherhaven_outpostbuildings.buildings.outpost_mage_tower_shale_tier3_001.displayName",
   "description": "Restaure a torre e abrigue alquimistas que destilam essências para a cidade.",
   "prefabPath": "Aetherhaven/MageTowers/Mage_Tower_Shale_Tier3_001_Restored.prefab.json",

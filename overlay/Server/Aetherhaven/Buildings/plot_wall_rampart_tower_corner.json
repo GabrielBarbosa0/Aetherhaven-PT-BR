@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_rampart_tower_corner",
-  "displayName": "Rampart corner tower",
+  "displayName": "Torre de canto da muralha",
   "description": "Uma torre de pedra coberta de musgo no canto da muralha.",
   "prefabPath": "Wall_Rampart_Tower_Corner.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",

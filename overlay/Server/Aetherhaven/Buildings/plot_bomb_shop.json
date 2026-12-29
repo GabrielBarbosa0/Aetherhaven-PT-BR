@@ -1,6 +1,6 @@
 {
   "id": "plot_bomb_shop",
-  "displayName": "Bomb Shop",
+  "displayName": "Loja de Bombas",
   "description": "Uma loja especializada em explosivos.",
   "prefabPath": "plot_bomb_shop.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token",

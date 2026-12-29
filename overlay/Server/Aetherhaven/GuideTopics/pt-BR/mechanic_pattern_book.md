@@ -15,7 +15,7 @@ Tobin pode construir qualquer acessório que tenha estudado. Fale com ele e esco
 2. **Encomende uma cópia.** Escolha um padrão conhecido e escolha **Encomende uma**. Os adereços custam materiais simples, nunca ouro.
 3. **Colete.** Tobin constrói o primeiro adereço em sua bancada durante seu horário de trabalho. Adereços finalizados aguardam em sua prateleira.
 
-Os adereços que Tobin ainda não viu aparecem como um ponto de interrogação. Capitão Clive, tesouros, presentes e festivais são bons lugares para encontrar novos.
+Os adereços que Tobin ainda não viu aparecem como um ponto de interrogação. Cap'n Clive, tesouros, presentes e festivais são bons lugares para encontrar novos.
 
 #### Materiais
 

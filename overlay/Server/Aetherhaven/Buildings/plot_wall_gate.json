@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_gate",
-  "displayName": "Wall gate",
+  "displayName": "Portão da muralha",
   "description": "Uma abertura com portão na muralha da cidade.",
   "prefabPath": "Wall_Gate_NS.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Gate",

@@ -46,10 +46,10 @@
     {
       "id": "talk",
       "kind": "dialogue_turn_in",
-      "text": "Diga ao Élder Lyren que seu local de trabalho está pronto. Ele dirá como colocar os habitantes da cidade para trabalhar nisso.",
+      "text": "Diga ao Elder Lyren que seu local de trabalho está pronto. Ele dirá como colocar os habitantes da cidade para trabalhar nisso.",
       "textLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.objective.talk",
       "hudTextLangKey": "aetherhaven_workplace_quest.aetherhaven.workplaceQuest.hud.talk",
-      "hudText": "Diga ao Élder Lyren que seu local de trabalho está pronto."
+      "hudText": "Diga ao Elder Lyren que seu local de trabalho está pronto."
     }
   ],
   "rewards": [

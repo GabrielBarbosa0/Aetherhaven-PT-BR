@@ -6,7 +6,7 @@ author: Hexvane
 
 # Correio
 
-O aldeões gosta de manter contato. Quando você pertence a uma cidade, eles escrevem cartas para você: boas-vindas de Ancião Lyren, notas de agradecimento de amigos, saudações quando as estações mudam e algumas fofocas. Muitas cartas trazem um pequeno presente quando sua cidade se transforma em uma vila.
+O aldeões gosta de manter contato. Quando você pertence a uma cidade, eles escrevem cartas para você: boas-vindas de Elder Lyren, notas de agradecimento de amigos, saudações quando as estações mudam e algumas fofocas. Muitas cartas trazem um pequeno presente quando sua cidade se transforma em uma vila.
 
 ## Obtendo uma caixa de correio
 
@@ -33,7 +33,7 @@ Sua caixa de correio comporta até 50 cartas. Quando estiver cheio, as cartas ma
 
 ## Quem escreve
 
-1. Ancião Lyren escreve quando você chega e sempre que a cidade cresce.
+1. Elder Lyren escreve quando você chega e sempre que a cidade cresce.
 2. Aldeões que gostam de você escrevem quando se tornam amigos, geralmente com um presente.
 3. Alguém sempre lembra você um dia antes do aniversário de um aldeão, junto com uma dica sobre o que ele adoraria.
 4. No primeiro dia de cada temporada, um aldeão escreve para marcá-la.

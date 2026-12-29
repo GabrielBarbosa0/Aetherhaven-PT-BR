@@ -188,7 +188,7 @@ $C.@PageOverlay {
         }
         Group { Anchor: (Left: 0, Right: 0, Top: 14, Height: 34); LayoutMode: Center; HitTestVisible: false;
           Group { Anchor: (Width: 150, Height: 34); Group { Anchor: (Left: 0, Right: 0, Top: 10, Height: 14); Background: PatchStyle(TexturePath: "AetherWalk/RuleL_a7.png", Color: #d6b46a); } }
-          Group { Anchor: (Width: 258, Height: 34); LayoutMode: Full;
+          Group { Anchor: (Width: 258, Height: 34); LayoutMode: Full; Visible: false;
             Group { Anchor: (Left: 14, Top: 0, Width: 230, Height: 34); Background: PatchStyle(TexturePath: "AetherWalk/Btn_A.png", HorizontalBorder: 20, VerticalBorder: 0); }
             Group { Anchor: (Left: 2, Top: 5, Width: 24, Height: 24); Background: PatchStyle(TexturePath: "AetherWalk/WDia.png", Color: #f3e5c5); }
             Group { Anchor: (Left: 232, Top: 5, Width: 24, Height: 24); Background: PatchStyle(TexturePath: "AetherWalk/WDia.png", Color: #f3e5c5); }
@@ -204,8 +204,8 @@ $C.@PageOverlay {
           }
           Group { Anchor: (Width: 150, Height: 34); Group { Anchor: (Left: 0, Right: 0, Top: 10, Height: 14); Background: PatchStyle(TexturePath: "AetherWalk/RuleR_a7.png", Color: #d6b46a); } }
         }
-        Label #VillagerNeedsTitleText { Visible: false;
-          Anchor: (Left: 0, Top: 30, Right: 0, Height: 22);
+        Label #VillagerNeedsTitleText { Visible: true;
+          Anchor: (Left: 0, Top: 20, Right: 0, Height: 22);
           Style: @TmTitle;
           HitTestVisible: false;
           Text: "";

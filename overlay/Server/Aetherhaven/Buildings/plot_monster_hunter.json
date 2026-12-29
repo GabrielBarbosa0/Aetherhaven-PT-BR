@@ -1,6 +1,6 @@
 {
   "id": "plot_monster_hunter",
-  "displayName": "Hunter's Lodge",
+  "displayName": "Alojamento de Caça",
   "description": "Construa um alojamento para Kael com uma arena para caçadas de sobrevivência.",
   "prefabPath": "Hunter_Lodge.prefab.json",
   "selfBuildGameDays": 1.0,

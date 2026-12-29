@@ -70,11 +70,11 @@ Final do outono, do meio da tarde até meia-noite. Um labirinto de sebes preench
 
 ## Festival de Mercado
 
-Meados do outono, de manhã à noite. Os membros da cidade ocupam uma barraca compartilhada na praça. Ancião Lyren percorre quatro arquibancadas e depois nomeia um vencedor.
+Meados do outono, de manhã à noite. Os membros da cidade ocupam uma barraca compartilhada na praça. Elder Lyren percorre quatro arquibancadas e depois nomeia um vencedor.
 
 * Interaja com a barraca da cidade para distribuir até nove mercadorias. Todos na cidade compartilham aquela barraca, então misture o que você traz.
 * Variedade e produtos mais raros pontuam melhor. Slots vazios não pontuam nada.
-* Fale com **Ancião Lyren** quando a tenda estiver pronta. Pergunte como funciona o concurso se quiser os tipos de pontuação. Ela anda pelas arquibancadas, aí você pode perguntar quem ganhou.
+* Fale com **Elder Lyren** quando a tenda estiver pronta. Pergunte como funciona o concurso se quiser os tipos de pontuação. Ela anda pelas arquibancadas, aí você pode perguntar quem ganhou.
 * O primeiro, segundo e terceiro lugares ganham ingressos extras para o festival de outono. O primeiro lugar também ganha um **Corin Plushie** e um **Heartberry** uma vez para a cidade naquele ano. Os ingressos podem ser coletados uma vez por pessoa por ano. A coleta também devolve as mercadorias da barraca da cidade.
 * Peça a Lyren para ver o placar da cidade. Ele classifica as cidades por pontuação de barracas, não por pessoas.
 * Algumas barracas de ingressos abertas moradores para o dia. Fale com eles para gastar os ingressos do festival de outono em produtos adequados ao seu trabalho.

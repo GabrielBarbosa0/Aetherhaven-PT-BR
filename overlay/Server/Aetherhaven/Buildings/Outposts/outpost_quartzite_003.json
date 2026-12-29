@@ -1,6 +1,6 @@
 {
   "id": "outpost_quartzite_003",
-  "displayName": "Outpost House",
+  "displayName": "Casa do Posto Avançado",
   "description": "Um posto avançado de quartzito restaurado, com muralha ameada, portão, passagem elevada e uma casa com lareira e três camas no pátio.",
   "prefabPath": "Aetherhaven/Outposts/Quartzite_Outpost_003_Repaired.prefab.json",
   "plotAnchorOffset": [

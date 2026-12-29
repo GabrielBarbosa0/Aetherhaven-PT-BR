@@ -1,6 +1,6 @@
 {
   "id": "plot_museum",
-  "displayName": "Museum",
+  "displayName": "Museu",
   "description": "Um amplo museu de mármore sob um telhado de terracota, com pórtico de colunas e uma grande entrada para as galerias da cidade. O Professor Quillfeather mantém seu posto no pátio frontal.",
   "touristDestination": true,
   "prefabPath": "Museum.prefab.json",

@@ -1166,7 +1166,7 @@ $C.@PageOverlay {
         }
         Group { Anchor: (Left: 0, Right: 0, Top: 14, Height: 34); LayoutMode: Center; HitTestVisible: false;
           Group { Anchor: (Width: 46, Height: 34); Group { Anchor: (Left: 0, Right: 0, Top: 10, Height: 14); Background: PatchStyle(TexturePath: "AetherWalk/RuleL_a7.png", Color: #d6b46a); } }
-          Group { Anchor: (Width: 303, Height: 34); LayoutMode: Full;
+          Group { Anchor: (Width: 303, Height: 34); LayoutMode: Full; Visible: false;
             Group { Anchor: (Left: 14, Top: 0, Width: 275, Height: 34); Background: PatchStyle(TexturePath: "AetherWalk/Btn_A.png", HorizontalBorder: 20, VerticalBorder: 0); }
             Group { Anchor: (Left: 2, Top: 5, Width: 24, Height: 24); Background: PatchStyle(TexturePath: "AetherWalk/WDia.png", Color: #f3e5c5); }
             Group { Anchor: (Left: 277, Top: 5, Width: 24, Height: 24); Background: PatchStyle(TexturePath: "AetherWalk/WDia.png", Color: #f3e5c5); }
@@ -1191,7 +1191,7 @@ $C.@PageOverlay {
           Anchor: (Top: 22, Left: 0, Right: 0, Height: 32);
           LayoutMode: Full;
           HitTestVisible: false;
-          Label #MoveBuildingModalTitle { Visible: false; Anchor: (Full: 0);
+          Label #MoveBuildingModalTitle { Visible: true; Anchor: (Full: 0);
             Style: (...@WTitleStyle, HorizontalAlignment: Center);
             Padding: (Horizontal: 12);
             Text: "";

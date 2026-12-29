@@ -2,7 +2,7 @@
   "id": "plot_inn",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Inn",
+  "displayName": "Estalagem",
   "description": "Uma estalagem completa para a cidade, com quartos de hóspedes, lareira para refeições e uma mesa para registros e recepção de viajantes.",
   "prefabPath": "Inn.prefab.json",
   "selfBuildGameDays": 0.5,

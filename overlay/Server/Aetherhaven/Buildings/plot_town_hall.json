@@ -1,6 +1,6 @@
 {
   "id": "plot_town_hall",
-  "displayName": "Town hall",
+  "displayName": "Prefeitura",
   "description": "Um salão cívico com estante de registros da cidade, mesa de planejamento e tesouraria.",
   "touristDestination": true,
   "prefabPath": "Townhall.prefab.json",

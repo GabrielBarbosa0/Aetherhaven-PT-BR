@@ -1,6 +1,6 @@
 {
   "id": "plot_furniture_shop",
-  "displayName": "Furniture Shop",
+  "displayName": "Loja de móveis",
   "description": "Uma loja para vender adereços de decoração.",
   "prefabPath": "Furniture_Shop.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token_Furniture_Shop",

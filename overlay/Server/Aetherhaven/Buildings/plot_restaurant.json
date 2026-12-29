@@ -1,6 +1,6 @@
 {
   "id": "plot_restaurant",
-  "displayName": "Restaurant",
+  "displayName": "Restaurante",
   "description": "Um lugar para as pessoas se reunirem para comer.",
   "prefabPath": "plot_restaurant.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token_Restaurant",

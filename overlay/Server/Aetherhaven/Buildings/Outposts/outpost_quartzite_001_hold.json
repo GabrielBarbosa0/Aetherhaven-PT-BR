@@ -1,6 +1,6 @@
 {
   "id": "outpost_quartzite_001_hold",
-  "displayName": "Outpost Hold",
+  "displayName": "Posto Avançado",
   "description": "O Salão do posto avançado evoluiu para Bastião: um pátio externo cercado pela mesma muralha, com alojamento de mais quatro camas e um depósito coberto.",
   "prefabPath": "Aetherhaven/Outposts/Quartzite_Outpost_001_Hold.prefab.json",
   "plotAnchorOffset": [

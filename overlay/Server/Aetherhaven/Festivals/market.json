@@ -2,7 +2,7 @@
   "id": "market",
   "displayName": "Market Festival",
   "displayNameLangKey": "aetherhaven_festivals.aetherhaven.festival.market.name",
-  "description": "No meio do outono acontece o concurso do mercado. Os moradores abastecem uma barraca comunitária, o Ancião Lyren a compara com três concorrentes e o primeiro lugar recebe um Corin de pelúcia e uma Frutacoração.",
+  "description": "No meio do outono acontece o concurso do mercado. Os moradores abastecem uma barraca comunitária, o Elder Lyren a compara com três concorrentes e o primeiro lugar recebe um Corin de pelúcia e uma Frutacoração.",
   "prefabPath": "Festivals/Festival_Market.prefab.json",
   "season": "AUTUMN",
   "dayOfSeason": 21,

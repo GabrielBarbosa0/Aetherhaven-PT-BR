@@ -1,6 +1,6 @@
 {
   "id": "outpost_forgotten_temple_snowlands",
-  "displayName": "Snowlands Forgotten Temple",
+  "displayName": "Templo Esquecido de Snowlands",
   "displayNameLangKey": "aetherhaven_outpostbuildings.buildings.outpost_forgotten_temple_snowlands.displayName",
   "description": "Restaure a alvenaria de xisto, remova os escombros e consagre novamente o santuário a Gaia.",
   "prefabPath": "Aetherhaven/Temples/Forgotten_Temple_Snowlands_Restored.prefab.json",

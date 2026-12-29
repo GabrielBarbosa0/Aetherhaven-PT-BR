@@ -37,7 +37,7 @@ Animais incomuns comem colheitas posteriores:
 * Vaca e Veado: Abóbora, nível 4
 * Javali e Camelo: Beringela, nível 4
 * Tetrabird: Tomate, nível 5
-* Skrill: Pimenta, nível 5
+* Skrill: Pepper, nível 5
 
 Animais raros precisam dos mais recentes vegetais ou carne:
 

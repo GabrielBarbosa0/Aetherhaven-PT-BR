@@ -45,27 +45,15 @@ try {
         Copy-Item -LiteralPath $_.FullName -Destination $destination -Force
     }
 
-    # Alguns caminhos de interface do mod consultam en-US mesmo com o cliente
-    # em pt-BR. Espelhar as tabelas brasileiras usadas por esses caminhos evita
-    # que títulos de missão, profissões e nomes de edifício reapareçam em inglês.
-    $fallbackTables = @(
-        'aetherhaven_story_quests.lang',
-        'aetherhaven_town.lang',
-        'aetherhaven_ui_town.lang',
-        'aetherhaven_ui_journal_items_tail.lang',
-        'aetherhaven_buildings.lang',
-        'aetherhaven_barn.lang',
-        'aetherhaven_block_palettes.lang',
-        'aetherhaven_mastery.lang',
-        'aetherhaven_townsfolk_profile.lang'
-    )
-    foreach ($table in $fallbackTables) {
-        $ptBrTable = Join-Path $temporaryDirectory ("Server\Languages\pt-BR\" + $table)
-        $enUsTable = Join-Path $temporaryDirectory ("Server\Languages\en-US\" + $table)
-        if (-not (Test-Path -LiteralPath $ptBrTable -PathType Leaf)) {
-            throw "Tabela pt-BR não encontrada: $ptBrTable"
-        }
-        Copy-Item -LiteralPath $ptBrTable -Destination $enUsTable -Force
+    # Alguns caminhos do mod consultam en-US mesmo com o cliente em pt-BR.
+    # Como este pacote é exclusivamente brasileiro, espelhar todas as tabelas
+    # traduzidas impede que títulos e textos reapareçam em inglês nesses fluxos.
+    $ptBrLanguageDirectory = Join-Path $temporaryDirectory 'Server\Languages\pt-BR'
+    $enUsLanguageDirectory = Join-Path $temporaryDirectory 'Server\Languages\en-US'
+    New-Item -ItemType Directory -Path $enUsLanguageDirectory -Force | Out-Null
+    Get-ChildItem -LiteralPath $ptBrLanguageDirectory -Filter '*.lang' -File | ForEach-Object {
+        $enUsTable = Join-Path $enUsLanguageDirectory $_.Name
+        Copy-Item -LiteralPath $_.FullName -Destination $enUsTable -Force
     }
 
     if (Test-Path -LiteralPath $outputPath) {

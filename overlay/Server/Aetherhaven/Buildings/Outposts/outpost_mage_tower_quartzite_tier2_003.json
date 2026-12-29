@@ -1,6 +1,6 @@
 {
   "id": "outpost_mage_tower_quartzite_tier2_003",
-  "displayName": "Quartzite Mage Tower",
+  "displayName": "Torre do Mago de Quartzito",
   "displayNameLangKey": "aetherhaven_outpostbuildings.buildings.outpost_mage_tower_quartzite_tier2_003.displayName",
   "description": "Restaure a torre e abrigue alquimistas que destilam essências para a cidade.",
   "prefabPath": "Aetherhaven/MageTowers/Mage_Tower_Quartzite_Tier2_003_Restored.prefab.json",

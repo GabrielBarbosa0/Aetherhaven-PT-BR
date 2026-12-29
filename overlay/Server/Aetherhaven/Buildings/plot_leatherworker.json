@@ -1,6 +1,6 @@
 {
   "id": "plot_leatherworker",
-  "displayName": "Tannery",
+  "displayName": "Curtume",
   "description": "Construa um curtume para Hazel preparar peles e artigos de couro.",
   "touristDestination": true,
   "prefabPath": "Tannery.prefab.json",

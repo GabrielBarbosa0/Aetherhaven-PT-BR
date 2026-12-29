@@ -1,6 +1,6 @@
 {
   "id": "outpost_quartzite_002",
-  "displayName": "Outpost Lodge",
+  "displayName": "Alojamento Posto Avançado",
   "description": "Um posto avançado de quartzito restaurado, com muralha ameada, portão, passagem elevada e um alojamento com lareira e duas camas no pátio.",
   "prefabPath": "Aetherhaven/Outposts/Quartzite_Outpost_002_Repaired.prefab.json",
   "plotAnchorOffset": [

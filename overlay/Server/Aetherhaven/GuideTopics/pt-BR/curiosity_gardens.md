@@ -27,4 +27,4 @@ Um jardim conta como o parque da sua cidade. As missões que pedem um parque ace
 
 ## Adereços de rua
 
-**Capitão Clive** vende pequenos adereços de decoração de sua loja de móveis, como o **Poeiro de Pássaros** e a **Pilha de Suprimentos**. Ele traz um punhado diferente todos os dias, então verifique novamente se o que você deseja não está à venda.
+**Cap'n Clive** vende pequenos adereços de decoração de sua loja de móveis, como o **Poeiro de Pássaros** e a **Pilha de Suprimentos**. Ele traz um punhado diferente todos os dias, então verifique novamente se o que você deseja não está à venda.

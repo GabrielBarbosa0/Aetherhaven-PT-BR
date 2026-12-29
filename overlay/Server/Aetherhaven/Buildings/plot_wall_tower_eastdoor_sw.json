@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_tower_eastdoor_sw",
-  "displayName": "Wall tower",
+  "displayName": "Torre da muralha",
   "description": "Uma torre com porta e duas conexões para muralhas.",
   "prefabPath": "Wall_Tower_EastDoor_SW.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",

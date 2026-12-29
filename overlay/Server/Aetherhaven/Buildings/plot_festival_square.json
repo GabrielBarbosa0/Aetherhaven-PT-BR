@@ -2,7 +2,7 @@
   "id": "plot_festival_square",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Festival square",
+  "displayName": "Praça dos festivais",
   "description": "Uma praça pavimentada ampla com bancos e estátuas. Nos dias de festival a praça é decorada e a cidade se reúne aqui.",
   "prefabPath": "Festivals/Festival_Square.prefab.json",
   "selfBuildGameDays": 3.0,

@@ -2,7 +2,7 @@
   "id": "plot_gaia_altar",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Gaia altar",
+  "displayName": "Altar de Gaia",
   "description": "Um santuário tranquilo com uma estátua de Gaia para a sacerdotisa cuidar, e bancos para descansar pelo caminho.",
   "prefabPath": "Gaia_Altar.prefab.json",
   "selfBuildGameDays": 1.0,

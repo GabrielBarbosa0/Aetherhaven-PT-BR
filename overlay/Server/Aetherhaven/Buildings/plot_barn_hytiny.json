@@ -1,6 +1,6 @@
 {
   "id": "plot_barn_hytiny",
-  "displayName": "Hytiny's Barn",
+  "displayName": "Celeiro de Hytiny",
   "description": "Uma variante de celeiro que conta como celeiro padrão para trabalhos, produção e missões. Construção criada por HytinyBuilds.",
   "prefabPath": "Hytinys_Barn.prefab.json",
   "countsAsConstructionId": "plot_barn",

@@ -1,6 +1,6 @@
 {
   "id": "plot_druid",
-  "displayName": "Conservatory",
+  "displayName": "Jardim de Inverno",
   "description": "Construa uma estufa para Rowan cultivar plantas para alquimia.",
   "touristDestination": true,
   "prefabPath": "Conservatory.prefab.json",

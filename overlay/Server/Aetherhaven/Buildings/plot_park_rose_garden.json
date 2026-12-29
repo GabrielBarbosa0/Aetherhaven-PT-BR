@@ -2,7 +2,7 @@
   "id": "plot_park_rose_garden",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Rose Garden",
+  "displayName": "Jardim de Rosas",
   "description": "Cercas-vivas aparadas, canteiros de rosas, uma fonte de mármore e bancos para descansar.",
   "prefabPath": "Park_Rose_Garden.prefab.json",
   "selfBuildGameDays": 1,

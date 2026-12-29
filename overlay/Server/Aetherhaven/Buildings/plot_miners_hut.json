@@ -1,6 +1,6 @@
 {
   "id": "plot_miners_hut",
-  "displayName": "Miners hut",
+  "displayName": "Cabana do Mineiro",
   "description": "Uma pequena cabana com bancada de trabalho, onde Gorruk leva pedras e minérios para a cidade.",
   "prefabPath": "MinersHut.prefab.json",
   "selfBuildGameDays": 1.0,

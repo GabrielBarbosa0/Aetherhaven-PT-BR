@@ -1,6 +1,6 @@
 {
   "id": "plot_stables",
-  "displayName": "Stables",
+  "displayName": "Estábulos",
   "description": "Construa um estábulo para Wren Hartwell, com três baias e um cercado.",
   "touristDestination": true,
   "prefabPath": "Stables.prefab.json",

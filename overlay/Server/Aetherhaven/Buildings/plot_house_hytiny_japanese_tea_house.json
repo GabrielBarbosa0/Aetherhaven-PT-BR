@@ -1,6 +1,6 @@
 {
   "id": "plot_house_hytiny_japanese_tea_house",
-  "displayName": "Hytiny's Japanese Tea House",
+  "displayName": "Casa de Chá Japonesa de Hytiny",
   "description": "Uma tranquila casa de chá. Conta como casa padrão para atribuição de moradores e missões. Construção criada por HytinyBuilds.",
   "prefabPath": "Hytinys_Japanese_Tea_House.prefab.json",
   "countsAsConstructionId": "plot_house",

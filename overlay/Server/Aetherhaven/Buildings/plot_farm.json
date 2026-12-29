@@ -1,6 +1,6 @@
 {
   "id": "plot_farm",
-  "displayName": "Farm plot",
+  "displayName": "Terreno da Fazenda",
   "description": "Campos cercados, uma bancada de fazenda e um pequeno abrigo.",
   "prefabPath": "Farm_Plot.prefab.json",
   "selfBuildGameDays": 1.0,

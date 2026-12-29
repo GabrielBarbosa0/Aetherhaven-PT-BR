@@ -1,6 +1,6 @@
 {
   "id": "plot_blacksmith_shop",
-  "displayName": "Blacksmith shop",
+  "displayName": "Ferraria",
   "description": "Uma forja e balcão para Garren trabalhar metal na cidade.",
   "touristDestination": true,
   "prefabPath": "Blacksmith_Shop.prefab.json",

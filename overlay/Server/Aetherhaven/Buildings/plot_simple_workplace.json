@@ -1,6 +1,6 @@
 {
   "id": "plot_simple_workplace",
-  "displayName": "Simple Workplace",
+  "displayName": "Local de trabalho simples",
   "description": "Um espaço coberto para suas bancadas e mobília.",
   "prefabPath": "Simple_Workplace.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token",

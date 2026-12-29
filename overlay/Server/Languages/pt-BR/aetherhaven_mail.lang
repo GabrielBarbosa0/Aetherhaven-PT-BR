@@ -1,7 +1,7 @@
 items.Aetherhaven_Mailbox.description = Cartas e pequenos presentes dos aldeões chegam aqui.
 items.Aetherhaven_Mailbox.hint = Pressione [{key}] para verificar seu e-mail
 items.Aetherhaven_Mailbox.name = Caixa de Correio
-letter.birthday_innkeeper.body = O Corin conta os segredos dos outros, por isso aqui está um dos dele. Amanhã é o seu aniversário, e ele não tem um bolo feito para ele há anos. Estou a fazer uma. Se você pode trazer {gift} para a pousada, ele vai ficar sem palavras, o que seria um primeiro. Pimenta Ashford
+letter.birthday_innkeeper.body = O Corin conta os segredos dos outros, por isso aqui está um dos dele. Amanhã é o seu aniversário, e ele não tem um bolo feito para ele há anos. Estou a fazer uma. Se você pode trazer {gift} para a pousada, ele vai ficar sem palavras, o que seria um primeiro. Pepper Ashford
 letter.birthday_innkeeper.subject = Aniversário da Corin
 letter.birthday_lyren.body = Amanhã é o aniversário do Elder Lyren e ele vai fingir que se esqueceu. Não o fez. Ele verificou o calendário quatro vezes esta semana, eu mantenho o livro ao lado dele. Se encontrar o {gift}, traga-o para o corredor. Também vou parecer surpreendido. Mara Finch
 letter.birthday_lyren.subject = O aniversário do Ancião
@@ -75,7 +75,7 @@ letter.museum_wing_wardrobe.body = Todos os cinco parafusos de pano estão sob o
 letter.museum_wing_wardrobe.subject = Cinco parafusos de pano
 letter.rep_blacksmith_25.body = Não é grande escritor. Sobrou algum ferro depois da última encomenda. Pensei em ti. Bom ferro. Usa-o bem. Garren
 letter.rep_blacksmith_25.subject = Ferro sobresselente
-letter.rep_chef_25.body = Fiz tartes a mais outra vez. Isso é mentira, fiz dois extras de propósito. Passas sempre pela cozinha e dizes coisas boas sobre a minha sopa, e um cozinheiro nunca esquece isso. Come-os mornos, se puderes. Pimenta Ashford
+letter.rep_chef_25.body = Fiz tartes a mais outra vez. Isso é mentira, fiz dois extras de propósito. Passas sempre pela cozinha e dizes coisas boas sobre a minha sopa, e um cozinheiro nunca esquece isso. Come-os mornos, se puderes. Pepper Ashford
 letter.rep_chef_25.subject = Restos, mas do tipo bom
 letter.rep_doctor_25.body = Reparei nas nódoas negras com que voltas para casa. Não te vou dar sermões, principalmente porque sei que não funcionaria. Por favor, guarda isto contigo, e vem ver-me antes que fique sério, não depois. Elara Willowmere
 letter.rep_doctor_25.subject = Ordens médicas

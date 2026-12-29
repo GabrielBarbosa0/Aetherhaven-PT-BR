@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_rampart_gate",
-  "displayName": "Rampart gatehouse",
+  "displayName": "Portaria da muralha",
   "description": "Uma passagem pela muralha entre dois pilares iluminados por braseiros.",
   "prefabPath": "Wall_Rampart_Gate.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Gate",

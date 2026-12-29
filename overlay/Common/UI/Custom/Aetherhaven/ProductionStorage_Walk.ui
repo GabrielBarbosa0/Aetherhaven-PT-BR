@@ -384,7 +384,7 @@ $C.@PageOverlay {
   Group { Anchor: (Left: 0, Right: 0, Top: -10, Height: 80); LayoutMode: Center; HitTestVisible: false;
     Group { Anchor: (Width: 360, Height: 80); Background: PatchStyle(TexturePath: "AetherWalk/ShopGlow.png", Color: #ffffff(0.7)); }
   }
-  Group { Anchor: (Left: 0, Right: 0, Top: 14, Height: 34); LayoutMode: Center; HitTestVisible: false;
+  Group { Visible: false; Anchor: (Left: 0, Right: 0, Top: 14, Height: 34); LayoutMode: Center; HitTestVisible: false;
     Group { Anchor: (Width: 88, Height: 34); Group { Anchor: (Left: 0, Right: 0, Top: 10, Height: 14); Background: PatchStyle(TexturePath: "AetherWalk/RuleL_a7.png", Color: #d6b46a); } }
     Group { Anchor: (Width: 335, Height: 34); LayoutMode: Full;
       Group { Anchor: (Left: 14, Top: 0, Width: 307, Height: 34); Background: PatchStyle(TexturePath: "AetherWalk/Btn_A.png", HorizontalBorder: 20, VerticalBorder: 0); }
@@ -411,7 +411,7 @@ $C.@PageOverlay {
   Group { LayoutMode: Full; Anchor: (Left: 0, Right: 0, Top: 10, Height: $C.@TitleHeight);
       // (old title glow removed)
 
-      Label #ProductionTitleText { Visible: false;
+      Label #ProductionTitleText {
         Style: @TmTitle;
         Padding: (Horizontal: 19);
         Text: "";

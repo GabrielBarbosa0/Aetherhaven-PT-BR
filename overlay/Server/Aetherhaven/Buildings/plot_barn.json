@@ -1,6 +1,6 @@
 {
   "id": "plot_barn",
-  "displayName": "Barn",
+  "displayName": "Celeiro",
   "description": "Um celeiro com currais, uma bancada de fazenda e espaço para Thalen armazenar couros, carne, ovos e lã.",
   "prefabPath": "Barn.prefab.json",
   "selfBuildGameDays": 1.0,

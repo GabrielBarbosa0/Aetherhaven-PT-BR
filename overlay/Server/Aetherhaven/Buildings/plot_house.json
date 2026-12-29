@@ -1,6 +1,6 @@
 {
   "id": "plot_house",
-  "displayName": "House",
+  "displayName": "Casa",
   "description": "Uma casa compacta com cama e estante de registros da cidade. Defina o morador pelo bloco de gerenciamento.",
   "prefabPath": "House.prefab.json",
   "selfBuildGameDays": 0.5,

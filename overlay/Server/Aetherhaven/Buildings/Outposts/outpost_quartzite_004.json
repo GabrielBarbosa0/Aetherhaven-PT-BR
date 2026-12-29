@@ -1,6 +1,6 @@
 {
   "id": "outpost_quartzite_004",
-  "displayName": "Outpost Barracks",
+  "displayName": "Quartel do Posto Avançado",
   "description": "Um posto avançado de quartzito restaurado, com muralha ameada, portão, passagem elevada e um quartel com lareira e quatro camas no pátio.",
   "prefabPath": "Aetherhaven/Outposts/Quartzite_Outpost_004_Repaired.prefab.json",
   "plotAnchorOffset": [

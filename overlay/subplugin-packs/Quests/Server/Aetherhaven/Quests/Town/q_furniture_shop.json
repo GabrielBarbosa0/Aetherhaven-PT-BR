@@ -4,7 +4,7 @@
   "category": "town",
   "grantPlotTokenConstructionId": "plot_furniture_shop",
   "title": "Loja de móveis de Clive",
-  "description": "O capitão Clive quer uma loja adequada onde as pessoas possam ver seus acessórios de decoração.",
+  "description": "O Cap'n Clive quer uma loja adequada onde as pessoas possam ver seus acessórios de decoração.",
   "prerequisites": {
     "completedQuestIds": [],
     "anyCompletedQuestIds": []

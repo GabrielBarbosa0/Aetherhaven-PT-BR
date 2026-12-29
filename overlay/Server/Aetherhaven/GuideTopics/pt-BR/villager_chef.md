@@ -12,7 +12,7 @@ npcRoleId: Aetherhaven_Chef
 
 ### Missões
 
-#### Restaurante Pimenta
+#### Restaurante Pepper
 Pepper quer uma cozinha de verdade, não apenas uma chaleira compartilhada no Corin's.
 
 1. Fale com Pepper na pousada e aceite a missão.

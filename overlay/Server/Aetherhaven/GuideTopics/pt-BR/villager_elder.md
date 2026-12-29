@@ -1,5 +1,5 @@
 ---
-name: Ancião Lyren
+name: Elder Lyren
 description: "Missões, amizade, agenda e presentes para a Anciã Lyren."
 author: Hexvane
 npcRoleId: Aetherhaven_Elder_Lyren
@@ -7,7 +7,7 @@ npcRoleId: Aetherhaven_Elder_Lyren
 
 ![](wiki/villager_elder.png)
 
-O Ancião Lyren geralmente é encontrado na **prefeitura** quando está de plantão.
+O Elder Lyren geralmente é encontrado na **prefeitura** quando está de plantão.
 
 ### Missões
 

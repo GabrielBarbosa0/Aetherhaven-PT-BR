@@ -1,6 +1,6 @@
 {
   "id": "plot_alchemist",
-  "displayName": "Laboratory",
+  "displayName": "Laboratório",
   "description": "Construa um laboratório para Orin preparar suprimentos de expedição para os moradores.",
   "touristDestination": true,
   "prefabPath": "Laboratory.prefab.json",

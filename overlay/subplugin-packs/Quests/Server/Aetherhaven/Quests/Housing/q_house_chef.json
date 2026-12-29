@@ -34,7 +34,7 @@
     {
       "id": "talk",
       "kind": "dialogue_turn_in",
-      "text": "Fale com Pimenta.",
+      "text": "Fale com Pepper.",
       "textLangKey": "aetherhaven_story_quests.aetherhaven.storyQuests.q_house_chef.objective.talk"
     }
   ],

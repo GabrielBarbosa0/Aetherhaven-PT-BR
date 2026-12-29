@@ -129,6 +129,6 @@ Group #ProductionStorageSlot {
     }
     Label #LockedTitle { Anchor: (Height: 30, Bottom: 8); Style: (...$C.@DefaultLabelStyle, FontSize: 16, RenderBold: true, HorizontalAlignment: Center, TextColor: #adb6bf); }
     Label { Text: "BLOQUEADO"; Anchor: (Height: 24, Bottom: 12); Style: (...$C.@DefaultLabelStyle, FontSize: 11, HorizontalAlignment: Center, TextColor: #8b99a3); }
-    Label { Text: "Desbloqueie este slot de saída nas atualizações do Edifício."; Anchor: (Height: 64); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, HorizontalAlignment: Center, TextColor: #8b99a3); }
+    Label { Text: "Desbloqueie este espaço nas melhorias da construção."; Anchor: (Height: 64); Style: (...$C.@DefaultLabelStyle, FontSize: 13, Wrap: true, HorizontalAlignment: Center, TextColor: #8b99a3); }
   }
 }

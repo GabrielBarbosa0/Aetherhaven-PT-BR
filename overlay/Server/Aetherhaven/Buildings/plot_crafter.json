@@ -1,6 +1,6 @@
 {
   "id": "plot_crafter",
-  "displayName": "Artisan Workshop",
+  "displayName": "Oficina de Artesanato",
   "description": "Construa uma oficina para Tobin ensinar técnicas de fabricação aos moradores.",
   "prefabPath": "Artisan_Workshop.prefab.json",
   "selfBuildGameDays": 1.0,

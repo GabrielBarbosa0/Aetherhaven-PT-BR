@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_palisade_tower_corner",
-  "displayName": "Palisade corner tower",
+  "displayName": "Torre de canto paliçada",
   "description": "Uma torre de vigia de madeira no canto da paliçada.",
   "prefabPath": "Wall_Palisade_Tower_Corner.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",

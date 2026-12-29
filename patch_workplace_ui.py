@@ -39,6 +39,10 @@ REPLACEMENTS = {
         "LV \u0001": "NV \u0001",
     },
     "com/hexvane/aetherhaven/diamondui/TalkLife.class": {
+        # A tela tenta a chave de idioma e, em alguns fluxos, cai no rótulo
+        # inglês da profissão. O adaptador preserva a chave e traduz o fallback.
+        "com/hexvane/aetherhaven/villager/AetherhavenRoleLabels":
+            "com/hexvane/aetherhaven/ptbr/PtBrRoleLabels",
         # Títulos aleatórios exibidos no cartão profissional de visitantes.
         "Tourist": "Turista",
         "Visitor": "Visitante",
@@ -66,10 +70,36 @@ REPLACEMENTS = {
     "com/hexvane/aetherhaven/ui/PlotConstructionPage.class": {
         # Idioma de reserva para fichas e mensagens da tela de construção.
         "en-US": "pt-BR",
+        "Residents and needs": "Residentes e necessidades",
+    },
+    "com/hexvane/aetherhaven/ui/VillagerNeedsOverviewPage.class": {
+        # "Townsfolk" também forma os seletores #FilterTownsfolk e não pode
+        # ser traduzido no constant pool: isso gera #FilterMorador e desconecta.
+        "Villager": "Aldeão",
     },
     "com/hexvane/aetherhaven/ui/PlotPlacementPage.class": {
         # Idioma de reserva para os textos do seletor de movimentação.
         "en-US": "pt-BR",
+    },
+    "com/hexvane/aetherhaven/ui/ProductionStoragePage.class": {
+        # Esta tela monta vários rótulos diretamente no bytecode.
+        # O adaptador também converte o ID interno da ferramenta em um nome pt-BR.
+        "com/hexvane/aetherhaven/mastery/CoreVillagerMasteryService":
+            "com/hexvane/aetherhaven/ptbr/PtBrProductionLabels",
+        "Mastery \u0001 / 10\u0001 · Train through villager dialogue":
+            "Maestria \u0001 / 10\u0001 · Treine pelo diálogo",
+        "Output slot \u0001": "Espaço de saída \u0001",
+        "This building needs its physical production setup. Stored resources remain available.":
+            "Esta construção precisa da estrutura física de produção. Os recursos armazenados continuam disponíveis.",
+        "Manage animals and food at the barn": "Gerenciar animais e ração no celeiro",
+        "Paint it in the field plan": "Planejar no campo",
+        "Gathered from the grove": "Coletado no bosque",
+        "Waiting for the Miner": "Aguardando o mineiro",
+        "No output": "Sem produção",
+        "\u0001 being carried to storage": "\u0001 em transporte para o armazém",
+        "\u0001 cells in the fields": "\u0001 células nos campos",
+        "Vein returns in about \u0001s": "Veio retorna em cerca de \u0001 s",
+        "\u0001 items awaiting delivery": "\u0001 itens aguardando entrega",
     },
     "com/hexvane/aetherhaven/workplace/NativeExcavation.class": {
         # Nomes de materiais exibidos no planejador de escavação.

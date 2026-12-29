@@ -1,6 +1,6 @@
 {
   "id": "outpost_mage_tower_sandstone_tier3_002",
-  "displayName": "Sandstone Mage Tower",
+  "displayName": "Torre do Mago de Arenito",
   "displayNameLangKey": "aetherhaven_outpostbuildings.buildings.outpost_mage_tower_sandstone_tier3_002.displayName",
   "description": "Restaure a torre e abrigue alquimistas que destilam essências para a cidade.",
   "prefabPath": "Aetherhaven/MageTowers/Mage_Tower_Sandstone_Tier3_002_Restored.prefab.json",

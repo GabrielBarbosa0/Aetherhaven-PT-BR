@@ -1,6 +1,6 @@
 {
   "id": "plot_flower_shop",
-  "displayName": "Flower Shop",
+  "displayName": "Floricultura",
   "description": "Uma loja para vender flores e plantas.",
   "prefabPath": "plot_flower_shop.prefab.json",
   "plotTokenItemId": "Aetherhaven_Plot_Token",

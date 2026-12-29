@@ -2,7 +2,7 @@
   "id": "plot_park_koi_pond",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Koi Pond",
+  "displayName": "Lagoa de carpas",
   "description": "Um lago de lírios com juncos, uma pequena ponte de prancha e lanternas de pedra.",
   "prefabPath": "Park_Koi_Pond.prefab.json",
   "selfBuildGameDays": 1,

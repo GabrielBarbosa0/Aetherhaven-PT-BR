@@ -2,7 +2,7 @@
   "id": "plot_park",
   "scheduleSharedUtilityPick": true,
   "touristDestination": true,
-  "displayName": "Park",
+  "displayName": "Parque",
   "description": "Árvores, caminhos e dois bancos da aldeia para relaxar.",
   "prefabPath": "Park_01.prefab.json",
   "selfBuildGameDays": 1,

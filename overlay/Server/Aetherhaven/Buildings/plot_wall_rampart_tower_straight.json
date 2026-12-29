@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_rampart_tower_straight",
-  "displayName": "Rampart tower",
+  "displayName": "Torre da muralha",
   "description": "Uma torre de pedra coberta de musgo com muralha em dois lados.",
   "prefabPath": "Wall_Rampart_Tower_Straight.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",

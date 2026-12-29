@@ -1,6 +1,6 @@
 {
   "id": "plot_lumbermill",
-  "displayName": "Lumbermill",
+  "displayName": "Serraria",
   "description": "Uma serraria onde Seren corta e empilha madeira para a cidade.",
   "prefabPath": "Lumbermill.prefab.json",
   "selfBuildGameDays": 1.0,

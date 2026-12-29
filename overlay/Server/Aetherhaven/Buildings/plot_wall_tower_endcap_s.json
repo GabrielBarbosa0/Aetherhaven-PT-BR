@@ -1,6 +1,6 @@
 {
   "id": "plot_wall_tower_endcap_s",
-  "displayName": "Wall tower end",
+  "displayName": "Extremidade da Torre da Muralha",
   "description": "Uma torre que encerra a muralha de um dos lados.",
   "prefabPath": "Wall_Tower_EndCap_S.prefab.json",
   "plotTokenItemId": "Aetherhaven_Token_Wall_Tower",
