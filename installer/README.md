@@ -4,6 +4,8 @@ Interface em C# / Windows Forms para aplicar a tradução ao **Aetherhaven 5.0.4
 
 ## Uso
 
+Baixe `Aetherhaven-PTBR-Instalador.exe` nos arquivos da [release v0.1](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1). Não é preciso baixar o ZIP de código-fonte nem compilar para usar essa versão publicada.
+
 1. Feche o Hytale e o servidor. Faça também seu backup habitual dos mundos.
 2. Abra `Aetherhaven-PTBR-Instalador.exe`.
 3. Use a detecção automática ou **Selecionar pasta**. Você pode escolher Hytale, UserData, Mods ou a pasta de um mundo.

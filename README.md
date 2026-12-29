@@ -6,6 +6,22 @@ O projeto está em revisão contínua, com ajustes a partir de testes em jogo. O
 
 [English overview](#english-overview) · [Histórico](CHANGELOG.md) · [Como contribuir](CONTRIBUTING.md)
 
+## Download e instalação rápida
+
+**[Baixar o instalador v0.1 — Windows x64](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/download/v0.1/Aetherhaven-PTBR-Instalador.exe)** · [Notas da release](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1)
+
+É necessário já ter o **Aetherhaven 5.0.4** instalado. **v0.1** é a versão deste projeto/instalador, não a versão do mod.
+
+1. Feche o Hytale e o servidor e faça seu backup habitual dos mundos.
+2. Abra `Aetherhaven-PTBR-Instalador.exe`.
+3. Use a detecção automática ou **Selecionar pasta** para indicar Hytale, UserData, Mods ou um mundo.
+4. Marque as cópias desejadas, confirme que fechou o jogo e clique em **Instalar tradução**.
+5. Confira os destinos antes de confirmar e reabra o jogo após a conclusão.
+
+Não é necessário instalar Python, Java/JDK ou .NET para usar o executável. A busca é limitada a pastas conhecidas, sem varrer o disco inteiro. O instalador cria backups dos JARs e oferece restauração; não recria mundos nem altera o progresso salvo.
+
+O executável não possui assinatura digital de editor. Consulte o [guia do instalador](installer/README.md) para conhecer as verificações, limitações e o procedimento de restauração. As instruções de geração abaixo são uma alternativa para quem deseja montar o pacote a partir dos fontes.
+
 ## Escopo e estado atual
 
 - Diálogos, missões, itens, guias, edifícios, mensagens e interfaces.
@@ -29,6 +45,7 @@ O JAR original e o JAR final não são versionados. O pacote traduzido é montad
 | `overlay/` | Arquivos aplicados sobre o mod original |
 | `patch_src/` | Código-fonte dos adaptadores Java de localização |
 | `tools/` | Mapeamentos e ferramentas auxiliares |
+| `installer/` | Instalador Windows em C#, testes e guia de uso |
 | `build_mod.ps1` | Monta o JAR usando o original e o overlay |
 | `audit_*.py` | Auditorias de cobertura e possíveis textos em inglês |
 | `sync_*.py` | Sincronização de nomes de edifícios |
@@ -87,6 +104,8 @@ A [licença MIT](LICENSE) cobre as contribuições originais deste projeto, na m
 This is an unofficial **Brazilian Portuguese localization of Aetherhaven 5.0.4**, maintained by GabrielBarbosa0. It covers dialogue, quests, UI, guides, items and building text, while preserving NPC proper names.
 
 The repository contains an overlay, localization tools and modified Java classes. It does not include the original or assembled mod JAR. Building requires your own original 5.0.4 JAR, PowerShell and a JDK providing `jar.exe`.
+
+For Windows x64 users, [release v0.1](https://github.com/GabrielBarbosa0/Aetherhaven-PT-BR/releases/tag/v0.1) includes a self-contained GUI installer. It patches your installed Aetherhaven **5.0.4** JAR, searches only known folders, supports manual folder selection, and creates restorable backups. No separate Python, Java or .NET installation is needed to run it. Close the game and server first. The executable is unsigned; see the [installer guide](installer/README.md) for limitations. Project version v0.1 is distinct from mod version 5.0.4.
 
 The build also mirrors pt-BR tables into en-US to handle hardcoded language fallbacks. It packages the existing overlay classes rather than compiling the Java helper sources.
 
